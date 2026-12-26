@@ -1,4 +1,4 @@
-name: Publicar El Archivo Sin Humo v1.3
+name: Publicar Archivo Epstein: Verdad Documentada v1.5
 
 on:
   push:
@@ -32,8 +32,8 @@ jobs:
             cp -r "$item" _site/
           done
           python3 scripts/decode-assets.py _site
-          sha256sum el-archivo-sin-humo.apk | tee apk-sha256.txt
-          ls -lh el-archivo-sin-humo.apk
+          sha256sum archivo-epstein-verdad-documentada.apk | tee apk-sha256.txt
+          ls -lh archivo-epstein-verdad-documentada.apk
 
       - name: Activar GitHub Pages
         uses: actions/configure-pages@v5
@@ -49,18 +49,18 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Publicar APK Android v1.3
+      - name: Publicar APK Android v1.5
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.3
-          name: El Archivo Sin Humo v1.3
+          tag_name: v1.5
+          name: Archivo Epstein: Verdad Documentada v1.5
           body: |
-            Descarga para Android de El Archivo Sin Humo — Epstein en Español v1.3.
+            Descarga para Android de Archivo Epstein: Verdad Documentada — Epstein en Español v1.5.
             Archivo en español de los documentos públicos oficiales del caso Jeffrey Epstein (Justicia de EE. UU., tribunales y Congreso), con la regla de oro: hecho probado, acusación y teoría siempre separados, y víctimas protegidas (sin nombres, fotos ni datos de víctimas o menores). Solo mayores de edad.
-            Incluye buscador, círculo de élites con qué se probó de cada quien, línea de tiempo, vuelos, mapa de lugares, documentos resumidos, El dinero, Casos y juicios país por país, Aprende sin humo (verificador de capturas virales, quiz, glosario y guía para buscar en la biblioteca oficial en inglés), Ruta de 5 minutos, detector de humo, asistente local con voz, sellos de progreso, modo abuelos, compartir resumen y panel de dueño con PIN y pase libre. Intro oficial Héctor Valencia v22.4 al abrir.
+            Incluye buscador, círculo de élites con qué se probó de cada quien, línea de tiempo, vuelos, mapa de lugares, documentos resumidos, El dinero, Casos y juicios país por país, Aprende sin humo (verificador de capturas virales, quiz, glosario y guía para buscar en la biblioteca oficial en inglés), Ruta de 5 minutos, detector de humo, asistente local con voz, sellos de progreso, modo abuelos, compartir resumen y cuentas de usuario (invitado, PIN, WhatsApp; Google/Facebook en preparación), panel privado del dueño con estadísticas de descargas y usuarios, QR para compartir y pase libre. Intro oficial Héctor Valencia v22.4 al abrir.
             El APK trae la app adentro y funciona sin internet; los enlaces a fuentes oficiales necesitan conexión. Gratis en prueba.
             App original © 2026 Héctor Valencia. Todos los derechos reservados. Los documentos oficiales pertenecen a sus autores públicos y se enlazan con crédito.
             SHA-256 del APK: ver archivo apk-sha256.txt adjunto.
           files: |
-            el-archivo-sin-humo.apk
+            archivo-epstein-verdad-documentada.apk
             apk-sha256.txt
