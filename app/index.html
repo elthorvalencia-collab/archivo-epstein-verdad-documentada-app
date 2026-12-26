@@ -94,6 +94,7 @@ footer{max-width:860px;margin:24px auto 0;padding:0 14px;color:var(--mut);font-s
 .fav{float:right;background:none;border:0;font-size:22px;cursor:pointer}
 .note{font-size:13px;color:var(--mut)}
 @media(max-width:480px){.hero h2{font-size:27px}.grid{grid-template-columns:1fr 1fr}.kv{grid-template-columns:92px 1fr}.stats b{font-size:17px}}
+@media(max-width:380px){header{padding:8px 10px;gap:7px}header h1{font-size:11.5px}.iconbtn{min-width:34px;height:38px;font-size:15px}.logo{width:40px;height:40px;flex-basis:40px}}
 </style>
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
@@ -633,7 +634,7 @@ ask("¿Quién sí fue condenado?");
 const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return String(h)};
 function renderOwner(unlocked){
  const has=localStorage.getItem("ahs_pin");
- if(!has){$("#ownerBox").innerHTML=`<div class="card"><h3>👑 Crea tu PIN de dueño</h3><p>Solo tú, Héctor. Este PIN vive únicamente en este celular y te abre tu pase libre de administrador. No lo mandes por chat.</p><div class="searchbar"><input type="password" id="pin1" inputmode="numeric" maxlength="8" placeholder="PIN de 4 a 8 números" aria-label="PIN nuevo"><button class="btn" id="pinSet">Guardar PIN</button></div></div>`;
+ if(!has){$("#ownerBox").innerHTML=`<div class="card"><h3>👑 Crea tu PIN de dueño</h3><p>Solo tú, Héctor. Este PIN se guarda cifrado y te abre tu pase libre de administrador y tus estadísticas privadas. No lo mandes por chat.</p><div class="searchbar"><input type="password" id="pin1" inputmode="numeric" maxlength="8" placeholder="PIN de 4 a 8 números" aria-label="PIN nuevo"><button class="btn" id="pinSet">Guardar PIN</button></div></div>`;
   $("#pinSet").onclick=()=>{const v=$("#pin1").value.trim();if(!/^\d{4,8}$/.test(v)){alert("El PIN debe ser de 4 a 8 números.");return}localStorage.setItem("ahs_pin",hash(v));window._ownerPin=v;claimServerOwner(v);renderOwner(true)};return}
  if(!unlocked){$("#ownerBox").innerHTML=`<div class="card"><h3>👑 Entra con tu PIN de dueño</h3><div class="searchbar"><input type="password" id="pin2" inputmode="numeric" maxlength="8" placeholder="Tu PIN" aria-label="Tu PIN"><button class="btn" id="pinGo">Entrar</button></div><p class="note">¿Olvidaste tu PIN en este celular? <a href="#" id="pinReset">Borrarlo y crear otro</a> (solo afecta este aparato).</p></div>`;
   $("#pinGo").onclick=()=>{if(hash($("#pin2").value.trim())===has){window._ownerPin=$("#pin2").value.trim();renderOwner(true)}else alert("PIN incorrecto, socio. Inténtalo de nuevo.")};
