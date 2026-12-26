@@ -1,4 +1,4 @@
-# Archivo Epstein: Verdad Documentada — Epstein en Español v1.5
+# Archivo Epstein: Verdad Documentada — Epstein en Español v1.6
 
 Archivo en español de los documentos públicos oficiales del caso
 Jeffrey Epstein (Justicia de EE. UU., tribunales y Congreso), con la
@@ -9,7 +9,7 @@ o menores. Solo mayores de edad.
 - App: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/
 - Descarga: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/app/
-- APK Android v1.5: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v1.5/archivo-epstein-verdad-documentada.apk
+- APK Android v1.6: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v1.6/archivo-epstein-verdad-documentada.apk
 
 Incluye buscador, círculo de élites con qué se probó de cada quien,
 línea de tiempo, vuelos, mapa de lugares, documentos resumidos,
@@ -25,4 +25,4 @@ pertenecen a sus autores públicos y se citan con crédito; esta app
 no reclama derechos sobre ellos. Ver `AUTORIA.md` y `LICENSE`.
 
 
-v1.5: cuentas de usuario (invitado, PIN, WhatsApp; Google/Facebook en preparación), panel privado del dueño 👑 con estadísticas (descargas de GitHub y, al correr `servidor/schema-archivo.sql`, usuarios/conectados del servidor compartido) y QR para compartir.
+v1.6: Facebook encendido por redirección OAuth (App ID público 1820539965702494, sin App Secret; funciona para Héctor como dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario (invitado, PIN, WhatsApp), diseño premium para celulares nuevos, panel privado del dueño 👑 con estadísticas (descargas de GitHub y, al correr `servidor/schema-archivo.sql`, usuarios/conectados del servidor compartido) y QR para compartir.

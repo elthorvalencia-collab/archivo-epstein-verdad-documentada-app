@@ -95,6 +95,29 @@ footer{max-width:860px;margin:24px auto 0;padding:0 14px;color:var(--mut);font-s
 .note{font-size:13px;color:var(--mut)}
 @media(max-width:480px){.hero h2{font-size:27px}.grid{grid-template-columns:1fr 1fr}.kv{grid-template-columns:92px 1fr}.stats b{font-size:17px}}
 @media(max-width:380px){header{padding:8px 10px;gap:7px}header h1{font-size:11.5px}.iconbtn{min-width:34px;height:38px;font-size:15px}.logo{width:40px;height:40px;flex-basis:40px}}
+
+/* ===== v1.6 premium (celulares nuevos, arte CSS original) ===== */
+body{background:radial-gradient(1000px 560px at 85% -10%,#2b3a8f 0,transparent 60%),radial-gradient(800px 480px at -10% 15%,#0f4c4c 0,transparent 55%),radial-gradient(700px 500px at 50% 110%,#3b2a6e 0,transparent 60%),var(--bg)}
+header{background:rgba(11,16,32,.78);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.hero{background:linear-gradient(155deg,#232f7a 0%,#12255e 45%,#0b3d3d 100%);border:1px solid rgba(245,197,66,.45);border-radius:28px;padding:30px 22px;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.18)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 48%,transparent 62%);transform:translateX(-120%);animation:shine 5.5s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.hero h2{font-size:clamp(30px,8.5vw,44px);text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.stat{background:rgba(5,8,24,.45);backdrop-filter:blur(8px);border-radius:18px;padding:14px 8px}
+.stat b{font-size:clamp(19px,5.5vw,26px)}
+.tile{border-radius:22px;background:linear-gradient(165deg,rgba(45,58,128,.95),rgba(20,28,66,.95));box-shadow:0 12px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12);transition:transform .18s,box-shadow .18s,border-color .18s}
+.tile:hover{transform:translateY(-3px);border-color:rgba(245,197,66,.6);box-shadow:0 18px 38px rgba(0,0,0,.45)}
+.tile .e{font-size:34px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+.card{border-radius:22px;background:linear-gradient(170deg,rgba(29,39,82,.92),rgba(18,25,56,.96));box-shadow:0 14px 34px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08)}
+.btn{box-shadow:0 10px 26px rgba(217,119,6,.35)}
+.btnfb{display:block;width:100%;background:linear-gradient(145deg,#1877f2,#0d4fa8);color:#fff;border:0;border-radius:14px;padding:14px 18px;font-weight:900;font-size:16px;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(24,119,242,.4);margin:8px 0}
+.btngo{display:block;width:100%;margin:8px 0}
+nav.bottom{background:rgba(10,14,32,.82);backdrop-filter:blur(18px) saturate(1.4);border-top:1px solid rgba(245,197,66,.25)}
+.screen.on{animation:fadeUp .35s cubic-bezier(.2,.8,.25,1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.badge{box-shadow:0 4px 14px rgba(0,0,0,.3)}
+@media(prefers-reduced-motion:reduce){.hero:after{animation:none}.screen.on{animation:none}}
+body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -118,7 +141,7 @@ footer{max-width:860px;margin:24px auto 0;padding:0 14px;color:var(--mut);font-s
 
 <header>
  <div class="logo">HV</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.5</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.6</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -401,7 +424,7 @@ footer{max-width:860px;margin:24px auto 0;padding:0 14px;color:var(--mut);font-s
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.5 · Actualizado el 26 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.6 · Actualizado el 26 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -643,7 +666,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v1.5 · 26 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v1.6 · 26 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -743,7 +766,7 @@ renderStamps();markVisited("inicio");
 renderPeople();renderFavs();renderOwner(false);addVoice();
 if(location.hash){const id=location.hash.slice(1);if(document.getElementById("scr-"+id))go(id)}
 
-/* ===== v1.5 cuentas + panel privado ===== */
+/* ===== v1.6 cuentas + panel privado ===== */
 const SB_URL="https://vweddychhwlahzvaeziw.supabase.co";
 const SB_KEY="sb_publishable_C83NrGFHtGO40ve5fly8Iw_7I37UXb1";
 const GH_REPO="elthorvalencia-collab/archivo-epstein-verdad-documentada-app";
@@ -775,11 +798,15 @@ function renderCuenta(){
  <p>Escribe tu nombre y tu número: tu perfil queda en este celular y solo se ven los últimos 4 números. Honesto: esto <b>no</b> verifica tu WhatsApp con un código; es tu perfil local, igual que en las demás apps de Héctor.</p>
  <div class="searchbar"><input style="flex:1;width:100%" id="waNombre" maxlength="40" placeholder="Tu nombre" aria-label="Tu nombre para WhatsApp"></div>
  <div class="searchbar"><input id="waNum" inputmode="tel" maxlength="15" placeholder="Tu WhatsApp (10 números)" aria-label="Tu número de WhatsApp"><button class="btn" id="waBtn2">Entrar</button></div></div>
- <div class="card"><h3>🌐 Google · 📘 Facebook</h3>
+ <div class="card"><h3>📘 Entrar con Facebook</h3>
+ <p><span class="badge b-hecho">✔ ENCENDIDO</span></p>
+ <p>Esta app ya está registrada en Meta a nombre de Héctor. Honesto: por ahora Facebook <b>funciona para Héctor como dueño</b>; para todo el público se abre cuando Meta verifique el negocio. Solo se pide tu nombre y correo (public_profile y email); tu contraseña la escribes solo en Facebook, nunca aquí.</p>
+ <button class="btnfb" id="fbBtn">📘 Entrar con Facebook</button>
+ <p class="note" id="fbMsg"></p></div>
+ <div class="card"><h3>🌐 Google</h3>
  <p><span class="badge b-acus">⚠ EN PREPARACIÓN</span></p>
- <p>La entrada con Google y Facebook de <b>esta</b> app está en registro a nombre de Héctor (cada app se registra por separado; Facebook además espera verificación de Meta, como en sus demás apps). En cuanto quede registrada se enciende aquí mismo. Mientras, entra como invitado, con PIN o con WhatsApp: todo funciona igual y gratis.</p>
- <button class="btn2" id="googleBtn">🌐 Entrar con Google (en preparación)</button>
- <button class="btn2" id="fbBtn">📘 Entrar con Facebook (en preparación)</button></div>
+ <p>Google sigue en preparación: Héctor ordenó no mover su correo de siempre y que los proyectos nuevos vayan en su cuenta nueva de Meta/Facebook. Mientras, entra con Facebook, invitado, PIN o WhatsApp: todo funciona igual y gratis.</p>
+ <button class="btn2 btngo" id="googleBtn">🌐 Entrar con Google (en preparación)</button></div>
  <div class="card"><h3>👑 ¿Eres Héctor, el dueño?</h3>
  <p>El panel de administrador es solo tuyo, con tu PIN de dueño. Ningún usuario normal ve ese panel ni tus números.</p>
  <button class="btn" id="ownerBtn2">👑 Soy el dueño</button></div>`;
@@ -800,8 +827,8 @@ function renderCuenta(){
   if(d.length<10){alert("Escribe tu WhatsApp completo (10 números).");return}
   setUser({nombre:n,metodo:"whatsapp",etiqueta:"💬 WhatsApp •••• "+d.slice(-4),ultima:new Date().toLocaleDateString("es-MX")});
  };
- $("#googleBtn").onclick=()=>alert("🌐 Google en preparación: esta app se está registrando a nombre de Héctor. Usa invitado, PIN o WhatsApp mientras tanto.");
- $("#fbBtn").onclick=()=>alert("📘 Facebook en preparación: falta la verificación de Meta para esta app. Usa invitado, PIN o WhatsApp mientras tanto.");
+ $("#googleBtn").onclick=()=>alert("🌐 Google en preparación: Héctor ordenó no mover su correo de siempre; los proyectos nuevos van en su cuenta nueva de Meta/Facebook. Usa Facebook, invitado, PIN o WhatsApp mientras tanto.");
+ $("#fbBtn").onclick=fbLogin;
  $("#ownerBtn2").onclick=()=>{renderOwner(false);go("dueno")};
 }
 async function loadOwnerStats(){
@@ -830,7 +857,44 @@ async function loadOwnerStats(){
  <dl class="kv"><dt>⬇️ Descargas Android</dt><dd><b>${dl}</b></dd></dl>
  <p class="note">${dlNota}</p>${srv}`;
 }
-renderCuenta();heartbeat();setInterval(heartbeat,120000);
+
+/* ===== v1.6 Facebook OAuth por redirección (sin SDK, sin App Secret) ===== */
+const FB_APP_ID="1820539965702494";
+const FB_WEB="https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/";
+function fbLogin(){
+ const enWeb=location.protocol==="https:"&&location.hostname==="elthorvalencia-collab.github.io";
+ const redirect=enWeb?(location.origin+"/archivo-epstein-verdad-documentada-app/"):FB_WEB;
+ const state=Math.random().toString(36).slice(2)+Date.now().toString(36);
+ try{sessionStorage.setItem("ae_fb_state",state)}catch(e){}
+ const url="https://www.facebook.com/v21.0/dialog/oauth?client_id="+FB_APP_ID
+  +"&redirect_uri="+encodeURIComponent(redirect)
+  +"&response_type=token&scope=public_profile,email&state="+encodeURIComponent(state);
+ if(enWeb){location.href=url}
+ else{alert("📘 Te abro la versión web segura para entrar con Facebook; tu sesión queda en el navegador.");window.open(url,"_blank")}
+}
+async function handleFbReturn(){
+ const h=new URLSearchParams(location.hash.replace(/^#/,""));
+ const q=new URLSearchParams(location.search);
+ const err=h.get("error_description")||h.get("error")||q.get("error_description")||q.get("error");
+ const token=h.get("access_token");
+ if(!token&&!err)return;
+ const stateOk=!h.get("state")||h.get("state")===sessionStorage.getItem("ae_fb_state");
+ history.replaceState(null,"",location.pathname);
+ go("cuenta");
+ if(err){setTimeout(()=>{const m=$("#fbMsg");if(m)m.textContent="📘 Facebook no completó la entrada ("+err+"). Puedes intentarlo de nuevo o entrar como invitado, con PIN o WhatsApp."},60);return}
+ if(!stateOk){setTimeout(()=>{const m=$("#fbMsg");if(m)m.textContent="📘 La respuesta de Facebook no coincidió con tu intento; por seguridad no se abrió sesión. Inténtalo de nuevo."},60);return}
+ try{
+  const r=await fetch("https://graph.facebook.com/me?fields=id,name,email&access_token="+encodeURIComponent(token));
+  const p=await r.json();
+  if(!r.ok||!p.id)throw new Error(p&&p.error?p.error.message:"perfil no disponible");
+  /* El token NO se guarda: solo nombre/método en este celular. */
+  setUser({nombre:p.name||"Usuario de Facebook",metodo:"facebook",etiqueta:"📘 Facebook",ultima:new Date().toLocaleDateString("es-MX")});
+ }catch(e){
+  setTimeout(()=>{const m=$("#fbMsg");if(m)m.textContent="📘 No se pudo leer tu perfil de Facebook ("+e.message+"). Revisa tu conexión e inténtalo de nuevo."},60);
+ }
+}
+
+renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 
 </script>
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>

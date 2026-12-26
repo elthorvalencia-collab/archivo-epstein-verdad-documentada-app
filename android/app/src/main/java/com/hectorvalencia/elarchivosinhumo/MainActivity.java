@@ -15,7 +15,7 @@ import android.webkit.WebViewClient;
 import java.util.Locale;
 
 /**
- * Archivo Epstein: Verdad Documentada v1.4 — © 2026 Héctor Valencia.
+ * Archivo Epstein: Verdad Documentada v1.6 — © 2026 Héctor Valencia.
  * WebView con la app en assets (index.html + hv-intro.js v22.4):
  * funciona sin internet. Los enlaces a fuentes oficiales salen al
  * navegador del teléfono. Voz: speechSynthesis del WebView y, si el
