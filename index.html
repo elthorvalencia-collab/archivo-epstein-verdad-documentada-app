@@ -96,7 +96,7 @@ footer{max-width:860px;margin:24px auto 0;padding:0 14px;color:var(--mut);font-s
 @media(max-width:480px){.hero h2{font-size:27px}.grid{grid-template-columns:1fr 1fr}.kv{grid-template-columns:92px 1fr}.stats b{font-size:17px}}
 @media(max-width:380px){header{padding:8px 10px;gap:7px}header h1{font-size:11.5px}.iconbtn{min-width:34px;height:38px;font-size:15px}.logo{width:40px;height:40px;flex-basis:40px}}
 
-/* ===== v1.6 premium (celulares nuevos, arte CSS original) ===== */
+/* ===== v1.7 premium (celulares nuevos, arte CSS original) ===== */
 body{background:radial-gradient(1000px 560px at 85% -10%,#2b3a8f 0,transparent 60%),radial-gradient(800px 480px at -10% 15%,#0f4c4c 0,transparent 55%),radial-gradient(700px 500px at 50% 110%,#3b2a6e 0,transparent 60%),var(--bg)}
 header{background:rgba(11,16,32,.78);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 8px 30px rgba(0,0,0,.35)}
 .hero{background:linear-gradient(155deg,#232f7a 0%,#12255e 45%,#0b3d3d 100%);border:1px solid rgba(245,197,66,.45);border-radius:28px;padding:30px 22px;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.18)}
@@ -118,6 +118,30 @@ nav.bottom{background:rgba(10,14,32,.82);backdrop-filter:blur(18px) saturate(1.4
 .badge{box-shadow:0 4px 14px rgba(0,0,0,.3)}
 @media(prefers-reduced-motion:reduce){.hero:after{animation:none}.screen.on{animation:none}}
 body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
+
+/* ===== v1.7 espectacular: fotos reales, portada cinematográfica ===== */
+.hero{padding:0;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero .heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,24,.18) 0%,rgba(5,8,24,.32) 38%,rgba(5,8,24,.88) 78%,rgba(5,8,24,.97) 100%)}
+.hero .heroin{position:relative;z-index:2;padding:26px 20px 20px}
+.hero .ae{width:74px;height:74px;border-radius:20px;background:linear-gradient(150deg,rgba(20,28,70,.92),rgba(8,13,38,.95));border:2px solid var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-weight:900;font-size:32px;color:var(--gold);letter-spacing:1px;box-shadow:0 14px 36px rgba(0,0,0,.55);margin-bottom:12px}
+.hero h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(34px,9.5vw,52px)}
+.photocredit{position:relative;z-index:2;font-size:10.5px;color:rgba(230,236,255,.75);padding:0 20px 12px}
+figure.banner{margin:14px 0;border-radius:24px;overflow:hidden;position:relative;border:1px solid rgba(245,197,66,.4);box-shadow:0 20px 48px rgba(0,0,0,.5)}
+figure.banner img{width:100%;height:230px;object-fit:cover;display:block;transform:scale(1.06)}
+figure.banner figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(180deg,transparent,rgba(4,6,18,.92));color:#fff}
+figure.banner figcaption b{font-family:Georgia,serif;font-size:20px;display:block;text-shadow:0 2px 12px #000}
+figure.banner figcaption span{font-size:12px;color:#dbe4ff}
+figure.banner .cred{font-size:10px;color:rgba(230,236,255,.7)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.gal figure{margin:0;border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.gal img{width:100%;height:150px;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;background:linear-gradient(180deg,transparent,rgba(4,6,18,.9));font-size:12.5px;font-weight:700;color:#fff}
+.gal figcaption small{display:block;font-weight:400;font-size:10px;color:rgba(230,236,255,.75)}
+.logo{font-family:Georgia,serif;background:linear-gradient(150deg,#16215c,#0a0f2e);color:var(--gold);border:2px solid var(--gold)}
+@media(max-width:480px){.hero{min-height:500px}figure.banner img{height:200px}}
+@media(prefers-reduced-motion:reduce){figure.banner img{transform:none}}
+body.contrast .hero .veil{background:rgba(0,0,0,.78)}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -140,8 +164,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 </div>
 
 <header>
- <div class="logo">HV</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.6</small></div>
+ <div class="logo" aria-label="AE Archivo Epstein">AE</div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.7</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -153,6 +177,10 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- INICIO -->
 <section class="screen on" id="scr-inicio">
  <div class="hero">
+  <img class="heroimg" src="fotos/juzgado.jpg" alt="Columnas de un juzgado al anochecer, foto real" fetchpriority="high">
+  <div class="veil"></div>
+  <div class="heroin">
+  <div class="ae" aria-hidden="true">AE</div>
   <div class="kicker">Documentos públicos · En español claro</div>
   <h2>Lo que sí se probó.<br>Lo que solo se acusó.<br>Lo que es puro humo.</h2>
   <p>Socio, aquí está el caso Epstein ordenado como debe ser: cada dato lleva su etiqueta y su fuente oficial. Nada de venderte conspiración como verdad.</p>
@@ -161,10 +189,22 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
    <div class="stat"><b>12</b><span>paquetes oficiales de documentos</span></div>
    <div class="stat"><b>0</b><span>nombres o fotos de víctimas aquí</span></div>
   </div>
+  </div>
+  <div class="photocredit">Foto: Corte Suprema de EE. UU. al anochecer · Joe Ravi, CC BY-SA 3.0, Wikimedia Commons. Imagen ilustrativa; no es una foto del caso.</div>
  </div>
  <div class="rule"><b>⚖️ La regla de oro de esta app:</b> aparecer en un archivo, una foto, una agenda o un vuelo <b>no prueba un delito</b>. Solo una corte puede declarar culpable a alguien. Aquí lo vas a ver separado siempre:
   <div style="margin-top:8px"><span class="badge b-hecho">✔ HECHO PROBADO</span><span class="badge b-acus">⚠ ACUSACIÓN</span><span class="badge b-teoria">💨 TEORÍA / HUMO</span><span class="badge b-doc">📄 DOCUMENTO</span></div>
  </div>
+ <div class="card"><h3>📸 Los lugares del expediente, en foto real</h3>
+ <p class="note">Imágenes ilustrativas de licencia libre. Ninguna es foto de víctimas ni de personas del caso.</p>
+ <div class="gal">
+  <figure><img src="fotos/isla.jpg" alt="Bahía caribeña" loading="lazy"><figcaption>Caribe<small>Shocksingularity · CC0</small></figcaption></figure>
+  <figure><img src="fotos/manhattan.jpg" alt="Manhattan" loading="lazy"><figcaption>Manhattan<small>Jakub Hałun · CC BY 4.0</small></figcaption></figure>
+  <figure><img src="fotos/paris.jpg" alt="París" loading="lazy"><figcaption>París<small>Getfunky Paris · CC BY 2.0</small></figcaption></figure>
+  <figure><img src="fotos/londres.jpg" alt="Londres" loading="lazy"><figcaption>Londres<small>Chris Schippers · Pexels</small></figcaption></figure>
+  <figure><img src="fotos/desierto.jpg" alt="Desierto de Nuevo México" loading="lazy"><figcaption>Nuevo México<small>dconvertini · CC BY-SA 2.0</small></figcaption></figure>
+  <figure><img src="fotos/avion.jpg" alt="Avión privado genérico" loading="lazy"><figcaption>Vuelos<small>Pexels · licencia libre</small></figcaption></figure>
+ </div></div>
  <div class="grid">
   <button class="tile" data-go="buscar"><span class="e">🔎</span><b>Buscador</b><span>Busca un nombre, lugar o tema y mira su etiqueta</span></button>
   <button class="tile" data-go="personas"><span class="e">👥</span><b>El círculo</b><span>Qué se probó de cada quien, sin exagerar</span></button>
@@ -212,6 +252,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- PERSONAS -->
 <section class="screen" id="scr-personas">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">👥 El círculo de élites</h2></div>
+ <figure class="banner"><img src="fotos/manhattan.jpg" alt="🌆 Manhattan, Nueva York, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🌆 Manhattan, Nueva York</b><span>El círculo se movía entre Nueva York y Palm Beach.</span><br><span class="cred">Foto: Jakub Hałun, CC BY 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <p class="sub">De cada quien: qué probó una corte, qué solo se acusó y qué respondió esa persona. Sin víctimas nombradas, como debe ser.</p>
  <div id="people"></div>
 </section>
@@ -219,6 +261,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- TIEMPO -->
 <section class="screen" id="scr-tiempo">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🕰️ Línea de tiempo</h2></div>
+ <figure class="banner"><img src="fotos/paris.jpg" alt="🗼 París de noche, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🗼 París de noche</b><span>Una de las ciudades del expediente, en la línea de tiempo.</span><br><span class="cred">Foto: Getfunky Paris, CC BY 2.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <p class="sub">Solo fechas verificadas en tribunales y documentos oficiales.</p>
  <div class="tl" id="timeline"></div>
 </section>
@@ -226,6 +270,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- VUELOS -->
 <section class="screen" id="scr-vuelos">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">✈️ Los registros de vuelo</h2></div>
+ <figure class="banner"><img src="fotos/avion.jpg" alt="✈️ Avión privado genérico, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>✈️ Avión privado genérico</b><span>Los registros de vuelo prueban un nombre en un viaje, no un delito.</span><br><span class="cred">Foto: Pexels, licencia libre · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <div class="rule"><b>✈️ Lee esto primero:</b> un registro de vuelo prueba que un nombre o unas iniciales quedaron anotadas en un viaje. <b>No prueba</b> qué hizo esa persona, qué sabía, ni que haya ido a la isla. Volar a Saint Thomas tampoco es lo mismo que pisar Little St. James: la isla ni pista tiene, se llegaba en barco o helicóptero.</div>
  <div id="flights"></div>
 </section>
@@ -233,6 +279,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- LUGARES -->
 <section class="screen" id="scr-lugares">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🗺️ Mapa de lugares</h2></div>
+ <figure class="banner"><img src="fotos/isla.jpg" alt="🏝️ Caribe e Islas Vírgenes, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏝️ Caribe e Islas Vírgenes</b><span>La zona de Little St. James, sin mostrar la isla ni casas privadas.</span><br><span class="cred">Foto: Shocksingularity, CC0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <p class="sub">Toca un punto dorado. Solo ciudades y zonas públicas del expediente, sin direcciones de casas actuales.</p>
  <div class="mapwrap">
   <svg viewBox="0 0 400 250" width="100%" role="img" aria-label="Mapa esquemático de lugares del caso">
@@ -251,6 +299,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- DOCS -->
 <section class="screen" id="scr-docs">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">📄 Documentos en español</h2></div>
+ <figure class="banner"><img src="fotos/documentos.jpg" alt="📄 Millones de páginas, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>📄 Millones de páginas</b><span>El archivo oficial, resumido en español claro.</span><br><span class="cred">Foto: Pexels, licencia libre · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <p class="sub">Resúmenes claros de los paquetes oficiales. El documento completo, censurado como lo liberó el gobierno, está en la biblioteca oficial enlazada en Fuentes.</p>
  <div id="docs"></div>
 </section>
@@ -268,6 +318,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- CASOS -->
 <section class="screen" id="scr-casos">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">⚖️ Casos y juicios</h2></div>
+ <figure class="banner"><img src="fotos/justicia.jpg" alt="⚖️ Estatua de la Justicia, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>⚖️ Estatua de la Justicia</b><span>Solo una corte declara culpable a alguien.</span><br><span class="cred">Foto: The wub, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <p class="sub">Cada tribunal resolvió algo distinto. Esto separa condena, acuerdo y caso cerrado sin veredicto.</p>
  <article class="card"><span class="badge b-hecho">✔ CONDENA</span><h3>Florida 2008 — Epstein</h3><p>Se declaró culpable de cargos estatales y cumplió unos 13 meses con salidas a trabajar. El acuerdo federal secreto que lo protegió fue criticado después por la propia Justicia: mal juicio y víctimas sin avisar. Un juez federal resolvió en 2019 que los fiscales violaron la ley de derechos de las víctimas.</p></article>
  <article class="card"><span class="badge b-acus">⚠ SIN JUICIO</span><h3>Nueva York 2019 — Epstein</h3><p>Acusado federal de tráfico sexual de menores. Murió en la cárcel antes del juicio, así que esos cargos nunca llegaron a veredicto. La acusación era grave y detallada, pero jurídicamente quedó sin probar en ese juicio que no fue.</p></article>
@@ -298,6 +350,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 <!-- DINERO -->
 <section class="screen" id="scr-dinero">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">💰 El dinero</h2></div>
+ <figure class="banner"><img src="fotos/londres.jpg" alt="🌉 Londres y el Támesis, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🌉 Londres y el Támesis</b><span>El dinero se movía entre capitales del mundo.</span><br><span class="cred">Foto: Chris Schippers, Pexels, licencia libre · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+
  <p class="sub">La pregunta que todos hacen: ¿de dónde salió tanta plata si nadie conoce su empresa? Esto es lo documentado, con cifras redondas y su etiqueta.</p>
  <article class="card"><span class="badge b-doc">📄 DOCUMENTO</span><h3>1. Dos clientes gigantes</h3>
  <p>Su fortuna, valuada en más de <b>577 millones de dólares</b> al morir en 2019, vino sobre todo de cobrar honorarios enormes a muy pocos multimillonarios. Los dos grandes: <b>Leslie Wexner</b>, que le dio poder total sobre sus finanzas en 1991 y cortó con él en 2007, y <b>Leon Black</b>, que le pagó entre <b>158 y 170 millones</b> entre 2012 y 2017 por asesoría fiscal y patrimonial, ya después de la condena de 2008.</p></article>
@@ -395,6 +449,8 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
   3️⃣ ¿La persona acusada respondió? Aquí siempre te pongo su respuesta.<br>
   4️⃣ Una captura suelta sin número de documento (EFTA…) no vale: pide siempre el documento completo.</p>
  </div>
+ <div class="card"><h3>📸 Créditos de fotos (licencia libre)</h3>
+ <p class="note">Portada: Corte Suprema de EE. UU. al anochecer, Joe Ravi, CC BY-SA 3.0 · Caribe/Islas Vírgenes: Shocksingularity, CC0 · Manhattan: Jakub Hałun, CC BY 4.0 · París: Getfunky Paris, CC BY 2.0 · Nuevo México: dconvertini, CC BY-SA 2.0 · Justicia: The wub, CC BY-SA 4.0 (todas vía Wikimedia Commons). Londres: Chris Schippers, avión privado y documentos: Pexels, licencia libre. Son imágenes ilustrativas de lugares y temas, nunca de víctimas ni de personas del caso. Detalle completo en CREDITOS-FOTOS.md.</p></div>
  <div class="card">
   <h3>© Derechos y reglas de esta app</h3>
   <p>© 2026 Héctor Valencia. Todos los derechos reservados sobre el diseño, textos en español y organización de <b>Archivo Epstein: Verdad Documentada</b>. Los documentos oficiales pertenecen a sus autores públicos y se enlazan con crédito; esta app no reclama derechos sobre ellos.</p>
@@ -424,7 +480,7 @@ body.contrast .hero,body.contrast .tile,body.contrast .card{background:#0a0a0a}
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.6 · Actualizado el 26 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.7 · Actualizado el 26 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -666,7 +722,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v1.6 · 26 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v1.7 · 26 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -766,7 +822,7 @@ renderStamps();markVisited("inicio");
 renderPeople();renderFavs();renderOwner(false);addVoice();
 if(location.hash){const id=location.hash.slice(1);if(document.getElementById("scr-"+id))go(id)}
 
-/* ===== v1.6 cuentas + panel privado ===== */
+/* ===== v1.7 cuentas + panel privado ===== */
 const SB_URL="https://vweddychhwlahzvaeziw.supabase.co";
 const SB_KEY="sb_publishable_C83NrGFHtGO40ve5fly8Iw_7I37UXb1";
 const GH_REPO="elthorvalencia-collab/archivo-epstein-verdad-documentada-app";
@@ -858,7 +914,7 @@ async function loadOwnerStats(){
  <p class="note">${dlNota}</p>${srv}`;
 }
 
-/* ===== v1.6 Facebook OAuth por redirección (sin SDK, sin App Secret) ===== */
+/* ===== v1.7 Facebook OAuth por redirección (sin SDK, sin App Secret) ===== */
 const FB_APP_ID="1820539965702494";
 const FB_WEB="https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/";
 function fbLogin(){
@@ -896,6 +952,8 @@ async function handleFbReturn(){
 
 renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 
+/* v1.7 parallax suave de portada y banners */
+addEventListener("scroll",()=>{const y=scrollY;const h=document.querySelector(".heroimg");if(h&&y<700)h.style.transform="translateY("+(y*.18)+"px) scale(1.08)"},{passive:true});
 </script>
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}

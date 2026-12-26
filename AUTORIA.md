@@ -12,4 +12,4 @@ probado, acusación y teoría.
 Versión 1.4 — 26 de diciembre de 2026. Gratis en prueba.
 
 
-v1.6: Facebook encendido por redirección OAuth (registrado en Meta a nombre de Héctor; funciona para el dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario, panel privado del dueño 👑 con estadísticas, QR y diseño premium.
+v1.7: Facebook encendido por redirección OAuth (registrado en Meta a nombre de Héctor; funciona para el dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario, panel privado del dueño 👑 con estadísticas, QR y diseño premium.

@@ -19,9 +19,10 @@ trap 'rm -rf "$WORK"' EXIT
 
 test -f "$ROOT/index.html"
 mkdir -p "$WORK/assets" "$WORK/classes" "$WORK/dex" "$WORK/compiled"
-for item in index.html hv-intro.js qr-descarga.png LICENSE AUTORIA.md; do
+for item in index.html hv-intro.js qr-descarga.png LICENSE AUTORIA.md CREDITOS-FOTOS.md; do
   cp "$ROOT/$item" "$WORK/assets/"
 done
+cp -r "$ROOT/fotos" "$WORK/assets/"
 
 "$BUILD_TOOLS/aapt2" compile --dir "$ROOT/android/app/src/main/res" -o "$WORK/compiled/res.zip"
 "$BUILD_TOOLS/aapt2" link \
