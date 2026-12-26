@@ -1,4 +1,4 @@
-name: Publicar Archivo Epstein: Verdad Documentada v1.5
+name: "Publicar Archivo Epstein: Verdad Documentada v1.5"
 
 on:
   push:
@@ -53,7 +53,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.5
-          name: Archivo Epstein: Verdad Documentada v1.5
+          name: "Archivo Epstein: Verdad Documentada v1.5"
           body: |
             Descarga para Android de Archivo Epstein: Verdad Documentada — Epstein en Español v1.5.
             Archivo en español de los documentos públicos oficiales del caso Jeffrey Epstein (Justicia de EE. UU., tribunales y Congreso), con la regla de oro: hecho probado, acusación y teoría siempre separados, y víctimas protegidas (sin nombres, fotos ni datos de víctimas o menores). Solo mayores de edad.
