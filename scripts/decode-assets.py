@@ -18,11 +18,11 @@ for rel, encoded in manifest.items():
     print("asset", rel, target.stat().st_size)
 apk_parts = [root / "apk.b64"] + sorted(root.glob("apk-*.b64"))
 apk_parts = [p for p in apk_parts if p.exists()]
-APK_SHA256 = "dcc9dcf01a391362f000b82d5cffcd0c4e654362c54411f452a6baff67d84a55"
+APK_SHA256 = "4669212956b2116a96cff695991b8ea2caf26463c86c0d371d658ba6889d90aa"
 if apk_parts:
     encoded = "".join(p.read_text(encoding="utf-8").strip() for p in apk_parts)
     data = base64.b64decode(encoded)
     assert hashlib.sha256(data).hexdigest() == APK_SHA256, "SHA-256 del APK no coincide"
-    apk = root / "el-archivo-sin-humo.apk"
+    apk = root / "archivo-epstein-verdad-documentada.apk"
     apk.write_bytes(data)
     print("apk", apk.stat().st_size, "sha256 ok")

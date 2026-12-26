@@ -1,4 +1,4 @@
-# El Archivo Sin Humo — Epstein en Español v1.3
+# Archivo Epstein: Verdad Documentada — Epstein en Español v1.5
 
 Archivo en español de los documentos públicos oficiales del caso
 Jeffrey Epstein (Justicia de EE. UU., tribunales y Congreso), con la
@@ -6,10 +6,10 @@ regla de oro: **hecho probado, acusación y teoría siempre separados**,
 y **víctimas protegidas** — sin nombres, fotos ni datos de víctimas
 o menores. Solo mayores de edad.
 
-- App: https://elthorvalencia-collab.github.io/el-archivo-sin-humo-app/
-- Descarga: https://elthorvalencia-collab.github.io/el-archivo-sin-humo-app/descarga.html
-- iPhone: https://elthorvalencia-collab.github.io/el-archivo-sin-humo-app/app/
-- APK Android v1.3: https://github.com/elthorvalencia-collab/el-archivo-sin-humo-app/releases/download/v1.3/el-archivo-sin-humo.apk
+- App: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/
+- Descarga: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/descarga.html
+- iPhone: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/app/
+- APK Android v1.5: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v1.5/archivo-epstein-verdad-documentada.apk
 
 Incluye buscador, círculo de élites con qué se probó de cada quien,
 línea de tiempo, vuelos, mapa de lugares, documentos resumidos,
@@ -23,3 +23,6 @@ v22.4. Gratis en prueba.
 © 2026 Héctor Valencia. Los documentos oficiales enlazados
 pertenecen a sus autores públicos y se citan con crédito; esta app
 no reclama derechos sobre ellos. Ver `AUTORIA.md` y `LICENSE`.
+
+
+v1.5: cuentas de usuario (invitado, PIN, WhatsApp; Google/Facebook en preparación), panel privado del dueño 👑 con estadísticas (descargas de GitHub y, al correr `servidor/schema-archivo.sql`, usuarios/conectados del servidor compartido) y QR para compartir.

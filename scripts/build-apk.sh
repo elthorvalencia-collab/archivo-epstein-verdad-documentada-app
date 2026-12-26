@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila y firma el APK de El Archivo Sin Humo sin Gradle:
+# Compila y firma el APK de Archivo Epstein: Verdad Documentada sin Gradle:
 # aapt2 + javac + d8 + zipalign + apksigner. © 2026 Héctor Valencia.
 # La llave vive FUERA del repo, en ../archivo-epstein-en-espanol/keys/,
 # y jamás se sube ni se comparte.
@@ -13,13 +13,13 @@ ANDROID_JAR="${ANDROID_JAR:-$TOOLS/android-35/android.jar}"
 BUILD_TOOLS="${BUILD_TOOLS:-$TOOLS/android-15}"
 KEYSTORE="${KEYSTORE:-$ROOT/../archivo-epstein-en-espanol/keys/el-archivo-sin-humo.keystore}"
 KEY_PASS_FILE="${KEY_PASS_FILE:-$ROOT/../archivo-epstein-en-espanol/keys/pass.txt}"
-OUT="${OUT:-$ROOT/el-archivo-sin-humo.apk}"
+OUT="${OUT:-$ROOT/archivo-epstein-verdad-documentada.apk}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
 test -f "$ROOT/index.html"
 mkdir -p "$WORK/assets" "$WORK/classes" "$WORK/dex" "$WORK/compiled"
-for item in index.html hv-intro.js LICENSE AUTORIA.md; do
+for item in index.html hv-intro.js qr-descarga.png LICENSE AUTORIA.md; do
   cp "$ROOT/$item" "$WORK/assets/"
 done
 

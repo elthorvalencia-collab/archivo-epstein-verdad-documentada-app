@@ -1,9 +1,9 @@
 {
- "name": "El Archivo Sin Humo — Epstein en Español",
- "short_name": "Archivo Sin Humo",
- "description": "Documentos públicos del caso Epstein en español: hecho probado, acusación y teoría, siempre separados. Víctimas protegidas. © 2026 Héctor Valencia",
+ "name": "Archivo Epstein: Verdad Documentada — Epstein en Español",
+ "short_name": "Archivo Epstein",
+ "description": "Documentos públicos del caso Epstein en español: hecho probado, acusación y teoría separados. Cuentas de usuario y panel privado del dueño. Víctimas protegidas. © 2026 Héctor Valencia",
  "lang": "es-MX",
- "version": "1.3",
+ "version": "1.5",
  "start_url": ".",
  "scope": ".",
  "display": "standalone",
