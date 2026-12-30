@@ -1,4 +1,4 @@
-# Créditos de fotos — Archivo Epstein: Verdad Documentada v1.7
+# Créditos de fotos — Archivo Epstein: Verdad Documentada v1.8
 
 Todas las fotos son **ilustrativas** (lugares y temas del expediente) y de
 **licencia libre verificada**. Ninguna foto muestra víctimas, menores ni

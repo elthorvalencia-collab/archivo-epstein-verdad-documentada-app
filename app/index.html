@@ -142,6 +142,16 @@ figure.banner .cred{font-size:10px;color:rgba(230,236,255,.7)}
 @media(max-width:480px){.hero{min-height:500px}figure.banner img{height:200px}}
 @media(prefers-reduced-motion:reduce){figure.banner img{transform:none}}
 body.contrast .hero .veil{background:rgba(0,0,0,.78)}
+/* ===== v1.8 códigos de regalo ===== */
+select,textarea{width:100%;background:#0a0f26;color:#fff;border:2px solid var(--line);border-radius:14px;padding:13px;font-size:16px;font-family:inherit;margin:4px 0 10px}
+select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.giftlabel{display:block;color:var(--gold);font-weight:800;font-size:14px;margin-top:8px}
+.giftcode{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,8vw,36px);font-weight:900;letter-spacing:2px;text-align:center;color:var(--gold);background:#0a0f26;border:2px dashed var(--gold);border-radius:16px;padding:16px 8px;margin:12px 0;word-break:break-all}
+.giftitem{border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0;background:rgba(5,8,24,.35)}
+.giftitem .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;letter-spacing:1px}
+.giftbtns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.giftbtns .btn,.giftbtns .btn2{flex:1;min-width:140px;text-align:center;text-decoration:none}
+#giftCodeIn{text-transform:uppercase;letter-spacing:1px;font-family:ui-monospace,Menlo,Consolas,monospace}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -165,7 +175,7 @@ body.contrast .hero .veil{background:rgba(0,0,0,.78)}
 
 <header>
  <div class="logo" aria-label="AE Archivo Epstein">AE</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.7</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.8</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -219,7 +229,7 @@ body.contrast .hero .veil{background:rgba(0,0,0,.78)}
   <button class="tile" data-go="ruta"><span class="e">🧭</span><b>Ruta de 5 minutos</b><span>Entiende todo el caso en 5 pasos guiados</span></button>
   <button class="tile" data-go="casos"><span class="e">⚖️</span><b>Casos y juicios</b><span>Qué resolvió cada tribunal, país por país</span></button>
   <button class="tile" data-go="progreso"><span class="e">🏅</span><b>Mi progreso</b><span>Tus sellos de lector sin humo y resumen para guardar</span></button>
-  <button class="tile" data-go="cuenta"><span class="e">👤</span><b>Mi cuenta</b><span>Invitado, PIN, WhatsApp, Google o Facebook</span></button>
+  <button class="tile" data-go="cuenta"><span class="e">👤</span><b>Mi cuenta</b><span>Invitado, PIN, WhatsApp, Facebook y código de regalo 🎁</span></button>
   <button class="tile" id="shareTile"><span class="e">📲</span><b>Compartir resumen</b><span>Copia un resumen honesto para WhatsApp o Facebook</span></button>
  </div>
  <div class="card">
@@ -469,7 +479,7 @@ body.contrast .hero .veil{background:rgba(0,0,0,.78)}
  <p style="text-align:center"><img src="qr-descarga.png" alt="Código QR para descargar Archivo Epstein: Verdad Documentada" style="width:220px;max-width:80%;background:#fff;padding:10px;border-radius:16px"></p>
  <p class="note" style="text-align:center">elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/descarga.html</p></div>
  <div class="card"><h3>🔒 Qué se guarda y qué no</h3>
- <p>Sin rastreo escondido. En este celular se guarda el nombre que tú pongas, tu método de entrada y tu última visita. Tu PIN se guarda cifrado (hash), nunca en claro, y nadie te lo debe pedir por chat. Si el servidor de cuentas está encendido, el dueño ve <b>totales</b> (cuántos usuarios y visitas), nunca tu PIN ni tu contraseña. Las víctimas de este caso siguen protegidas: aquí no hay nombres ni fotos de víctimas.</p></div>
+ <p>Sin rastreo escondido. En este celular se guarda el nombre que tú pongas, tu método de entrada, tu última visita y, si canjeas un código de regalo, tu plan y su vencimiento. Tu PIN se guarda cifrado (hash), nunca en claro, y nadie te lo debe pedir por chat. Si el servidor de cuentas está encendido, el dueño ve <b>totales</b> (cuántos usuarios y visitas), nunca tu PIN ni tu contraseña. Las víctimas de este caso siguen protegidas: aquí no hay nombres ni fotos de víctimas.</p></div>
 </section>
 
 <!-- DUEÑO -->
@@ -480,7 +490,7 @@ body.contrast .hero .veil{background:rgba(0,0,0,.78)}
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.7 · Actualizado el 26 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.8 · Actualizado el 29 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -722,14 +732,14 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v1.7 · 26 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v1.8 · 29 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
  <dt>Derechos</dt><dd>© 2026 Héctor Valencia</dd>
  </dl>
  <p class="note">Si algún día un servicio externo cuesta por uso (servidor, voz IA), se te avisa antes con el precio estimado para que tú decidas. Nada se cobra solo.</p>
- <div id="ownerStats"><p class="note">📊 Cargando tus números privados…</p></div><button class="btn2" id="statsBtn">↻ Actualizar números</button> <button class="btn2" onclick="renderOwner(false)">Cerrar panel</button></div>`;loadOwnerStats();const sb=$("#statsBtn");if(sb)sb.onclick=loadOwnerStats;
+ <div id="ownerStats"><p class="note">📊 Cargando tus números privados…</p></div><button class="btn2" id="statsBtn">↻ Actualizar números</button> <button class="btn2" onclick="renderOwner(false)">Cerrar panel</button></div><div id="giftOwner"></div>`;loadOwnerStats();const sb=$("#statsBtn");if(sb)sb.onclick=loadOwnerStats;if(typeof renderGiftOwner==="function")renderGiftOwner();
 }
 $("#ownerBtn").onclick=()=>{renderOwner(false);go("dueno")};
 
@@ -822,7 +832,7 @@ renderStamps();markVisited("inicio");
 renderPeople();renderFavs();renderOwner(false);addVoice();
 if(location.hash){const id=location.hash.slice(1);if(document.getElementById("scr-"+id))go(id)}
 
-/* ===== v1.7 cuentas + panel privado ===== */
+/* ===== cuentas + panel privado (v1.7, sigue en v1.8) ===== */
 const SB_URL="https://vweddychhwlahzvaeziw.supabase.co";
 const SB_KEY="sb_publishable_C83NrGFHtGO40ve5fly8Iw_7I37UXb1";
 const GH_REPO="elthorvalencia-collab/archivo-epstein-verdad-documentada-app";
@@ -863,6 +873,7 @@ function renderCuenta(){
  <p><span class="badge b-acus">⚠ EN PREPARACIÓN</span></p>
  <p>Google sigue en preparación: Héctor ordenó no mover su correo de siempre y que los proyectos nuevos vayan en su cuenta nueva de Meta/Facebook. Mientras, entra con Facebook, invitado, PIN o WhatsApp: todo funciona igual y gratis.</p>
  <button class="btn2 btngo" id="googleBtn">🌐 Entrar con Google (en preparación)</button></div>
+ ${giftCardHtml()}
  <div class="card"><h3>👑 ¿Eres Héctor, el dueño?</h3>
  <p>El panel de administrador es solo tuyo, con tu PIN de dueño. Ningún usuario normal ve ese panel ni tus números.</p>
  <button class="btn" id="ownerBtn2">👑 Soy el dueño</button></div>`;
@@ -886,6 +897,7 @@ function renderCuenta(){
  $("#googleBtn").onclick=()=>alert("🌐 Google en preparación: Héctor ordenó no mover su correo de siempre; los proyectos nuevos van en su cuenta nueva de Meta/Facebook. Usa Facebook, invitado, PIN o WhatsApp mientras tanto.");
  $("#fbBtn").onclick=fbLogin;
  $("#ownerBtn2").onclick=()=>{renderOwner(false);go("dueno")};
+ bindGiftRedeem();
 }
 async function loadOwnerStats(){
  const box=$("#ownerStats");if(!box)return;
@@ -949,6 +961,163 @@ async function handleFbReturn(){
   setTimeout(()=>{const m=$("#fbMsg");if(m)m.textContent="📘 No se pudo leer tu perfil de Facebook ("+e.message+"). Revisa tu conexión e inténtalo de nuevo."},60);
  }
 }
+
+/* ===== v1.8 🎁 códigos de regalo (orden de Héctor 2026-12-29) =====
+   Héctor genera pases en su panel 👑 y los manda a su familia sin que
+   paguen. El servidor guarda solo el hash del código; canjear necesita
+   conexión (honesto) y activa el plan gratis en ese celular. */
+const PLANES_REGALO={vecino:{nombre:"Vecino",precio:"$29"},familia:{nombre:"Familia",precio:"$49"},negocio:{nombre:"Negocio-Escuela",precio:"$149"}};
+function durTexto(d){return d==null?"sin vencimiento":d===30?"30 días":d===180?"6 meses":d===365?"1 año":d+" días"}
+function planNombre(p){return PLANES_REGALO[p]?PLANES_REGALO[p].nombre:p}
+function getGiftPlan(){try{return JSON.parse(localStorage.getItem("ae_plan")||"null")}catch(e){return null}}
+function giftCardHtml(){
+ const g=getGiftPlan();let estado="";
+ if(g){
+  const vencido=g.vence&&Date.now()>g.vence;
+  estado=vencido
+   ?`<p><span class="badge b-no">⏳ PASE VENCIDO</span></p><p>Tu pase <b>${esc(planNombre(g.plan))}</b> venció el ${new Date(g.vence).toLocaleDateString("es-MX")}. Si Héctor te manda otro código, canjéalo aquí. Todo sigue gratis en prueba mientras tanto.</p>`
+   :`<p><span class="badge b-hecho">🎁 PASE DE REGALO ACTIVO</span></p><p>Plan <b>${esc(planNombre(g.plan))}</b> gratis en este celular${g.vence?" hasta el <b>"+new Date(g.vence).toLocaleDateString("es-MX")+"</b>":" · <b>sin vencimiento</b>"}${g.mascara?" · código "+esc(g.mascara):""}. No pagas nada por este pase: te lo regaló Héctor. 💙</p>`;
+ }
+ return `<div class="card"><h3>🎁 Tengo un código de regalo</h3>
+ ${estado}
+ <p>¿Héctor te mandó un código tipo <b>AE-XXXX-XXXX</b>? Escríbelo aquí y tu plan queda activo gratis en este celular. Necesitas internet para canjearlo, porque el código se revisa en el servidor.</p>
+ <div class="searchbar"><input id="giftCodeIn" maxlength="12" placeholder="AE-XXXX-XXXX" aria-label="Tu código de regalo" autocomplete="off"><button class="btn" id="giftRedeemBtn">Canjear 🎁</button></div>
+ <p class="note" id="giftMsg" role="status"></p></div>`;
+}
+function bindGiftRedeem(){
+ const btn=$("#giftRedeemBtn");if(!btn)return;
+ btn.onclick=async()=>{
+  const msg=$("#giftMsg"),codigo=($("#giftCodeIn").value||"").trim().toUpperCase().replace(/\s+/g,"");
+  if(!/^AE-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(codigo)){msg.textContent="✖ Ese código no se ve completo. Debe verse así: AE-XXXX-XXXX. Revisa que esté bien escrito.";return}
+  if(!navigator.onLine){msg.textContent="📶 Sin internet ahorita: para canjear tu código necesitas conexión, porque se revisa en el servidor. Conéctate e inténtalo de nuevo.";return}
+  btn.disabled=true;msg.textContent="🎁 Revisando tu código…";
+  try{
+   const r=await sbRpc("archivo_codigo_canjear",{p_codigo:codigo});
+   if(r&&r.ok){
+    const dur=r.duracion_dias==null?null:Number(r.duracion_dias);
+    localStorage.setItem("ae_plan",JSON.stringify({plan:r.plan,duracion_dias:dur,desde:Date.now(),vence:dur?Date.now()+dur*86400000:null,mascara:"AE-••••-"+codigo.slice(-4)}));
+    renderCuenta();
+    const m2=$("#giftMsg");if(m2)m2.textContent="✔ ¡Listo! Plan "+planNombre(r.plan)+" activo gratis "+(dur?"por "+durTexto(dur):"sin vencimiento")+" en este celular. ¡A disfrutarlo! 🎉";
+   }else{
+    msg.textContent="✖ "+((r&&r.mensaje)||"Ese código no se pudo canjear. Revisa que esté bien escrito.");
+   }
+  }catch(e){
+   msg.textContent=String(e&&e.message).includes("404")
+    ?"🎁 Los códigos de regalo están en preparación: falta encender esa parte del servidor. Avísale a Héctor y canjéalo en cuanto te diga."
+    :"📶 No se pudo revisar el código (sin conexión con el servidor). Revisa tu internet e inténtalo de nuevo.";
+  }finally{btn.disabled=false}
+ };
+}
+function giftShareText(codigo,plan,dur,vence){
+ return "🎁 ¡Te regalo un pase de Archivo Epstein: Verdad Documentada!\n"
+ +"Plan "+planNombre(plan)+" gratis por "+durTexto(dur)+". No pagas nada.\n"
+ +"Tu código: "+codigo+"\n"
+ +(vence?"Canjéalo antes del "+new Date(vence).toLocaleDateString("es-MX")+".\n":"")
+ +"Entra aquí: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/\n"
+ +"Luego ve a Mi cuenta → 🎁 Tengo un código de regalo, escribe el código y listo.\n"
+ +"Solo mayores de edad · © 2026 Héctor Valencia";
+}
+function renderGiftOwner(){
+ const box=$("#giftOwner");if(!box||!window._ownerPin)return;
+ box.innerHTML=`<div class="card"><h3>🎁 Códigos de regalo</h3>
+ <p>Genera un pase gratis para tu familia y mándalo por WhatsApp. Tú eliges plan, duración y cuántas veces se puede usar. El código completo se muestra <b>una sola vez</b> al generarlo (en el servidor queda guardado cifrado): cópialo y mándalo ahorita.</p>
+ <label class="giftlabel" for="giftPlan">Plan que regalas</label>
+ <select id="giftPlan">
+  <option value="vecino">Vecino ($29/mes)</option>
+  <option value="familia" selected>Familia ($49/mes)</option>
+  <option value="negocio">Negocio-Escuela ($149/mes)</option>
+ </select>
+ <label class="giftlabel" for="giftDur">Duración del pase</label>
+ <select id="giftDur">
+  <option value="30">30 días</option>
+  <option value="180" selected>6 meses</option>
+  <option value="365">1 año</option>
+  <option value="">Sin vencimiento</option>
+ </select>
+ <label class="giftlabel" for="giftUsos">¿Cuántas veces se puede usar?</label>
+ <select id="giftUsos">
+  <option value="1" selected>1 uso (una persona)</option>
+  <option value="5">5 usos</option>
+  <option value="10">10 usos</option>
+ </select>
+ <label class="giftlabel" for="giftNota">Nota: ¿para quién es? (solo la ves tú)</label>
+ <div class="searchbar"><input type="text" id="giftNota" maxlength="120" placeholder="Ej. Para mi mamá" aria-label="Nota del código"></div>
+ <button class="btn" id="giftGenBtn" style="width:100%">🎁 Generar código de regalo</button>
+ <p class="note" id="giftGenMsg" role="status"></p>
+ <div id="giftNew"></div>
+ <h3 style="margin-top:18px">📋 Códigos que has generado</h3>
+ <div id="giftList"><p class="note">Cargando tu lista privada…</p></div>
+ <button class="btn2" id="giftListBtn">↻ Actualizar lista</button></div>`;
+ $("#giftGenBtn").onclick=generateGiftCode;
+ $("#giftListBtn").onclick=loadGiftList;
+ loadGiftList();
+}
+async function generateGiftCode(){
+ const btn=$("#giftGenBtn"),msg=$("#giftGenMsg"),out=$("#giftNew");
+ if(!navigator.onLine){msg.textContent="📶 Sin internet: para generar un código necesitas conexión con el servidor.";return}
+ const plan=$("#giftPlan").value,durVal=$("#giftDur").value;
+ const dur=durVal===""?null:Number(durVal),usos=Number($("#giftUsos").value),nota=$("#giftNota").value.trim();
+ btn.disabled=true;msg.textContent="🎁 Generando tu código…";out.innerHTML="";
+ try{
+  const r=await sbRpc("archivo_codigo_generar",{p_pin:window._ownerPin,p_plan:plan,p_duracion_dias:dur,p_usos_max:usos,p_nota:nota});
+  if(r&&r.ok&&r.codigo){
+   const texto=giftShareText(r.codigo,plan,dur,r.vence);
+   msg.textContent="✔ Código generado, Héctor. Cópialo y mándalo ahorita: no se vuelve a mostrar completo.";
+   out.innerHTML=`<div class="giftcode">${esc(r.codigo)}</div>
+   <p class="note">Plan <b>${esc(planNombre(plan))}</b> gratis por <b>${esc(durTexto(dur))}</b> · ${usos} uso${usos>1?"s":""}${nota?" · para: "+esc(nota):""}${r.vence?" · canjear antes del "+new Date(r.vence).toLocaleDateString("es-MX"):""}</p>
+   <label class="giftlabel" for="giftShareTxt">Mensaje listo para mandar</label>
+   <textarea id="giftShareTxt" rows="7" readonly>${esc(texto)}</textarea>
+   <div class="giftbtns">
+    <button class="btn" id="giftCopyCode">📋 Copiar código</button>
+    <button class="btn2" id="giftCopyMsg">📋 Copiar mensaje</button>
+   </div>
+   <div class="giftbtns">
+    <a class="btn" href="https://wa.me/?text=${encodeURIComponent(texto)}" target="_blank" rel="noopener">💬 Mandar por WhatsApp</a>
+    <button class="btn2" id="giftShareBtn">📲 Compartir</button>
+   </div>`;
+   const copiar=async(t,ok)=>{try{await navigator.clipboard.writeText(t);msg.textContent=ok}catch(e){msg.textContent="No se pudo copiar solo: mantén presionado el texto y cópialo a mano, socio."}};
+   $("#giftCopyCode").onclick=()=>copiar(r.codigo,"✔ Código copiado. Pégalo donde quieras mandarlo.");
+   $("#giftCopyMsg").onclick=()=>copiar(texto,"✔ Mensaje copiado. Pégalo en WhatsApp y mándalo.");
+   $("#giftShareBtn").onclick=()=>{if(navigator.share)navigator.share({title:"🎁 Código de regalo",text:texto}).catch(()=>{});else copiar(texto,"✔ Mensaje copiado. Pégalo donde quieras compartirlo.")};
+   $("#giftNota").value="";
+   loadGiftList();
+  }else{
+   msg.textContent="✖ "+((r&&r.mensaje)||"No se pudo generar el código. Inténtalo de nuevo.");
+  }
+ }catch(e){
+  msg.textContent=String(e&&e.message).includes("404")
+   ?"🎁 Falta encender los códigos en el servidor: corre servidor/schema-archivo-codigos.sql en el Supabase compartido (una sola vez) y vuelve a intentar."
+   :"📶 No se pudo generar (sin conexión con el servidor). Revisa tu internet e inténtalo de nuevo.";
+ }finally{btn.disabled=false}
+}
+async function loadGiftList(){
+ const box=$("#giftList");if(!box||!window._ownerPin)return;
+ try{
+  const lista=await sbRpc("archivo_codigo_listar",{p_pin:window._ownerPin});
+  if(!Array.isArray(lista)){box.innerHTML=`<p class="note">🔒 El servidor no reconoció tu PIN de dueño para ver la lista. Cierra el panel y entra de nuevo con tu PIN.</p>`;return}
+  if(!lista.length){box.innerHTML=`<p class="note">Todavía no generas códigos, Héctor. El primero que generes aparecerá aquí.</p>`;return}
+  const badge={activo:'<span class="badge b-hecho">✔ ACTIVO</span>',apagado:'<span class="badge b-no">✖ APAGADO</span>',vencido:'<span class="badge b-acus">⏳ VENCIDO</span>',sin_usos:'<span class="badge b-acus">✔ YA SE USÓ</span>'};
+  box.innerHTML=lista.map(c=>`<div class="giftitem">
+   <p><span class="mono">${esc(c.mascara)}</span> ${badge[c.estado]||""}</p>
+   <p class="note">Plan <b>${esc(planNombre(c.plan))}</b> · ${esc(durTexto(c.duracion_dias))} · usados ${c.usos} de ${c.usos_max}${c.nota?" · para: "+esc(c.nota):""}<br>
+   Generado el ${new Date(c.creado).toLocaleDateString("es-MX")}${c.vence?" · canjear antes del "+new Date(c.vence).toLocaleDateString("es-MX"):" · sin vencimiento"}</p>
+   ${c.estado==="activo"?`<button class="btn2" data-gift-off="${c.id}">🚫 Apagar este código</button>`:""}
+  </div>`).join("");
+  box.querySelectorAll("[data-gift-off]").forEach(b=>b.onclick=async()=>{
+   if(!confirm("¿Apagar este código? Ya nadie lo podrá canjear."))return;
+   b.disabled=true;
+   try{
+    const r=await sbRpc("archivo_codigo_apagar",{p_pin:window._ownerPin,p_codigo:"#"+b.dataset.giftOff});
+    if(r&&r.ok)loadGiftList();else{alert((r&&r.mensaje)||"No se pudo apagar. Inténtalo de nuevo.");b.disabled=false}
+   }catch(e){alert("Sin conexión con el servidor. Revisa tu internet e inténtalo de nuevo.");b.disabled=false}
+  });
+ }catch(e){
+  box.innerHTML=String(e&&e.message).includes("404")
+   ?`<p class="note">🎁 Falta encender los códigos en el servidor: corre <b>servidor/schema-archivo-codigos.sql</b> en el Supabase compartido (una sola vez).</p>`
+   :`<p class="note">📶 No se pudo cargar la lista ahorita. Revisa tu internet y toca «Actualizar lista».</p>`;
+ }
+}
+
 
 renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 

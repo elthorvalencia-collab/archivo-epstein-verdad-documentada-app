@@ -18,7 +18,7 @@ for rel, encoded in manifest.items():
     print("asset", rel, target.stat().st_size)
 apk_parts = [root / "apk.b64"] + sorted(root.glob("apk-*.b64"))
 apk_parts = [p for p in apk_parts if p.exists()]
-APK_SHA256 = "1a683afa399616e0720f354e8911d7b5bbd01efa65f28a94f44cc1ae03f57831"
+APK_SHA256 = "ee27f004c37a3898d44c4cb15ed7a8abfbb6029296af6e3aa5f9b98069724bd7"
 if apk_parts:
     encoded = "".join(p.read_text(encoding="utf-8").strip() for p in apk_parts)
     data = base64.b64decode(encoded)

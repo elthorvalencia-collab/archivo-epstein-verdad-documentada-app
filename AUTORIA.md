@@ -9,7 +9,14 @@ citan con crédito. Esta app no reclama derechos sobre ellos, no
 publica nombres, fotos ni datos de víctimas y separa siempre hecho
 probado, acusación y teoría.
 
-Versión 1.4 — 26 de diciembre de 2026. Gratis en prueba.
+Versión 1.8 — 29 de diciembre de 2026. Gratis en prueba.
 
 
 v1.7: Facebook encendido por redirección OAuth (registrado en Meta a nombre de Héctor; funciona para el dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario, panel privado del dueño 👑 con estadísticas, QR y diseño premium.
+
+v1.8: códigos de regalo 🎁 completos por orden de Héctor (2026-12-29):
+genera pases gratis en su panel 👑 (plan Vecino/Familia/Negocio-Escuela,
+duración 30 días/6 meses/1 año/sin vencimiento, usos 1/5/10 y nota),
+con copiar/compartir por WhatsApp, lista y poder apagarlos; canje en
+Mi cuenta → «🎁 Tengo un código de regalo». Servidor archivo_codigos
+con hash del código y canje atómico (`servidor/schema-archivo-codigos.sql`).
