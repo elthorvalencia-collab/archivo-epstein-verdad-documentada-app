@@ -142,7 +142,7 @@ figure.banner .cred{font-size:10px;color:rgba(230,236,255,.7)}
 @media(max-width:480px){.hero{min-height:500px}figure.banner img{height:200px}}
 @media(prefers-reduced-motion:reduce){figure.banner img{transform:none}}
 body.contrast .hero .veil{background:rgba(0,0,0,.78)}
-/* ===== v1.8 códigos de regalo ===== */
+/* ===== v1.8 códigos de regalo (sigue en v1.9) ===== */
 select,textarea{width:100%;background:#0a0f26;color:#fff;border:2px solid var(--line);border-radius:14px;padding:13px;font-size:16px;font-family:inherit;margin:4px 0 10px}
 select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
 .giftlabel{display:block;color:var(--gold);font-weight:800;font-size:14px;margin-top:8px}
@@ -152,6 +152,34 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 .giftbtns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .giftbtns .btn,.giftbtns .btn2{flex:1;min-width:140px;text-align:center;text-decoration:none}
 #giftCodeIn{text-transform:uppercase;letter-spacing:1px;font-family:ui-monospace,Menlo,Consolas,monospace}
+
+/* ===== v1.9 completa y profesional: documental premium ===== */
+:root{--gold2:#ffe08a}
+html,body{overflow-x:hidden;max-width:100%}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;letter-spacing:.1px}
+main{max-width:920px}
+h2.sec{font-family:Georgia,'Times New Roman',serif;font-size:clamp(25px,6.5vw,34px);letter-spacing:.2px}
+.sub{font-size:15.5px;line-height:1.6}
+.hero{min-height:560px;border-radius:32px}
+.hero h2{letter-spacing:-.5px}
+.hero .kicker{background:rgba(5,8,24,.55);display:inline-block;padding:5px 12px;border:1px solid rgba(245,197,66,.55);border-radius:999px;backdrop-filter:blur(6px)}
+.card{border-radius:24px;padding:20px}
+.tile{padding:0;overflow:hidden;min-height:0;display:flex;flex-direction:column}
+.tile .thumb{width:100%;height:104px;object-fit:cover;display:block}
+.tile .tin{padding:12px 14px 14px;display:block}
+.tile .e{display:none}
+.tile b{font-family:Georgia,serif;font-size:18px}
+.gal{display:flex;max-width:100%;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gal figure{flex:0 0 78%;max-width:340px;scroll-snap-align:start}
+.gal img{height:210px}
+.galhint{font-size:12px;color:var(--mut);text-align:center;margin-top:-6px}
+figure.banner img{height:250px}
+figure.banner figcaption b{font-size:22px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.duo figure.banner{margin:0}
+.duo figure.banner img{height:170px}
+.duo figure.banner figcaption b{font-size:16px}
+@media(max-width:480px){.hero{min-height:540px}figure.banner img{height:215px}.gal figure{flex-basis:84%}.duo{grid-template-columns:1fr 1fr}.duo figure.banner img{height:150px}.tile .thumb{height:92px}}
+body.contrast .tile .thumb,body.contrast .gal img{filter:contrast(1.05)}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -175,7 +203,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 
 <header>
  <div class="logo" aria-label="AE Archivo Epstein">AE</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.8</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.9</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -205,31 +233,65 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
  <div class="rule"><b>⚖️ La regla de oro de esta app:</b> aparecer en un archivo, una foto, una agenda o un vuelo <b>no prueba un delito</b>. Solo una corte puede declarar culpable a alguien. Aquí lo vas a ver separado siempre:
   <div style="margin-top:8px"><span class="badge b-hecho">✔ HECHO PROBADO</span><span class="badge b-acus">⚠ ACUSACIÓN</span><span class="badge b-teoria">💨 TEORÍA / HUMO</span><span class="badge b-doc">📄 DOCUMENTO</span></div>
  </div>
- <div class="card"><h3>📸 Los lugares del expediente, en foto real</h3>
- <p class="note">Imágenes ilustrativas de licencia libre. Ninguna es foto de víctimas ni de personas del caso.</p>
- <div class="gal">
-  <figure><img src="fotos/isla.jpg" alt="Bahía caribeña" loading="lazy"><figcaption>Caribe<small>Shocksingularity · CC0</small></figcaption></figure>
-  <figure><img src="fotos/manhattan.jpg" alt="Manhattan" loading="lazy"><figcaption>Manhattan<small>Jakub Hałun · CC BY 4.0</small></figcaption></figure>
-  <figure><img src="fotos/paris.jpg" alt="París" loading="lazy"><figcaption>París<small>Getfunky Paris · CC BY 2.0</small></figcaption></figure>
-  <figure><img src="fotos/londres.jpg" alt="Londres" loading="lazy"><figcaption>Londres<small>Chris Schippers · Pexels</small></figcaption></figure>
-  <figure><img src="fotos/desierto.jpg" alt="Desierto de Nuevo México" loading="lazy"><figcaption>Nuevo México<small>dconvertini · CC BY-SA 2.0</small></figcaption></figure>
-  <figure><img src="fotos/avion.jpg" alt="Avión privado genérico" loading="lazy"><figcaption>Vuelos<small>Pexels · licencia libre</small></figcaption></figure>
- </div></div>
+ <div class="card"><h3>📸 El expediente en foto real · 23 imágenes de uso público</h3>
+ <p class="note">Imágenes ilustrativas de uso público verificado (dominio público, CC0, CC BY/BY-SA y Pexels), cada una con su crédito. Ninguna es foto de víctimas ni de personas del caso.</p>
+ <div class="gal" aria-label="Galería deslizable de lugares del expediente">
+  <figure><img src="fotos/capitolio.jpg" alt="Capitolio, Washington" loading="lazy" decoding="async"><figcaption>Capitolio, Washington<small>Martin Falbisoner · CC BY-SA 3.0</small></figcaption></figure>
+  <figure><img src="fotos/palmbeach.jpg" alt="Palm Beach, Florida" loading="lazy" decoding="async"><figcaption>Palm Beach, Florida<small>Michael Kagdis · CC BY-SA 3.0</small></figcaption></figure>
+  <figure><img src="fotos/virgenes.jpg" alt="Islas Vírgenes" loading="lazy" decoding="async"><figcaption>Islas Vírgenes<small>P. Hughes · CC BY-SA 4.0</small></figcaption></figure>
+  <figure><img src="fotos/isla.jpg" alt="Caribe" loading="lazy" decoding="async"><figcaption>Caribe<small>Shocksingularity · CC0</small></figcaption></figure>
+
+ <div class="duo">
+ <figure class="banner"><img src="fotos/palmbeach.jpg" alt="🌴 Palm Beach, Florida, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🌴 Palm Beach, Florida</b><span>Donde empezó la investigación en 2005.</span><br><span class="cred">Foto: Michael Kagdis, CC BY-SA 3.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+ <figure class="banner"><img src="fotos/virgenes.jpg" alt="⛵ Islas Vírgenes, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>⛵ Islas Vírgenes</b><span>Puerto y bahía, sin casas privadas.</span><br><span class="cred">Foto: P. Hughes, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+ <figure class="banner"><img src="fotos/mansion.jpg" alt="🏰 Mansión genérica, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏰 Mansión genérica</b><span>Ilustrativa: no es ninguna casa del caso.</span><br><span class="cred">Foto: Los Angeles, CC BY-SA 3.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+ <figure class="banner"><img src="fotos/santafe.jpg" alt="🌵 Santa Fe, Nuevo México, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🌵 Santa Fe, Nuevo México</b><span>Adobe del suroeste, zona del rancho.</span><br><span class="cred">Foto: Boyd Norton, dominio público, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+ </div>
+  <figure><img src="fotos/manhattan.jpg" alt="Manhattan" loading="lazy" decoding="async"><figcaption>Manhattan<small>Jakub Hałun · CC BY 4.0</small></figcaption></figure>
+  <figure><img src="fotos/mansion.jpg" alt="Mansión genérica" loading="lazy" decoding="async"><figcaption>Mansión genérica<small>Los Angeles · CC BY-SA 3.0</small></figcaption></figure>
+  <figure><img src="fotos/wallstreet.jpg" alt="Wall Street" loading="lazy" decoding="async"><figcaption>Wall Street<small>Arild Vågen · CC BY-SA 4.0</small></figcaption></figure>
+  <figure><img src="fotos/fbi.jpg" alt="Sede del FBI" loading="lazy" decoding="async"><figcaption>Sede del FBI<small>ajay_suresh / Georgfotoart · CC BY 2.0</small></figcaption></figure>
+  <figure><img src="fotos/corte.jpg" alt="Corte federal" loading="lazy" decoding="async"><figcaption>Corte federal<small>Michael Rivera · CC BY-SA 4.0</small></figcaption></figure>
+  <figure><img src="fotos/aeropuerto.jpg" alt="Pista de aeropuerto" loading="lazy" decoding="async"><figcaption>Pista de aeropuerto<small>Don Ramey Logan · CC BY 4.0</small></figcaption></figure>
+  <figure><img src="fotos/jet.jpg" alt="Jet privado genérico" loading="lazy" decoding="async"><figcaption>Jet privado genérico<small>Noah Wulf · CC BY-SA 4.0</small></figcaption></figure>
+  <figure><img src="fotos/avion.jpg" alt="Vuelos" loading="lazy" decoding="async"><figcaption>Vuelos<small>Pexels · licencia libre</small></figcaption></figure>
+
+ <figure class="banner"><img src="fotos/jet.jpg" alt="🛩️ Jet en el cielo, genérico, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🛩️ Jet en el cielo, genérico</b><span>Un registro de vuelo no prueba un delito.</span><br><span class="cred">Foto: Noah Wulf, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+ <figure class="banner"><img src="fotos/aeropuerto.jpg" alt="🛫 Pista de aeropuerto, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🛫 Pista de aeropuerto</b><span>Rutas y registros, explicados sin exagerar.</span><br><span class="cred">Foto: Don Ramey Logan, CC BY 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+  <figure><img src="fotos/santafe.jpg" alt="Santa Fe, Nuevo México" loading="lazy" decoding="async"><figcaption>Santa Fe, Nuevo México<small>Boyd Norton · dominio público</small></figcaption></figure>
+  <figure><img src="fotos/desierto.jpg" alt="Nuevo México" loading="lazy" decoding="async"><figcaption>Nuevo México<small>dconvertini · CC BY-SA 2.0</small></figcaption></figure>
+  <figure><img src="fotos/paris.jpg" alt="París" loading="lazy" decoding="async"><figcaption>París<small>Getfunky Paris · CC BY 2.0</small></figcaption></figure>
+
+ <figure class="banner"><img src="fotos/capitolio.jpg" alt="🏛️ Capitolio al anochecer, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏛️ Capitolio al anochecer</b><span>Congreso, leyes y liberaciones de documentos.</span><br><span class="cred">Foto: Martin Falbisoner, CC BY-SA 3.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+  <figure><img src="fotos/londres.jpg" alt="Londres" loading="lazy" decoding="async"><figcaption>Londres<small>Chris Schippers · Pexels</small></figcaption></figure>
+
+ <figure class="banner"><img src="fotos/wallstreet.jpg" alt="💹 Wall Street, Nueva York, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>💹 Wall Street, Nueva York</b><span>El dinero se movía entre bancos y capitales.</span><br><span class="cred">Foto: Arild Vågen, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+  <figure><img src="fotos/archivo.jpg" alt="Archivo de documentos" loading="lazy" decoding="async"><figcaption>Archivo de documentos<small>Entbert · CC BY-SA 4.0</small></figcaption></figure>
+  <figure><img src="fotos/documentos.jpg" alt="Documentos" loading="lazy" decoding="async"><figcaption>Documentos<small>Pexels · licencia libre</small></figcaption></figure>
+  <figure><img src="fotos/prensa.jpg" alt="Cámaras de prensa" loading="lazy" decoding="async"><figcaption>Cámaras de prensa<small>Mozel W. · CC BY-SA 4.0</small></figcaption></figure>
+  <figure><img src="fotos/carcel.jpg" alt="Cerca de prisión genérica" loading="lazy" decoding="async"><figcaption>Cerca de prisión genérica<small>Neil Theasby · CC BY-SA 2.0</small></figcaption></figure>
+  <figure><img src="fotos/mapa.jpg" alt="Mapa antiguo" loading="lazy" decoding="async"><figcaption>Mapa antiguo<small>Gerard van Schagen · dominio público</small></figcaption></figure>
+  <figure><img src="fotos/justicia.jpg" alt="Justicia" loading="lazy" decoding="async"><figcaption>Justicia<small>The wub · CC BY-SA 4.0</small></figcaption></figure>
+
+ <figure class="banner"><img src="fotos/corte.jpg" alt="🏛️ Corte federal genérica, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏛️ Corte federal genérica</b><span>Solo un tribunal declara culpable a alguien.</span><br><span class="cred">Foto: Michael Rivera, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+ <figure class="banner"><img src="fotos/carcel.jpg" alt="🔒 Prisión genérica, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🔒 Prisión genérica</b><span>Ilustrativa: no es la cárcel del caso.</span><br><span class="cred">Foto: Neil Theasby, CC BY-SA 2.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
+  <figure><img src="fotos/juzgado.jpg" alt="Corte Suprema EE. UU." loading="lazy" decoding="async"><figcaption>Corte Suprema EE. UU.<small>Joe Ravi · CC BY-SA 3.0</small></figcaption></figure>
+ </div><p class="galhint">👉 Desliza para ver las 23 fotos reales de uso público, todas con crédito.</p></div>
  <div class="grid">
-  <button class="tile" data-go="buscar"><span class="e">🔎</span><b>Buscador</b><span>Busca un nombre, lugar o tema y mira su etiqueta</span></button>
-  <button class="tile" data-go="personas"><span class="e">👥</span><b>El círculo</b><span>Qué se probó de cada quien, sin exagerar</span></button>
-  <button class="tile" data-go="tiempo"><span class="e">🕰️</span><b>Línea de tiempo</b><span>Del 2005 a diciembre de 2026</span></button>
-  <button class="tile" data-go="vuelos"><span class="e">✈️</span><b>Los vuelos</b><span>Qué muestran los registros y qué NO prueban</span></button>
-  <button class="tile" data-go="lugares"><span class="e">🗺️</span><b>Mapa de lugares</b><span>Isla, mansiones y ranchos del expediente</span></button>
-  <button class="tile" data-go="docs"><span class="e">📄</span><b>Documentos</b><span>Correos y archivos resumidos en español</span></button>
-  <button class="tile" data-go="pregunta"><span class="e">🤖</span><b>Pregúntale</b><span>Asistente que separa hecho, acusación y humo</span></button>
-  <button class="tile" data-go="fuentes"><span class="e">🏛️</span><b>Fuentes oficiales</b><span>Enlaces directos para verificar tú mismo</span></button>
-  <button class="tile" data-go="aprende"><span class="e">🎓</span><b>Aprende sin humo</b><span>Glosario, verificador de capturas, quiz y guía en inglés</span></button>
-  <button class="tile" data-go="dinero"><span class="e">💰</span><b>El dinero</b><span>De dónde salió su fortuna y a dónde fue a parar</span></button>
-  <button class="tile" data-go="ruta"><span class="e">🧭</span><b>Ruta de 5 minutos</b><span>Entiende todo el caso en 5 pasos guiados</span></button>
-  <button class="tile" data-go="casos"><span class="e">⚖️</span><b>Casos y juicios</b><span>Qué resolvió cada tribunal, país por país</span></button>
-  <button class="tile" data-go="progreso"><span class="e">🏅</span><b>Mi progreso</b><span>Tus sellos de lector sin humo y resumen para guardar</span></button>
-  <button class="tile" data-go="cuenta"><span class="e">👤</span><b>Mi cuenta</b><span>Invitado, PIN, WhatsApp, Facebook y código de regalo 🎁</span></button>
+  <button class="tile" data-go="buscar"><img class="thumb" src="fotos/archivo.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Buscador</b><span>Busca un nombre, lugar o tema y mira su etiqueta</span></button></span>
+  <button class="tile" data-go="personas"><img class="thumb" src="fotos/manhattan.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>El círculo</b><span>Qué se probó de cada quien, sin exagerar</span></button></span>
+  <button class="tile" data-go="tiempo"><img class="thumb" src="fotos/capitolio.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Línea de tiempo</b><span>Del 2005 a diciembre de 2026</span></button></span>
+  <button class="tile" data-go="vuelos"><img class="thumb" src="fotos/aeropuerto.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Los vuelos</b><span>Qué muestran los registros y qué NO prueban</span></button></span>
+  <button class="tile" data-go="lugares"><img class="thumb" src="fotos/palmbeach.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Mapa de lugares</b><span>Isla, mansiones y ranchos del expediente</span></button></span>
+  <button class="tile" data-go="docs"><img class="thumb" src="fotos/documentos.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Documentos</b><span>Correos y archivos resumidos en español</span></button></span>
+  <button class="tile" data-go="pregunta"><img class="thumb" src="fotos/prensa.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Pregúntale</b><span>Asistente que separa hecho, acusación y humo</span></button></span>
+  <button class="tile" data-go="fuentes"><img class="thumb" src="fotos/fbi.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Fuentes oficiales</b><span>Enlaces directos para verificar tú mismo</span></button></span>
+  <button class="tile" data-go="aprende"><img class="thumb" src="fotos/mapa.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Aprende sin humo</b><span>Glosario, verificador de capturas, quiz y guía en inglés</span></button></span>
+  <button class="tile" data-go="dinero"><img class="thumb" src="fotos/wallstreet.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>El dinero</b><span>De dónde salió su fortuna y a dónde fue a parar</span></button></span>
+  <button class="tile" data-go="ruta"><img class="thumb" src="fotos/virgenes.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Ruta de 5 minutos</b><span>Entiende todo el caso en 5 pasos guiados</span></button></span>
+  <button class="tile" data-go="casos"><img class="thumb" src="fotos/corte.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Casos y juicios</b><span>Qué resolvió cada tribunal, país por país</span></button></span>
+  <button class="tile" data-go="progreso"><img class="thumb" src="fotos/justicia.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Mi progreso</b><span>Tus sellos de lector sin humo y resumen para guardar</span></button></span>
+  <button class="tile" data-go="cuenta"><img class="thumb" src="fotos/mansion.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Mi cuenta</b><span>Invitado, PIN, WhatsApp, Facebook y código de regalo 🎁</span></button></span>
   <button class="tile" id="shareTile"><span class="e">📲</span><b>Compartir resumen</b><span>Copia un resumen honesto para WhatsApp o Facebook</span></button>
  </div>
  <div class="card">
@@ -247,6 +309,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 <!-- BUSCAR -->
 <section class="screen" id="scr-buscar">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🔎 Buscador del archivo</h2></div>
+ <figure class="banner"><img src="fotos/archivo.jpg" alt="🗄️ El archivo, caja por caja, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🗄️ El archivo, caja por caja</b><span>Millones de páginas oficiales, ordenadas y resumidas en español.</span><br><span class="cred">Foto: Entbert, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
  <p class="sub">Escribe un nombre (Clinton, Trump, Maxwell…), un lugar (isla, Palm Beach) o un tema (vuelos, Mossad, lista). Todo sale con su etiqueta.</p>
  <div class="searchbar"><input type="search" id="q" placeholder="Buscar en el archivo…" aria-label="Buscar"><button class="btn" id="qBtn">Buscar</button></div>
  <div class="chips" id="filterChips">
@@ -318,6 +381,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 <!-- PREGUNTA -->
 <section class="screen" id="scr-pregunta">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🤖 Pregúntale al archivo</h2></div>
+ <figure class="banner"><img src="fotos/prensa.jpg" alt="🎥 Pregunta como periodista, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🎥 Pregunta como periodista</b><span>Cada respuesta separa hecho probado, acusación y humo.</span><br><span class="cred">Foto: Mozel W., CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
  <p class="sub">Asistente local de esta app: responde solo con lo que trae el archivo y siempre separa hecho, acusación y teoría. No inventa.</p>
  <div class="chips" id="askChips"></div>
  <div class="chatlog" id="chatlog"></div>
@@ -347,6 +411,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 <!-- PROGRESO -->
 <section class="screen" id="scr-progreso">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🏅 Mi progreso</h2></div>
+ <figure class="banner"><img src="fotos/justicia.jpg" alt="🏅 Lector sin humo, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏅 Lector sin humo</b><span>Tus sellos por verificar antes de compartir.</span><br><span class="cred">Foto: The wub, CC BY-SA 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
  <p class="sub">Tus sellos se guardan solo en este celular. Tu cuenta vive en este celular; sin rastreo escondido.</p>
  <div class="card"><h3>🎖️ Sellos de lector sin humo</h3><div id="stamps"></div><p id="stampMsg" class="note"></p></div>
  <div class="card"><h3>🖨️ Resumen para guardar o imprimir</h3>
@@ -382,6 +447,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 <!-- RUTA -->
 <section class="screen" id="scr-ruta">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🧭 Ruta de 5 minutos</h2></div>
+ <figure class="banner"><img src="fotos/mapa.jpg" alt="🗺️ El mapa completo del caso, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🗺️ El mapa completo del caso</b><span>Cinco pasos para entenderlo sin perderte en el humo.</span><br><span class="cred">Foto: Gerard van Schagen, dominio público, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
  <p class="sub">Si es tu primera vez, sigue estos 5 pasos en orden y sales entendiendo el caso completo, sin humo.</p>
  <div id="rutaBox"></div>
  <div class="card"><h3>🔔 Novedades: qué vigilar</h3>
@@ -398,6 +464,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 <!-- APRENDE -->
 <section class="screen" id="scr-aprende">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🎓 Aprende sin humo</h2></div>
+ <figure class="banner"><img src="fotos/capitolio.jpg" alt="🏛️ Congreso y documentos públicos, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏛️ Congreso y documentos públicos</b><span>Lo que el gobierno liberó, explicado para verificar tú mismo.</span><br><span class="cred">Foto: Martin Falbisoner, CC BY-SA 3.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
  <p class="sub">Para que nadie te venda una captura como si fuera una sentencia, socio.</p>
  <div class="card">
   <h3>🕵️ Verificador de capturas virales</h3>
@@ -449,6 +516,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 <!-- FUENTES -->
 <section class="screen" id="scr-fuentes">
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🏛️ Fuentes oficiales</h2></div>
+  <figure class="banner"><img src="fotos/fbi.jpg" alt="🏛️ Justicia y FBI: fuentes oficiales, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🏛️ Justicia y FBI: fuentes oficiales</b><span>Enlaces directos al gobierno, sin intermediarios.</span><br><span class="cred">Foto: ajay_suresh / Georgfotoart, CC BY 2.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
  <p class="sub">Verifica tú mismo, socio. Estos son los enlaces reales, sin intermediarios:</p>
  <div class="card"><ul class="src" id="sources"></ul>
  <p class="note">La biblioteca oficial pide confirmar que eres mayor de edad y avisa que algunos documentos describen agresiones sexuales. Los nombres de víctimas van censurados por el gobierno. Si ves un dato personal que no debió publicarse, el propio Departamento de Justicia pide reportarlo a EFTA@usdoj.gov.</p></div>
@@ -459,8 +527,8 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
   3️⃣ ¿La persona acusada respondió? Aquí siempre te pongo su respuesta.<br>
   4️⃣ Una captura suelta sin número de documento (EFTA…) no vale: pide siempre el documento completo.</p>
  </div>
- <div class="card"><h3>📸 Créditos de fotos (licencia libre)</h3>
- <p class="note">Portada: Corte Suprema de EE. UU. al anochecer, Joe Ravi, CC BY-SA 3.0 · Caribe/Islas Vírgenes: Shocksingularity, CC0 · Manhattan: Jakub Hałun, CC BY 4.0 · París: Getfunky Paris, CC BY 2.0 · Nuevo México: dconvertini, CC BY-SA 2.0 · Justicia: The wub, CC BY-SA 4.0 (todas vía Wikimedia Commons). Londres: Chris Schippers, avión privado y documentos: Pexels, licencia libre. Son imágenes ilustrativas de lugares y temas, nunca de víctimas ni de personas del caso. Detalle completo en CREDITOS-FOTOS.md.</p></div>
+ <div class="card"><h3>📸 Créditos de fotos (23, uso público verificado)</h3>
+ <p class="note">Todas ilustrativas, nunca de víctimas ni de personas del caso. Vía Wikimedia Commons: Corte Suprema, Joe Ravi, CC BY-SA 3.0 · Capitolio, Martin Falbisoner, CC BY-SA 3.0 · FBI, ajay_suresh/Georgfotoart, CC BY 2.0 · Corte federal, Michael Rivera, CC BY-SA 4.0 · Palm Beach, Michael Kagdis, CC BY-SA 3.0 · Islas Vírgenes, P. Hughes, CC BY-SA 4.0 · Caribe, Shocksingularity, CC0 · Santa Fe, Boyd Norton, dominio público · Aeropuerto, Don Ramey Logan, CC BY 4.0 · Jet, Noah Wulf, CC BY-SA 4.0 · Mansión, Los Angeles, CC BY-SA 3.0 · Wall Street, Arild Vågen, CC BY-SA 4.0 · Prensa, Mozel W., CC BY-SA 4.0 · Archivo, Entbert, CC BY-SA 4.0 · Prisión, Neil Theasby, CC BY-SA 2.0 · Mapa antiguo, Gerard van Schagen, dominio público · Manhattan, Jakub Hałun, CC BY 4.0 · París, Getfunky Paris, CC BY 2.0 · Nuevo México, dconvertini, CC BY-SA 2.0 · Justicia, The wub, CC BY-SA 4.0. Vía Pexels, licencia libre: Londres, Chris Schippers · avión privado · documentos. Detalle completo en CREDITOS-FOTOS.md.</p></div>
  <div class="card">
   <h3>© Derechos y reglas de esta app</h3>
   <p>© 2026 Héctor Valencia. Todos los derechos reservados sobre el diseño, textos en español y organización de <b>Archivo Epstein: Verdad Documentada</b>. Los documentos oficiales pertenecen a sus autores públicos y se enlazan con crédito; esta app no reclama derechos sobre ellos.</p>
@@ -490,7 +558,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.8 · Actualizado el 29 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.9 · Actualizado el 29 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -732,7 +800,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v1.8 · 29 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v1.9 · 29 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -832,7 +900,7 @@ renderStamps();markVisited("inicio");
 renderPeople();renderFavs();renderOwner(false);addVoice();
 if(location.hash){const id=location.hash.slice(1);if(document.getElementById("scr-"+id))go(id)}
 
-/* ===== cuentas + panel privado (v1.7, sigue en v1.8) ===== */
+/* ===== cuentas + panel privado (v1.7, sigue en v1.9) ===== */
 const SB_URL="https://vweddychhwlahzvaeziw.supabase.co";
 const SB_KEY="sb_publishable_C83NrGFHtGO40ve5fly8Iw_7I37UXb1";
 const GH_REPO="elthorvalencia-collab/archivo-epstein-verdad-documentada-app";

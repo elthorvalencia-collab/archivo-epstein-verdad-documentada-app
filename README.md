@@ -1,4 +1,4 @@
-# Archivo Epstein: Verdad Documentada — Epstein en Español v1.8
+# Archivo Epstein: Verdad Documentada — Epstein en Español v1.9
 
 Archivo en español de los documentos públicos oficiales del caso
 Jeffrey Epstein (Justicia de EE. UU., tribunales y Congreso), con la
@@ -9,7 +9,7 @@ o menores. Solo mayores de edad.
 - App: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/
 - Descarga: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/app/
-- APK Android v1.8: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v1.8/archivo-epstein-verdad-documentada.apk
+- APK Android v1.9: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v1.9/archivo-epstein-verdad-documentada.apk
 
 Incluye buscador, círculo de élites con qué se probó de cada quien,
 línea de tiempo, vuelos, mapa de lugares, documentos resumidos,
@@ -29,4 +29,6 @@ pertenecen a sus autores públicos y se citan con crédito; esta app
 no reclama derechos sobre ellos. Ver `AUTORIA.md` y `LICENSE`.
 
 
-v1.8: Facebook encendido por redirección OAuth (App ID público 1820539965702494, sin App Secret; funciona para Héctor como dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario (invitado, PIN, WhatsApp), diseño premium para celulares nuevos, panel privado del dueño 👑 con estadísticas (descargas de GitHub y, al correr `servidor/schema-archivo.sql`, usuarios/conectados del servidor compartido) y QR para compartir.
+v1.9: Facebook encendido por redirección OAuth (App ID público 1820539965702494, sin App Secret; funciona para Héctor como dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario (invitado, PIN, WhatsApp), diseño premium para celulares nuevos, panel privado del dueño 👑 con estadísticas (descargas de GitHub y, al correr `servidor/schema-archivo.sql`, usuarios/conectados del servidor compartido) y QR para compartir.
+
+v1.9 completa y profesional: 23 fotos reales de uso público verificado con crédito (14 nuevas), galería deslizable, banners en cada sección y miniaturas en tarjetas; todo lo de v1.8 sigue (códigos de regalo, Facebook, panel 👑, QR).
