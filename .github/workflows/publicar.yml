@@ -1,4 +1,4 @@
-name: "Publicar Archivo Epstein: Verdad Documentada v1.8"
+name: "Publicar Archivo Epstein: Verdad Documentada v1.9"
 
 on:
   push:
@@ -49,16 +49,17 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Publicar APK Android v1.8
+      - name: Publicar APK Android v1.9
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.8
-          name: "Archivo Epstein: Verdad Documentada v1.8"
+          tag_name: v1.9
+          name: "Archivo Epstein: Verdad Documentada v1.9"
           body: |
-            Descarga para Android de Archivo Epstein: Verdad Documentada — Epstein en Español v1.8 espectacular.
+            Descarga para Android de Archivo Epstein: Verdad Documentada — Epstein en Español v1.9 espectacular.
             Archivo en español de los documentos públicos oficiales del caso Jeffrey Epstein, con hecho probado, acusación y teoría siempre separados, y víctimas protegidas. Solo mayores de edad.
             Portada cinematográfica con foto real, banners y galería de lugares con licencia libre y crédito, monograma AE, buscador, círculo, línea de tiempo, vuelos, mapa, documentos, dinero, casos, Aprende sin humo, asistente con voz, cuentas (invitado, PIN, WhatsApp, Facebook encendido), panel privado del dueño con estadísticas, QR e intro oficial Héctor Valencia v22.4. Gratis en prueba.
             🎁 Nuevo en v1.8: códigos de regalo AE para familia.
+            📸 Nuevo en v1.9: 23 fotos reales de uso público con crédito, galería y pulido profesional
             App original © 2026 Héctor Valencia. SHA-256 del APK: ver apk-sha256.txt adjunto.
           files: |
             archivo-epstein-verdad-documentada.apk
