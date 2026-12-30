@@ -9,7 +9,7 @@ citan con crédito. Esta app no reclama derechos sobre ellos, no
 publica nombres, fotos ni datos de víctimas y separa siempre hecho
 probado, acusación y teoría.
 
-Versión 1.9 — 29 de diciembre de 2026. Gratis en prueba.
+Versión 2.0 ÉPICA — 29 de diciembre de 2026. Gratis en prueba.
 
 
 v1.7: Facebook encendido por redirección OAuth (registrado en Meta a nombre de Héctor; funciona para el dueño y para todo el público cuando Meta verifique el negocio), Google en preparación, cuentas de usuario, panel privado del dueño 👑 con estadísticas, QR y diseño premium.
@@ -21,4 +21,6 @@ con copiar/compartir por WhatsApp, lista y poder apagarlos; canje en
 Mi cuenta → «🎁 Tengo un código de regalo». Servidor archivo_codigos
 con hash del código y canje atómico (`servidor/schema-archivo-codigos.sql`).
 
-v1.9 completa y profesional (2026-12-29): 14 fotos nuevas de uso público verificado con crédito (23 en total, ver CREDITOS-FOTOS.md), galería deslizable y pulido documental premium; códigos de regalo y demás funciones de v1.8 intactos.
+v1.9 completa y profesional (2026-12-29, sigue en v2.0): 14 fotos nuevas de uso público verificado con crédito (23 en total, ver CREDITOS-FOTOS.md), galería deslizable y pulido documental premium; códigos de regalo y demás funciones de v1.8 intactos.
+
+v2.0 ÉPICA (2026-12-29): diseño de cine original (portada monumental, película de 60 segundos, galería total) sobre las 23 fotos de uso público con crédito; funciones de v1.9 intactas. © 2026 Héctor Valencia.

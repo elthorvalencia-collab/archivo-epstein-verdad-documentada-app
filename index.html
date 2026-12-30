@@ -142,7 +142,7 @@ figure.banner .cred{font-size:10px;color:rgba(230,236,255,.7)}
 @media(max-width:480px){.hero{min-height:500px}figure.banner img{height:200px}}
 @media(prefers-reduced-motion:reduce){figure.banner img{transform:none}}
 body.contrast .hero .veil{background:rgba(0,0,0,.78)}
-/* ===== v1.8 códigos de regalo (sigue en v1.9) ===== */
+/* ===== v1.8 códigos de regalo (sigue en v2.0) ===== */
 select,textarea{width:100%;background:#0a0f26;color:#fff;border:2px solid var(--line);border-radius:14px;padding:13px;font-size:16px;font-family:inherit;margin:4px 0 10px}
 select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
 .giftlabel{display:block;color:var(--gold);font-weight:800;font-size:14px;margin-top:8px}
@@ -153,7 +153,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 .giftbtns .btn,.giftbtns .btn2{flex:1;min-width:140px;text-align:center;text-decoration:none}
 #giftCodeIn{text-transform:uppercase;letter-spacing:1px;font-family:ui-monospace,Menlo,Consolas,monospace}
 
-/* ===== v1.9 completa y profesional: documental premium ===== */
+/* ===== v1.9 completa y profesional (sigue en v2.0) ===== */
 :root{--gold2:#ffe08a}
 html,body{overflow-x:hidden;max-width:100%}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;letter-spacing:.1px}
 main{max-width:920px}
@@ -180,6 +180,84 @@ figure.banner figcaption b{font-size:22px}
 .duo figure.banner figcaption b{font-size:16px}
 @media(max-width:480px){.hero{min-height:540px}figure.banner img{height:215px}.gal figure{flex-basis:84%}.duo{grid-template-columns:1fr 1fr}.duo figure.banner img{height:150px}.tile .thumb{height:92px}}
 body.contrast .tile .thumb,body.contrast .gal img{filter:contrast(1.05)}
+
+/* ===== v2.0 ÉPICA: documental de cine, original de Héctor Valencia ===== */
+body{padding-bottom:118px}
+main{padding-top:0}
+.hero{min-height:calc(100svh - 64px);margin:0 -14px;border-radius:0 0 34px 34px;border-left:0;border-right:0;border-top:0}
+.hero .heroimg{transform:scale(1.14) translateY(var(--py,0px));animation:kenburns 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes kenburns{from{transform:scale(1.10) translateY(var(--py,0px))}to{transform:scale(1.22) translateY(calc(var(--py,0px) - 14px))}}
+.hero .veil{background:radial-gradient(120% 90% at 50% 30%,transparent 40%,rgba(2,3,10,.72) 100%),linear-gradient(180deg,rgba(5,8,24,.30) 0%,rgba(5,8,24,.18) 34%,rgba(5,8,24,.90) 76%,rgba(3,5,16,.99) 100%)}
+.hero .grain{position:absolute;inset:-40px;z-index:1;pointer-events:none;opacity:.10;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");animation:grain 1.1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-14px,9px)}50%{transform:translate(11px,-13px)}75%{transform:translate(-7px,-6px)}100%{transform:translate(0,0)}}
+.hero .ae{position:relative;animation:aefloat 5s ease-in-out infinite}
+.hero .ae:before{content:"";position:absolute;inset:-11px;border:2px dashed rgba(245,197,66,.85);border-radius:50%;animation:aespin 22s linear infinite}
+.hero .ae:after{content:"⚖";position:absolute;bottom:-13px;right:-13px;width:28px;height:28px;border-radius:50%;background:linear-gradient(150deg,#ffe08a,#d97706);color:#1a1200;display:grid;place-items:center;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+@keyframes aespin{to{transform:rotate(360deg)}}
+@keyframes aefloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.megatitle{font-family:Georgia,'Times New Roman',serif;font-weight:900;line-height:.98;letter-spacing:.5px;font-size:clamp(42px,12.5vw,76px);margin:14px 0 2px;background:linear-gradient(100deg,#fff7dd 0%,#f5c542 28%,#fff3c4 50%,#d97706 72%,#ffe08a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 22px rgba(0,0,0,.65));animation:goldflow 6s ease-in-out infinite}
+@keyframes goldflow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.megasub{font-family:Georgia,serif;letter-spacing:6px;font-size:clamp(13px,3.8vw,19px);color:#ffe9ad;text-transform:uppercase;text-shadow:0 3px 14px #000;margin-bottom:10px}
+.hero h2{font-size:clamp(27px,7.6vw,42px)}
+.heroacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.filmbtn{flex:1;min-width:230px;background:linear-gradient(160deg,#ffe08a,#f5c542 45%,#b45309);color:#1a1200;border:1px solid #ffe9ad;border-radius:18px;padding:16px 18px;font:inherit;font-weight:900;font-size:17px;cursor:pointer;box-shadow:0 16px 38px rgba(217,119,6,.45),inset 0 2px 0 rgba(255,255,255,.65),inset 0 -3px 0 rgba(90,45,0,.45)}
+.filmbtn:active{transform:scale(.98)}
+.soundbtn{background:rgba(5,8,24,.62);color:#ffe9ad;border:1px solid rgba(245,197,66,.6);border-radius:18px;padding:14px 16px;font:inherit;font-weight:800;cursor:pointer;backdrop-filter:blur(8px)}
+.stat b{font-variant-numeric:tabular-nums}
+.card,.tile{border-color:rgba(245,197,66,.34);background:linear-gradient(170deg,rgba(38,50,110,.82),rgba(14,20,50,.94));backdrop-filter:blur(10px);box-shadow:0 18px 42px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.14)}
+.btn{background:linear-gradient(165deg,#ffe08a,#f5c542 48%,#c2610a);box-shadow:0 14px 32px rgba(217,119,6,.4),inset 0 2px 0 rgba(255,255,255,.6),inset 0 -3px 0 rgba(90,45,0,.4)}
+.btn2{box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 22px rgba(0,0,0,.3)}
+nav.bottom{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(245,197,66,.4);border-radius:24px;box-shadow:0 20px 48px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);padding:7px 4px}
+.screen.on{animation:cineIn .55s cubic-bezier(.2,.8,.25,1)}
+@keyframes cineIn{from{opacity:0;clip-path:inset(7% 0 7% 0);transform:scale(.985) translateY(10px)}to{opacity:1;clip-path:inset(0 0 0 0);transform:none}}
+#cineBarT,#cineBarB{position:fixed;left:0;right:0;height:0;background:#000;z-index:90;pointer-events:none;transition:height .28s ease}
+#cineBarT{top:0}#cineBarB{bottom:0}
+body.cine #cineBarT,body.cine #cineBarB{height:34px}
+.gal figure,figure.banner{cursor:zoom-in}
+.gal figure img,figure.banner img{transition:transform .5s ease}
+.gal figure:hover img,figure.banner:hover img{transform:scale(1.07)}
+.filmcta{border:1px solid rgba(245,197,66,.55);background:linear-gradient(150deg,rgba(60,42,6,.92),rgba(14,20,50,.96))}
+.filmcta h3{font-family:Georgia,serif;font-size:23px}
+/* película */
+#film{position:fixed;inset:0;z-index:320;background:#000;display:none;color:#fff}
+#film.on{display:block}
+#film .fimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease;transform:scale(1.12)}
+#film .fimg.show{opacity:1;animation:fkb 11s ease-in-out infinite alternate}
+@keyframes fkb{from{transform:scale(1.08) translateY(0)}to{transform:scale(1.2) translateY(-16px)}}
+#film .fveil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.72),transparent 30%,transparent 52%,rgba(0,0,0,.94) 88%)}
+#film .ftop{position:absolute;top:0;left:0;right:0;padding:calc(14px + env(safe-area-inset-top)) 16px 0;z-index:3}
+#film .segs{display:flex;gap:6px}
+#film .seg{flex:1;height:5px;border-radius:99px;background:rgba(255,255,255,.28);overflow:hidden}
+#film .seg i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffe08a,#f5c542)}
+#film .fchap{margin-top:12px;color:#ffe9ad;font-weight:900;letter-spacing:3px;font-size:12px;text-transform:uppercase;text-shadow:0 2px 10px #000}
+#film .fbottom{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:18px 20px calc(20px + env(safe-area-inset-bottom))}
+#film .ftitle{font-family:Georgia,serif;font-size:clamp(34px,10vw,56px);line-height:1.02;margin:0 0 8px;text-shadow:0 6px 28px #000}
+#film .ftext{font-size:clamp(16px,4.6vw,20px);line-height:1.5;color:#f2f5ff;text-shadow:0 3px 16px #000;max-width:680px}
+#film .fcred{font-size:10.5px;color:rgba(235,240,255,.72);margin-top:10px}
+#film .fctrl{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+#film .fctrl button{background:rgba(5,8,24,.66);color:#fff;border:1px solid rgba(245,197,66,.65);border-radius:999px;padding:12px 18px;font:inherit;font-weight:900;cursor:pointer;backdrop-filter:blur(8px)}
+#film .fctrl button.main{background:linear-gradient(160deg,#ffe08a,#d97706);color:#1a1200;border-color:#ffe9ad}
+/* galería pantalla completa */
+#lightbox{position:fixed;inset:0;z-index:310;background:#000;display:none;color:#fff}
+#lightbox.on{display:flex;flex-direction:column}
+#lightbox .lbimgwrap{flex:1;display:grid;place-items:center;overflow:hidden;padding:54px 0 8px}
+#lightbox img{max-width:100%;max-height:100%;object-fit:contain}
+#lightbox .lbcap{padding:10px 20px calc(18px + env(safe-area-inset-bottom));text-align:center}
+#lightbox .lbcap b{font-family:Georgia,serif;font-size:21px;display:block}
+#lightbox .lbcap span{font-size:12.5px;color:#cfd8f5}
+#lightbox .lbbtn{position:absolute;top:calc(12px + env(safe-area-inset-top));z-index:4;background:rgba(5,8,24,.7);color:#fff;border:1px solid rgba(245,197,66,.6);border-radius:999px;min-width:46px;height:46px;font-size:19px;cursor:pointer}
+#lightbox #lbClose{right:14px}#lightbox #lbPrev{left:12px;top:46%;bottom:auto;transform:translateY(-50%)}#lightbox #lbNext{right:12px;top:46%;bottom:auto;transform:translateY(-50%)}
+#lbCount{position:absolute;left:16px;top:calc(24px + env(safe-area-inset-top));font-weight:800;color:#ffe9ad;text-shadow:0 2px 10px #000}
+@media(max-width:480px){.hero{min-height:calc(100svh - 58px)}}
+@media(max-height:960px){.hero .ae{width:58px;height:58px;font-size:25px;margin-bottom:8px}.megatitle{font-size:clamp(36px,11vw,58px);margin:8px 0 0}.megasub{margin-bottom:6px}.hero h2{font-size:clamp(24px,6.8vw,34px);margin:6px 0}.hero p{margin:6px 0}.stats{margin-top:10px}.stat{padding:9px 6px}.heroacts{margin-top:11px}.filmbtn{padding:13px 14px;font-size:15.5px}.hero .heroin{padding:18px 18px 14px}}
+body.contrast .hero .grain{display:none}
+body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff}
+@media(prefers-reduced-motion:reduce){
+ .hero .heroimg,#film .fimg.show,.hero .grain,.hero .ae,.hero .ae:before,.megatitle{animation:none!important}
+ .screen.on{animation:none}body.cine #cineBarT,body.cine #cineBarB{height:0}
+ #film .fimg{transition:none}.gal figure img,figure.banner img{transition:none}
+}
+
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -203,7 +281,7 @@ body.contrast .tile .thumb,body.contrast .gal img{filter:contrast(1.05)}
 
 <header>
  <div class="logo" aria-label="AE Archivo Epstein">AE</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v1.9</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v2.0 ÉPICA</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -215,17 +293,19 @@ body.contrast .tile .thumb,body.contrast .gal img{filter:contrast(1.05)}
 <!-- INICIO -->
 <section class="screen on" id="scr-inicio">
  <div class="hero">
-  <img class="heroimg" src="fotos/juzgado.jpg" alt="Columnas de un juzgado al anochecer, foto real" fetchpriority="high">
-  <div class="veil"></div>
+  <img class="heroimg" id="heroImg" src="fotos/juzgado.jpg" alt="Columnas de un juzgado al anochecer, foto real" fetchpriority="high">
+  <div class="veil"></div><div class="grain" aria-hidden="true"></div>
   <div class="heroin">
   <div class="ae" aria-hidden="true">AE</div>
-  <div class="kicker">Documentos públicos · En español claro</div>
+  <div class="kicker">🎬 Edición épica v2.0 · Documentos públicos · En español claro</div>
+  <div class="megatitle">ARCHIVO<br>EPSTEIN</div><div class="megasub">Verdad Documentada</div>
   <h2>Lo que sí se probó.<br>Lo que solo se acusó.<br>Lo que es puro humo.</h2>
   <p>Socio, aquí está el caso Epstein ordenado como debe ser: cada dato lleva su etiqueta y su fuente oficial. Nada de venderte conspiración como verdad.</p>
+  <div class="heroacts"><button class="filmbtn" id="filmBtn">🎬 Ver el expediente en 60 segundos</button><button class="soundbtn" id="soundBtn" aria-pressed="false">🔇 Sonido</button></div>
   <div class="stats">
-   <div class="stat"><b>≈3.5 M</b><span>páginas liberadas por Justicia EE. UU.</span></div>
-   <div class="stat"><b>12</b><span>paquetes oficiales de documentos</span></div>
-   <div class="stat"><b>0</b><span>nombres o fotos de víctimas aquí</span></div>
+   <div class="stat"><b data-count="3.5" data-dec="1" data-pre="≈" data-suf=" M">≈3.5 M</b><span>páginas liberadas por Justicia EE. UU.</span></div>
+   <div class="stat"><b data-count="12">12</b><span>paquetes oficiales de documentos</span></div>
+   <div class="stat"><b data-count="0">0</b><span>nombres o fotos de víctimas aquí</span></div>
   </div>
   </div>
   <div class="photocredit">Foto: Corte Suprema de EE. UU. al anochecer · Joe Ravi, CC BY-SA 3.0, Wikimedia Commons. Imagen ilustrativa; no es una foto del caso.</div>
@@ -233,8 +313,9 @@ body.contrast .tile .thumb,body.contrast .gal img{filter:contrast(1.05)}
  <div class="rule"><b>⚖️ La regla de oro de esta app:</b> aparecer en un archivo, una foto, una agenda o un vuelo <b>no prueba un delito</b>. Solo una corte puede declarar culpable a alguien. Aquí lo vas a ver separado siempre:
   <div style="margin-top:8px"><span class="badge b-hecho">✔ HECHO PROBADO</span><span class="badge b-acus">⚠ ACUSACIÓN</span><span class="badge b-teoria">💨 TEORÍA / HUMO</span><span class="badge b-doc">📄 DOCUMENTO</span></div>
  </div>
+ <div class="card filmcta"><h3>🎬 El expediente, como película</h3><p>Seis capítulos en 60 segundos con las 23 fotos de uso público y voz en español: el círculo, los vuelos, los lugares, el dinero, los casos y la verdad documentada. Toca cualquier foto de la app para verla en pantalla completa.</p><button class="filmbtn" data-film="1">▶️ Ver la película de 60 segundos</button></div>
  <div class="card"><h3>📸 El expediente en foto real · 23 imágenes de uso público</h3>
- <p class="note">Imágenes ilustrativas de uso público verificado (dominio público, CC0, CC BY/BY-SA y Pexels), cada una con su crédito. Ninguna es foto de víctimas ni de personas del caso.</p>
+ <p class="note">Toca una foto para verla en pantalla completa y deslizar. Imágenes ilustrativas de uso público verificado (dominio público, CC0, CC BY/BY-SA y Pexels), cada una con su crédito. Ninguna es foto de víctimas ni de personas del caso.</p>
  <div class="gal" aria-label="Galería deslizable de lugares del expediente">
   <figure><img src="fotos/capitolio.jpg" alt="Capitolio, Washington" loading="lazy" decoding="async"><figcaption>Capitolio, Washington<small>Martin Falbisoner · CC BY-SA 3.0</small></figcaption></figure>
   <figure><img src="fotos/palmbeach.jpg" alt="Palm Beach, Florida" loading="lazy" decoding="async"><figcaption>Palm Beach, Florida<small>Michael Kagdis · CC BY-SA 3.0</small></figcaption></figure>
@@ -558,11 +639,38 @@ body.contrast .tile .thumb,body.contrast .gal img{filter:contrast(1.05)}
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v1.9 · Actualizado el 29 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v2.0 ÉPICA · Actualizado el 29 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
 
+
+<div id="cineBarT" aria-hidden="true"></div><div id="cineBarB" aria-hidden="true"></div>
+<div id="film" role="dialog" aria-modal="true" aria-label="Película: el expediente en 60 segundos">
+ <img class="fimg" id="filmImgA" alt=""><img class="fimg" id="filmImgB" alt="">
+ <div class="fveil"></div>
+ <div class="ftop"><div class="segs" id="filmSegs"></div><div class="fchap" id="filmChap"></div></div>
+ <div class="fbottom">
+  <h2 class="ftitle" id="filmTitle"></h2>
+  <p class="ftext" id="filmText"></p>
+  <div class="fcred" id="filmCred"></div>
+  <div class="fctrl">
+   <button id="filmPrev">⏮ Capítulo</button>
+   <button id="filmPause" class="main">⏸ Pausa</button>
+   <button id="filmNext">Capítulo ⏭</button>
+   <button id="filmVoice" aria-pressed="true">🔊 Voz</button>
+   <button id="filmExit">✕ Salir</button>
+  </div>
+ </div>
+</div>
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Foto en pantalla completa">
+ <div id="lbCount"></div>
+ <button class="lbbtn" id="lbClose" aria-label="Cerrar foto">✕</button>
+ <div class="lbimgwrap"><img id="lbImg" alt=""></div>
+ <button class="lbbtn" id="lbPrev" aria-label="Foto anterior">‹</button>
+ <button class="lbbtn" id="lbNext" aria-label="Foto siguiente">›</button>
+ <div class="lbcap"><b id="lbTitle"></b><span id="lbCred"></span></div>
+</div>
 <nav class="bottom" aria-label="Menú principal">
  <button data-go="inicio" class="on"><span class="e">🏠</span>Inicio</button>
  <button data-go="buscar"><span class="e">🔎</span>Buscar</button>
@@ -800,7 +908,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v1.9 · 29 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v2.0 ÉPICA · 29 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -900,7 +1008,7 @@ renderStamps();markVisited("inicio");
 renderPeople();renderFavs();renderOwner(false);addVoice();
 if(location.hash){const id=location.hash.slice(1);if(document.getElementById("scr-"+id))go(id)}
 
-/* ===== cuentas + panel privado (v1.7, sigue en v1.9) ===== */
+/* ===== cuentas + panel privado (v1.7, sigue en v2.0) ===== */
 const SB_URL="https://vweddychhwlahzvaeziw.supabase.co";
 const SB_KEY="sb_publishable_C83NrGFHtGO40ve5fly8Iw_7I37UXb1";
 const GH_REPO="elthorvalencia-collab/archivo-epstein-verdad-documentada-app";
@@ -1191,6 +1299,126 @@ renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 
 /* v1.7 parallax suave de portada y banners */
 addEventListener("scroll",()=>{const y=scrollY;const h=document.querySelector(".heroimg");if(h&&y<700)h.style.transform="translateY("+(y*.18)+"px) scale(1.08)"},{passive:true});
+
+/* ===== v2.0 ÉPICA: película, galería total, parallax, sonido suave ===== */
+const PHOTOS=[
+ ["juzgado","Corte Suprema de EE. UU. al anochecer","Joe Ravi · CC BY-SA 3.0 · Wikimedia Commons"],
+ ["capitolio","Capitolio, Washington","Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"],
+ ["fbi","Sede del FBI","ajay_suresh / Georgfotoart · CC BY 2.0 · Wikimedia Commons"],
+ ["corte","Corte federal","Michael Rivera · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["palmbeach","Palm Beach, Florida","Michael Kagdis · CC BY-SA 3.0 · Wikimedia Commons"],
+ ["virgenes","Islas Vírgenes","P. Hughes · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["isla","Caribe","Shocksingularity · CC0 · Wikimedia Commons"],
+ ["santafe","Santa Fe, Nuevo México","Boyd Norton · Dominio público · Wikimedia Commons / NARA"],
+ ["aeropuerto","Pista de aeropuerto","Don Ramey Logan · CC BY 4.0 · Wikimedia Commons"],
+ ["jet","Jet privado genérico","Noah Wulf · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["mansion","Mansión genérica ilustrativa","Los Angeles · CC BY-SA 3.0 · Wikimedia Commons"],
+ ["wallstreet","Wall Street","Arild Vågen · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["prensa","Cámaras de prensa","Mozel W. · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["archivo","Archivo de documentos","Entbert · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["carcel","Prisión genérica ilustrativa","Neil Theasby · CC BY-SA 2.0 · Wikimedia Commons"],
+ ["mapa","Mapa antiguo del mundo","Gerard van Schagen · Dominio público · Wikimedia Commons"],
+ ["manhattan","Manhattan","Jakub Hałun · CC BY 4.0 · Wikimedia Commons"],
+ ["paris","París","Getfunky Paris · CC BY 2.0 · Wikimedia Commons"],
+ ["desierto","Desierto de Nuevo México","dconvertini · CC BY-SA 2.0 · Wikimedia Commons"],
+ ["justicia","Estatua de la Justicia","The wub · CC BY-SA 4.0 · Wikimedia Commons"],
+ ["londres","Londres, Tower Bridge","Chris Schippers · Licencia Pexels"],
+ ["avion","Avión privado genérico","Pexels · Licencia libre"],
+ ["documentos","Documentos históricos","Pexels · Licencia libre"]];
+const photoByKey=k=>PHOTOS.find(x=>x[0]===k)||PHOTOS[0];
+const reducedMotion=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* sonido suave opcional, apagado por defecto */
+let soundOn=localStorage.getItem("ae_sonido")==="1", audioCtx=null;
+function softTone(f,d,g){if(!soundOn)return;try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type="sine";o.frequency.value=f;v.gain.setValueAtTime(g||.035,audioCtx.currentTime);v.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+(d||.18));o.connect(v).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+(d||.18))}catch(e){}}
+function paintSound(){const b=$("#soundBtn");if(b){b.textContent=soundOn?"🔊 Sonido":"🔇 Sonido";b.setAttribute("aria-pressed",soundOn?"true":"false")}}
+paintSound();
+document.addEventListener("click",e=>{
+ if(e.target.closest("#soundBtn")){soundOn=!soundOn;localStorage.setItem("ae_sonido",soundOn?"1":"");paintSound();softTone(660,.22,.05);return}
+ if(e.target.closest("[data-go]")){softTone(440,.12,.025);
+  if(!reducedMotion()){document.body.classList.add("cine");clearTimeout(window.__cineT);window.__cineT=setTimeout(()=>document.body.classList.remove("cine"),340)}}
+});
+/* parallax portada */
+let ticking=false;
+addEventListener("scroll",()=>{if(ticking||reducedMotion())return;ticking=true;requestAnimationFrame(()=>{const h=$("#heroImg");if(h&&scrollY<900)h.style.setProperty("--py",Math.min(46,scrollY*.07)+"px");ticking=false})},{passive:true});
+/* estadísticas que cuentan solas */
+let counted=false;
+function countStats(){if(counted)return;counted=true;$$("[data-count]").forEach(el=>{const end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),pre=el.dataset.pre||"",suf=el.dataset.suf||"";
+ if(reducedMotion()||end===0){el.textContent=pre+end.toFixed(dec)+suf;return}
+ const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-k,3);el.textContent=pre+(end*e).toFixed(dec)+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+if(localStorage.getItem("ahs_edad")==="1")setTimeout(countStats,350);
+$("#ageYes").addEventListener("click",()=>setTimeout(countStats,250));
+/* galería pantalla completa */
+let lbIdx=0;
+function lbShow(i){lbIdx=(i+PHOTOS.length)%PHOTOS.length;const ph=PHOTOS[lbIdx];
+ $("#lbImg").src="fotos/"+ph[0]+".jpg";$("#lbImg").alt=ph[1];
+ $("#lbTitle").textContent=ph[1];
+ $("#lbCred").textContent="Foto: "+ph[2]+" · Imagen ilustrativa de uso público; no es foto del caso ni de víctimas.";
+ $("#lbCount").textContent=(lbIdx+1)+" / "+PHOTOS.length;}
+function lbOpen(key){lbShow(Math.max(0,PHOTOS.findIndex(x=>x[0]===key)));$("#lightbox").classList.add("on");document.body.style.overflow="hidden"}
+function lbClose(){$("#lightbox").classList.remove("on");document.body.style.overflow=""}
+document.addEventListener("click",e=>{const img=e.target.closest(".gal img, figure.banner img, .heroimg");
+ if(img&&!e.target.closest("#film")){const m=(img.getAttribute("src")||"").match(/fotos\/([a-z]+)\.jpg/);if(m)lbOpen(m[1])}});
+$("#lbClose").onclick=lbClose;$("#lbPrev").onclick=()=>lbShow(lbIdx-1);$("#lbNext").onclick=()=>lbShow(lbIdx+1);
+let touchX=null;
+$("#lightbox").addEventListener("touchstart",e=>touchX=e.touches[0].clientX,{passive:true});
+$("#lightbox").addEventListener("touchend",e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>45)lbShow(lbIdx+(dx<0?1:-1));touchX=null},{passive:true});
+/* película de 60 segundos: 6 capítulos x 10 s, 23 fotos */
+const FILM=[
+ {t:"El círculo",img:["manhattan","mansion","prensa","paris"],x:"Un financiero con acceso a presidentes, príncipes y millonarios. Pero aparecer junto a él no prueba un delito: eso solo lo decide una corte."},
+ {t:"Los vuelos",img:["jet","avion","aeropuerto","mapa"],x:"Los registros de vuelo dicen quién iba listado en un viaje. No prueban qué sabía, ni qué hizo, cada pasajero."},
+ {t:"Los lugares",img:["palmbeach","virgenes","isla","desierto"],x:"Palm Beach, Manhattan, el Caribe y Nuevo México: los lugares del expediente, explicados sin exagerar y sin exponer a ninguna víctima."},
+ {t:"El dinero",img:["wallstreet","documentos","archivo","londres"],x:"Cientos de millones movidos entre bancos y estructuras fiscales. Parte terminó en fondos para víctimas y acuerdos millonarios."},
+ {t:"Los casos",img:["corte","carcel","fbi","justicia"],x:"Solo dos condenas: Epstein en Florida en 2008 y Ghislaine Maxwell en 2021. Lo demás se separa con cuidado: acusación no es condena."},
+ {t:"La verdad documentada",img:["capitolio","juzgado","santafe"],x:"Tres millones y medio de páginas oficiales. Aquí cada dato lleva su etiqueta: hecho probado, acusación o teoría. Sin humo, socio."}];
+const CHAP_MS=10000;
+let filmOn=false,filmPaused=false,filmVoice=true,filmChap=0,filmStart=0,filmElapsed=0,filmTimer=null,filmLayer=0,filmImgIdx=-1;
+$("#filmSegs").innerHTML=FILM.map(()=>'<div class="seg"><i></i></div>').join("");
+function filmSpeak(txt){if(!filmVoice)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang="es-MX";u.rate=.96;const v=speechSynthesis.getVoices().find(v=>/es[-_]MX/i.test(v.lang))||speechSynthesis.getVoices().find(v=>/^es/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function filmPhoto(){const ch=FILM[filmChap],per=CHAP_MS/ch.img.length;
+ const idx=Math.min(ch.img.length-1,Math.floor(filmElapsed/per));
+ if(idx===filmImgIdx)return;filmImgIdx=idx;const ph=photoByKey(ch.img[idx]);
+ const showEl=filmLayer?$("#filmImgA"):$("#filmImgB"),hideEl=filmLayer?$("#filmImgB"):$("#filmImgA");
+ showEl.src="fotos/"+ph[0]+".jpg";showEl.alt=ph[1];
+ showEl.classList.add("show");hideEl.classList.remove("show");filmLayer=1-filmLayer;
+ $("#filmCred").textContent="Foto ilustrativa de uso público: "+ph[1]+" · "+ph[2]+". No es foto del caso ni de víctimas.";}
+function filmChapter(i,speak){filmChap=Math.max(0,Math.min(FILM.length-1,i));filmElapsed=0;filmImgIdx=-1;filmStart=performance.now();
+ const ch=FILM[filmChap];
+ $("#filmChap").textContent="Capítulo "+(filmChap+1)+" de "+FILM.length+" · El expediente en 60 segundos";
+ $("#filmTitle").textContent=ch.t;$("#filmText").textContent=ch.x;
+ $$("#filmSegs .seg i").forEach((el,j)=>el.style.width=j<filmChap?"100%":"0%");
+ filmPhoto();softTone(523,.3,.04);if(speak!==false&&!filmPaused)filmSpeak(ch.t+". "+ch.x);}
+function filmTick(){if(!filmOn||filmPaused)return;
+ filmElapsed=performance.now()-filmStart;
+ if(filmElapsed>=CHAP_MS){if(filmChap>=FILM.length-1){filmEnd();return}filmChapter(filmChap+1);return}
+ const bar=$$("#filmSegs .seg i")[filmChap];if(bar)bar.style.width=Math.min(100,filmElapsed/CHAP_MS*100)+"%";
+ filmPhoto();}
+function filmOpen(){filmOn=true;filmPaused=false;filmVoice=true;$("#filmVoice").textContent="🔊 Voz";$("#filmVoice").setAttribute("aria-pressed","true");
+ $("#filmPause").textContent="⏸ Pausa";$("#film").classList.add("on");document.body.style.overflow="hidden";
+ try{const el=$("#film");if(el.requestFullscreen)el.requestFullscreen().catch(()=>{})}catch(e){}
+ filmChapter(0);clearInterval(filmTimer);filmTimer=setInterval(filmTick,120);}
+function filmClose(){filmOn=false;clearInterval(filmTimer);try{speechSynthesis.cancel()}catch(e){}
+ $("#film").classList.remove("on");document.body.style.overflow="";
+ try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
+function filmEnd(){clearInterval(filmTimer);try{speechSynthesis.cancel()}catch(e){}
+ $$("#filmSegs .seg i").forEach(el=>el.style.width="100%");
+ $("#filmChap").textContent="Fin del recorrido";
+ $("#filmTitle").textContent="La verdad, documentada.";
+ $("#filmText").textContent="Ya tienes el mapa completo, socio: hecho probado, acusación y teoría, siempre separados. Ahora explora el archivo a tu ritmo.";
+ $("#filmPause").textContent="↻ Repetir";filmPaused=true;softTone(784,.4,.05);}
+document.addEventListener("click",e=>{if(e.target.closest("#filmBtn,[data-film]"))filmOpen()});
+$("#filmExit").onclick=filmClose;
+$("#filmNext").onclick=()=>{if(filmChap<FILM.length-1){filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap+1)}};
+$("#filmPrev").onclick=()=>{filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap-1)};
+$("#filmVoice").onclick=()=>{filmVoice=!filmVoice;$("#filmVoice").textContent=filmVoice?"🔊 Voz":"🔇 Voz";$("#filmVoice").setAttribute("aria-pressed",filmVoice?"true":"false");if(!filmVoice){try{speechSynthesis.cancel()}catch(e){}}else if(!filmPaused)filmSpeak(FILM[filmChap].t+". "+FILM[filmChap].x)};
+$("#filmPause").onclick=()=>{
+ if($("#filmPause").textContent.includes("Repetir")){filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(0);clearInterval(filmTimer);filmTimer=setInterval(filmTick,120);return}
+ filmPaused=!filmPaused;
+ if(filmPaused){filmElapsed=performance.now()-filmStart;try{speechSynthesis.cancel()}catch(e){}$("#filmPause").textContent="▶️ Seguir"}
+ else{filmStart=performance.now()-filmElapsed;$("#filmPause").textContent="⏸ Pausa";filmSpeak(FILM[filmChap].t+". "+FILM[filmChap].x)}};
+document.addEventListener("keydown",e=>{
+ if($("#lightbox").classList.contains("on")){if(e.key==="Escape")lbClose();if(e.key==="ArrowRight")lbShow(lbIdx+1);if(e.key==="ArrowLeft")lbShow(lbIdx-1)}
+ if(filmOn&&e.key==="Escape")filmClose();});
+
 </script>
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
