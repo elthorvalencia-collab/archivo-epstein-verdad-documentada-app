@@ -21,6 +21,8 @@ con copiar/compartir por WhatsApp, lista y poder apagarlos; canje en
 Mi cuenta → «🎁 Tengo un código de regalo». Servidor archivo_codigos
 con hash del código y canje atómico (`servidor/schema-archivo-codigos.sql`).
 
-v1.9 completa y profesional (2026-12-29, sigue en v2.0): 14 fotos nuevas de uso público verificado con crédito (23 en total, ver CREDITOS-FOTOS.md), galería deslizable y pulido documental premium; códigos de regalo y demás funciones de v1.8 intactos.
+v1.9 completa y profesional (2026-12-29, sigue en v2.1): 14 fotos nuevas de uso público verificado con crédito (23 en total, ver CREDITOS-FOTOS.md), galería deslizable y pulido documental premium; códigos de regalo y demás funciones de v1.8 intactos.
 
 v2.0 ÉPICA (2026-12-29): diseño de cine original (portada monumental, película de 60 segundos, galería total) sobre las 23 fotos de uso público con crédito; funciones de v1.9 intactas. © 2026 Héctor Valencia.
+
+v2.1 FLUIDA (2026-12-30): fluidez de película/audio y voz mexicana sobre v2.0 ÉPICA. © 2026 Héctor Valencia.

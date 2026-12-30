@@ -142,7 +142,7 @@ figure.banner .cred{font-size:10px;color:rgba(230,236,255,.7)}
 @media(max-width:480px){.hero{min-height:500px}figure.banner img{height:200px}}
 @media(prefers-reduced-motion:reduce){figure.banner img{transform:none}}
 body.contrast .hero .veil{background:rgba(0,0,0,.78)}
-/* ===== v1.8 códigos de regalo (sigue en v2.0) ===== */
+/* ===== v1.8 códigos de regalo (sigue en v2.1) ===== */
 select,textarea{width:100%;background:#0a0f26;color:#fff;border:2px solid var(--line);border-radius:14px;padding:13px;font-size:16px;font-family:inherit;margin:4px 0 10px}
 select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
 .giftlabel{display:block;color:var(--gold);font-weight:800;font-size:14px;margin-top:8px}
@@ -153,7 +153,7 @@ select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gol
 .giftbtns .btn,.giftbtns .btn2{flex:1;min-width:140px;text-align:center;text-decoration:none}
 #giftCodeIn{text-transform:uppercase;letter-spacing:1px;font-family:ui-monospace,Menlo,Consolas,monospace}
 
-/* ===== v1.9 completa y profesional (sigue en v2.0) ===== */
+/* ===== v1.9 completa y profesional (sigue en v2.1) ===== */
 :root{--gold2:#ffe08a}
 html,body{overflow-x:hidden;max-width:100%}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;letter-spacing:.1px}
 main{max-width:920px}
@@ -258,6 +258,28 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
  #film .fimg{transition:none}.gal figure img,figure.banner img{transition:none}
 }
 
+
+/* ===== v2.1 FLUIDA: menos tirones, voz humana mexicana ===== */
+.hero .grain{animation:none;opacity:.05}
+.hero .heroimg{animation-duration:42s}
+@keyframes kenburns{from{transform:scale(1.06) translateY(var(--py,0px))}to{transform:scale(1.13) translateY(calc(var(--py,0px) - 8px))}}
+.megatitle{animation-duration:10s}
+#film .fimg{transition:opacity .7s ease;transform:scale(1.06)}
+#film .fimg.show{animation:fkb2 15s ease-in-out infinite alternate;will-change:opacity}
+@keyframes fkb2{from{transform:scale(1.05) translateY(0)}to{transform:scale(1.11) translateY(-8px)}}
+#film .seg i{width:100%;transform:scaleX(0);transform-origin:left center}
+body.film-on .hero .heroimg,body.film-on .hero .ae,body.film-on .hero .ae:before,body.film-on .megatitle,body.film-on .hero:after{animation-play-state:paused}
+body.film-on .hero .grain{display:none}
+body.film-on header,body.film-on nav.bottom,body.film-on .card,body.film-on .tile,body.film-on .stat,body.film-on #film .fctrl button,body.film-on .soundbtn{backdrop-filter:none}
+body.fluid .hero .grain{display:none}
+body.fluid .hero .heroimg{animation:none;transform:scale(1.05)}
+body.fluid .hero:after,body.fluid .megatitle,body.fluid .hero .ae,body.fluid .hero .ae:before{animation:none}
+body.fluid header,body.fluid nav.bottom,body.fluid .card,body.fluid .tile,body.fluid .stat,body.fluid .soundbtn{backdrop-filter:none}
+body.fluid #film .fimg.show{animation:none;transform:scale(1.05)}
+body.fluid .screen.on{animation:none}
+.voicebox select{margin-bottom:8px}
+#film .fctrl{gap:8px;margin-top:12px}#film .fctrl button{padding:10px 14px;font-size:15px}
+@media(prefers-reduced-motion:reduce){#film .fimg.show{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -281,7 +303,7 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
 
 <header>
  <div class="logo" aria-label="AE Archivo Epstein">AE</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v2.0 ÉPICA</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v2.1 FLUIDA</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -297,7 +319,7 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
   <div class="veil"></div><div class="grain" aria-hidden="true"></div>
   <div class="heroin">
   <div class="ae" aria-hidden="true">AE</div>
-  <div class="kicker">🎬 Edición épica v2.0 · Documentos públicos · En español claro</div>
+  <div class="kicker">🎬 Edición épica v2.1 fluida · Documentos públicos · En español claro</div>
   <div class="megatitle">ARCHIVO<br>EPSTEIN</div><div class="megasub">Verdad Documentada</div>
   <h2>Lo que sí se probó.<br>Lo que solo se acusó.<br>Lo que es puro humo.</h2>
   <p>Socio, aquí está el caso Epstein ordenado como debe ser: cada dato lleva su etiqueta y su fuente oficial. Nada de venderte conspiración como verdad.</p>
@@ -623,6 +645,12 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">👤 Mi cuenta</h2></div>
  <p class="sub">Todo es gratis en prueba. Puedes usar la app sin cuenta, o crear tu usuario para guardar tu nombre y tus sellos en este celular.</p>
  <div id="cuentaBox"></div>
+ <div class="card voicebox"><h3>🎙️ Voz más humana, mexicana</h3>
+ <p>La app elige sola la mejor voz en español de México o latino que traiga tu celular, con ritmo natural y pausas para respirar. Si hay varias voces en español, elige la que más te guste:</p>
+ <label class="giftlabel" for="voiceSel">Voz en español de este celular</label>
+ <select id="voiceSel" aria-label="Elegir voz en español"><option value="">Automática: la más mexicana disponible</option></select>
+ <div class="giftbtns"><button class="btn" id="voiceTest">🎙️ Probar voz</button><button class="btn2" id="voiceStop">⏹ Detener voz</button></div>
+ <p class="note" id="voiceNote">Derecho, socio: la voz depende de tu celular, no de la app. Si se oye robótica, descarga la voz «Español (México)» en Ajustes → Accesibilidad → Salida de texto a voz (o en la app de voz de Google) y vuelve a probar. Ninguna voz imita a una persona real.</p></div>
  <div class="card"><h3>📲 Comparte con QR</h3>
  <p>Muestra este código y la otra persona entra directo a la descarga:</p>
  <p style="text-align:center"><img src="qr-descarga.png" alt="Código QR para descargar Archivo Epstein: Verdad Documentada" style="width:220px;max-width:80%;background:#fff;padding:10px;border-radius:16px"></p>
@@ -639,7 +667,7 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v2.0 ÉPICA · Actualizado el 29 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v2.1 FLUIDA · Actualizado el 30 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -659,6 +687,7 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
    <button id="filmPause" class="main">⏸ Pausa</button>
    <button id="filmNext">Capítulo ⏭</button>
    <button id="filmVoice" aria-pressed="true">🔊 Voz</button>
+   <button id="filmTest">🎙️ Probar voz</button>
    <button id="filmExit">✕ Salir</button>
   </div>
  </div>
@@ -682,6 +711,59 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
 <script>
 "use strict";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+
+/* ===== v2.1 voz humana mexicana: mejor voz es-MX/latina del celular ===== */
+let _voiceGen=0,_voiceCache=null,_voiceList=[];
+function _voiceScore(v){const n=(v.name||"").toLowerCase(),l=(v.lang||"").toLowerCase().replace("_","-");let sc=0;
+ if(l==="es-mx")sc+=100;else if(/^es-(us|419|gt|co|ar|cl|pe|ve|ec|bo|py|uy|cr|pa|do|pr|hn|sv|ni)/.test(l))sc+=70;else if(l.startsWith("es"))sc+=40;else return -1;
+ if(/m[eé]xico|mexican|latino|latina|am[eé]rica/.test(n))sc+=35;
+ if(/natural|neural|premium|enhanced|wavenet|online/.test(n))sc+=30;
+ if(/sabina|paulina|luciana|fernanda|valentina|camila|sof[ií]a|isabela|dalia|renata|ximena|jorge|diego|carlos|andres|andrés|miguel|pablo|juan/.test(n))sc+=18;
+ if(/google/.test(n))sc+=10;
+ if(/españa|spain|castellano|es-es/.test(n)||l==="es-es")sc-=25;
+ if(/compact|robot|espeak|pico/.test(n))sc-=40;
+ if(v.localService)sc+=4;
+ return sc}
+function spanishVoices(){try{_voiceList=(speechSynthesis.getVoices()||[]).filter(v=>_voiceScore(v)>=0).sort((a,b)=>_voiceScore(b)-_voiceScore(a))}catch(e){_voiceList=[]}return _voiceList}
+function pickVoice(){const list=spanishVoices();const saved=localStorage.getItem("ae_voz")||"";
+ const chosen=list.find(v=>(v.voiceURI||v.name)===saved);_voiceCache=chosen||list[0]||null;return _voiceCache}
+function refreshVoiceSel(){const sel=document.querySelector("#voiceSel");if(!sel)return;const list=spanishVoices();const saved=localStorage.getItem("ae_voz")||"";
+ sel.innerHTML='<option value="">Automática: la más mexicana disponible</option>'+list.map(v=>`<option value="${(v.voiceURI||v.name).replace(/"/g,"&quot;")}">${v.name} · ${v.lang}</option>`).join("");
+ sel.value=list.some(v=>(v.voiceURI||v.name)===saved)?saved:"";
+ const note=document.querySelector("#voiceNote");
+ if(note&&list.length)note.innerHTML="Voz elegida: <b>"+(pickVoice()?pickVoice().name+" ("+pickVoice().lang+")":"la del celular")+"</b>. Derecho, socio: la voz depende de tu celular. Si se oye robótica, descarga la voz «Español (México)» en Ajustes → Accesibilidad → Salida de texto a voz y vuelve a probar. Ninguna voz imita a una persona real.";
+ if(note&&!list.length&&!window.AndroidTts)note.textContent="La voz depende de tu celular y aquí no mostró voces en español. Descarga la voz «Español (México)» en Ajustes → Accesibilidad → Salida de texto a voz y vuelve a probar, socio.";}
+function splitPhrases(txt){const clean=String(txt||"").replace(/[✔⚠💨📄✖🗣️🏛️🔒🤖🎬🎙️👑🎁]/g,"").replace(/\s+/g," ").trim();
+ const parts=clean.match(/[^.!?…:;]+[.!?…:;]+["»)]?\s*|[^.!?…:;]+$/g)||[clean];const out=[];
+ for(let part of parts){part=part.trim();if(!part)continue;
+  while(part.length>150){let cut=part.lastIndexOf(", ",150);if(cut<60)cut=part.lastIndexOf(" ",150);if(cut<60)cut=150;
+   out.push(part.slice(0,cut+1).trim());part=part.slice(cut+1).trim()}
+  if(part)out.push(part)}
+ return out.filter(Boolean)}
+function stopSpeak(){_voiceGen++;try{speechSynthesis.cancel()}catch(e){}try{if(window.AndroidTts)AndroidTts.cancel()}catch(e){}}
+function speakES(txt,onDone){stopSpeak();const gen=_voiceGen;const phrases=splitPhrases(txt);let i=0;let finished=false;
+ const done=()=>{if(!finished&&gen===_voiceGen){finished=true;if(onDone)onDone()}};
+ if(!phrases.length){done();return}
+ /* En la app Android, la voz nativa es-MX suele oírse mejor que la del WebView */
+ if(window.AndroidTts&&window.AndroidTts.speakQueued){try{phrases.forEach(ph=>AndroidTts.speakQueued(ph));
+   const est=Math.min(20000,Math.max(2500,phrases.join(" ").length*78));
+   setTimeout(done,est);return}catch(e){}}
+ const next=()=>{if(gen!==_voiceGen)return;if(i>=phrases.length){done();return}
+  const u=new SpeechSynthesisUtterance(phrases[i++]);u.lang="es-MX";u.rate=.97;u.pitch=1.02;u.volume=1;
+  const v=pickVoice();if(v){u.voice=v;u.lang=v.lang||"es-MX"}
+  let advanced=false;const adv=()=>{if(advanced||gen!==_voiceGen)return;advanced=true;setTimeout(next,240)};
+  u.onend=adv;u.onerror=adv;
+  try{speechSynthesis.speak(u)}catch(e){adv();return}
+  setTimeout(adv,Math.max(4000,phrases[i-1].length*130))};
+ try{next()}catch(e){done()}}
+if("speechSynthesis" in window){try{speechSynthesis.onvoiceschanged=()=>{pickVoice();refreshVoiceSel()}}catch(e){}}
+document.addEventListener("DOMContentLoaded",()=>{pickVoice();refreshVoiceSel();
+ const sel=document.querySelector("#voiceSel");
+ if(sel)sel.onchange=()=>{localStorage.setItem("ae_voz",sel.value);pickVoice();refreshVoiceSel()};
+ const test=()=>speakES("Hola, socio. Soy la voz del Archivo Epstein. Te voy a contar lo que sí se probó, con calma y sin humo.");
+ const vt=document.querySelector("#voiceTest");if(vt)vt.onclick=test;
+ const vs=document.querySelector("#voiceStop");if(vs)vs.onclick=stopSpeak;});
+
 const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const BADGE={hecho:'<span class="badge b-hecho">✔ HECHO PROBADO</span>',acusacion:'<span class="badge b-acus">⚠ ACUSACIÓN</span>',teoria:'<span class="badge b-teoria">💨 TEORÍA / HUMO</span>',documento:'<span class="badge b-doc">📄 DOCUMENTO</span>',no:'<span class="badge b-no">✖ NO PROBADO</span>'};
 const PEOPLE=[
@@ -892,7 +974,7 @@ $("#askQ").addEventListener("keydown",e=>{if(e.key==="Enter")$("#askBtn").click(
 document.addEventListener("click",e=>{const b=e.target.closest("[data-ask]");if(b)ask(b.dataset.ask)});
 $("#voiceBtn").onclick=()=>{
  if(!lastAnswer){ask("¿Quién sí fue condenado?");return}
- try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastAnswer.replace(/[✔⚠💨📄✖🗣️🏛️🔒🤖]/g,""));u.lang="es-MX";u.rate=.95;speechSynthesis.speak(u)}catch(e){alert("Tu celular no dejó usar la voz aquí. Lee la respuesta en pantalla, socio.")}
+ try{speakES(lastAnswer)}catch(e){alert("Tu celular no dejó usar la voz aquí. Lee la respuesta en pantalla, socio.")}
 };
 ask("¿Quién sí fue condenado?");
 /* panel de dueño */
@@ -908,7 +990,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v2.0 ÉPICA · 29 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v2.1 FLUIDA · 30 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -970,7 +1052,7 @@ function addVoice(){
  $$(".card").forEach(c=>{
   if(c.querySelector(".voicecard"))return;
   const b=document.createElement("button");b.className="btn2 voicecard";b.textContent="🔊 Escuchar esta tarjeta";b.style.marginTop="10px";
-  b.onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(c.innerText.replace(/🔊 Escuchar esta tarjeta/g,"").slice(0,900));u.lang="es-MX";u.rate=.95;speechSynthesis.speak(u)}catch(e){alert("Tu celular no dejó usar la voz aquí, socio.")}};
+  b.onclick=()=>{try{speakES(c.innerText.replace(/🔊 Escuchar esta tarjeta/g,"").slice(0,900))}catch(e){alert("Tu celular no dejó usar la voz aquí, socio.")}};
   c.appendChild(b);
  });
 }
@@ -1008,7 +1090,7 @@ renderStamps();markVisited("inicio");
 renderPeople();renderFavs();renderOwner(false);addVoice();
 if(location.hash){const id=location.hash.slice(1);if(document.getElementById("scr-"+id))go(id)}
 
-/* ===== cuentas + panel privado (v1.7, sigue en v2.0) ===== */
+/* ===== cuentas + panel privado (v1.7, sigue en v2.1) ===== */
 const SB_URL="https://vweddychhwlahzvaeziw.supabase.co";
 const SB_KEY="sb_publishable_C83NrGFHtGO40ve5fly8Iw_7I37UXb1";
 const GH_REPO="elthorvalencia-collab/archivo-epstein-verdad-documentada-app";
@@ -1297,10 +1379,9 @@ async function loadGiftList(){
 
 renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 
-/* v1.7 parallax suave de portada y banners */
-addEventListener("scroll",()=>{const y=scrollY;const h=document.querySelector(".heroimg");if(h&&y<700)h.style.transform="translateY("+(y*.18)+"px) scale(1.08)"},{passive:true});
+/* v2.1: parallax único y ligero, abajo */
 
-/* ===== v2.0 ÉPICA: película, galería total, parallax, sonido suave ===== */
+/* ===== v2.0 ÉPICA + v2.1 FLUIDA: película, galería total, parallax, sonido suave ===== */
 const PHOTOS=[
  ["juzgado","Corte Suprema de EE. UU. al anochecer","Joe Ravi · CC BY-SA 3.0 · Wikimedia Commons"],
  ["capitolio","Capitolio, Washington","Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"],
@@ -1329,7 +1410,7 @@ const photoByKey=k=>PHOTOS.find(x=>x[0]===k)||PHOTOS[0];
 const reducedMotion=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* sonido suave opcional, apagado por defecto */
 let soundOn=localStorage.getItem("ae_sonido")==="1", audioCtx=null;
-function softTone(f,d,g){if(!soundOn)return;try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),v=audioCtx.createGain();o.type="sine";o.frequency.value=f;v.gain.setValueAtTime(g||.035,audioCtx.currentTime);v.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+(d||.18));o.connect(v).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+(d||.18))}catch(e){}}
+function softTone(f,d,g){if(!soundOn)return;try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==="suspended")audioCtx.resume();const t=audioCtx.currentTime,o=audioCtx.createOscillator(),v=audioCtx.createGain(),dur=d||.18,vol=Math.min(.05,g||.03);o.type="sine";o.frequency.setValueAtTime(f,t);v.gain.setValueAtTime(.0001,t);v.gain.exponentialRampToValueAtTime(vol,t+.03);v.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(v).connect(audioCtx.destination);o.start(t);o.stop(t+dur+.05)}catch(e){}}
 function paintSound(){const b=$("#soundBtn");if(b){b.textContent=soundOn?"🔊 Sonido":"🔇 Sonido";b.setAttribute("aria-pressed",soundOn?"true":"false")}}
 paintSound();
 document.addEventListener("click",e=>{
@@ -1337,9 +1418,16 @@ document.addEventListener("click",e=>{
  if(e.target.closest("[data-go]")){softTone(440,.12,.025);
   if(!reducedMotion()){document.body.classList.add("cine");clearTimeout(window.__cineT);window.__cineT=setTimeout(()=>document.body.classList.remove("cine"),340)}}
 });
-/* parallax portada */
+/* v2.1 modo fluido automático: equipo modesto o FPS bajo */
+(function(){const modest=(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||(navigator.deviceMemory&&navigator.deviceMemory<=3);
+ if(modest||reducedMotion()){document.body.classList.add("fluid");return}
+ let frames=0,last=performance.now(),slow=0;
+ const sample=t=>{const dt=t-last;last=t;if(dt>26)slow++;if(++frames<70){requestAnimationFrame(sample)}
+  else if(slow>22)document.body.classList.add("fluid")};
+ requestAnimationFrame(sample)})();
+/* parallax portada: uno solo, con rAF, apagado en película/modo fluido */
 let ticking=false;
-addEventListener("scroll",()=>{if(ticking||reducedMotion())return;ticking=true;requestAnimationFrame(()=>{const h=$("#heroImg");if(h&&scrollY<900)h.style.setProperty("--py",Math.min(46,scrollY*.07)+"px");ticking=false})},{passive:true});
+addEventListener("scroll",()=>{if(ticking||reducedMotion()||document.body.classList.contains("fluid")||document.body.classList.contains("film-on"))return;ticking=true;requestAnimationFrame(()=>{const h=$("#heroImg");if(h&&scrollY<900)h.style.setProperty("--py",Math.min(30,scrollY*.045)+"px");ticking=false})},{passive:true});
 /* estadísticas que cuentan solas */
 let counted=false;
 function countStats(){if(counted)return;counted=true;$$("[data-count]").forEach(el=>{const end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),pre=el.dataset.pre||"",suf=el.dataset.suf||"";
@@ -1353,7 +1441,8 @@ function lbShow(i){lbIdx=(i+PHOTOS.length)%PHOTOS.length;const ph=PHOTOS[lbIdx];
  $("#lbImg").src="fotos/"+ph[0]+".jpg";$("#lbImg").alt=ph[1];
  $("#lbTitle").textContent=ph[1];
  $("#lbCred").textContent="Foto: "+ph[2]+" · Imagen ilustrativa de uso público; no es foto del caso ni de víctimas.";
- $("#lbCount").textContent=(lbIdx+1)+" / "+PHOTOS.length;}
+ $("#lbCount").textContent=(lbIdx+1)+" / "+PHOTOS.length;
+ const nx=new Image();nx.decoding="async";nx.src="fotos/"+PHOTOS[(lbIdx+1)%PHOTOS.length][0]+".jpg";}
 function lbOpen(key){lbShow(Math.max(0,PHOTOS.findIndex(x=>x[0]===key)));$("#lightbox").classList.add("on");document.body.style.overflow="hidden"}
 function lbClose(){$("#lightbox").classList.remove("on");document.body.style.overflow=""}
 document.addEventListener("click",e=>{const img=e.target.closest(".gal img, figure.banner img, .heroimg");
@@ -1370,51 +1459,77 @@ const FILM=[
  {t:"El dinero",img:["wallstreet","documentos","archivo","londres"],x:"Cientos de millones movidos entre bancos y estructuras fiscales. Parte terminó en fondos para víctimas y acuerdos millonarios."},
  {t:"Los casos",img:["corte","carcel","fbi","justicia"],x:"Solo dos condenas: Epstein en Florida en 2008 y Ghislaine Maxwell en 2021. Lo demás se separa con cuidado: acusación no es condena."},
  {t:"La verdad documentada",img:["capitolio","juzgado","santafe"],x:"Tres millones y medio de páginas oficiales. Aquí cada dato lleva su etiqueta: hecho probado, acusación o teoría. Sin humo, socio."}];
-const CHAP_MS=10000;
-let filmOn=false,filmPaused=false,filmVoice=true,filmChap=0,filmStart=0,filmElapsed=0,filmTimer=null,filmLayer=0,filmImgIdx=-1;
+const CHAP_MS=10000, CHAP_MAX=17000;
+let filmOn=false,filmPaused=false,filmVoice=true,filmChap=0,filmElapsed=0,filmRaf=0,filmLayer=0,filmImgIdx=-1,filmLastT=0,filmSpeechDone=true,filmChapStart=0,filmEnded=false;
 $("#filmSegs").innerHTML=FILM.map(()=>'<div class="seg"><i></i></div>').join("");
-function filmSpeak(txt){if(!filmVoice)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang="es-MX";u.rate=.96;const v=speechSynthesis.getVoices().find(v=>/es[-_]MX/i.test(v.lang))||speechSynthesis.getVoices().find(v=>/^es/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
-function filmPhoto(){const ch=FILM[filmChap],per=CHAP_MS/ch.img.length;
+const filmFlat=FILM.flatMap((c,ci)=>c.img.map((k,ii)=>({ci,ii,k})));
+function filmPreload(key){if(!key)return;const im=new Image();im.decoding="async";im.src="fotos/"+key+".jpg";if(im.decode)im.decode().catch(()=>{})}
+function filmNextKey(){const ch=FILM[filmChap];
+ if(filmImgIdx+1<ch.img.length)return ch.img[filmImgIdx+1];
+ if(filmChap+1<FILM.length)return FILM[filmChap+1].img[0];return null}
+function filmSpeakChapter(){if(!filmVoice){filmSpeechDone=true;return}
+ filmSpeechDone=false;const ch=FILM[filmChap];
+ speakES(ch.t+". "+ch.x,()=>{filmSpeechDone=true})}
+function filmPhoto(force){const ch=FILM[filmChap],per=CHAP_MS/ch.img.length;
  const idx=Math.min(ch.img.length-1,Math.floor(filmElapsed/per));
- if(idx===filmImgIdx)return;filmImgIdx=idx;const ph=photoByKey(ch.img[idx]);
+ if(idx===filmImgIdx&&!force)return;filmImgIdx=idx;const ph=photoByKey(ch.img[idx]);
  const showEl=filmLayer?$("#filmImgA"):$("#filmImgB"),hideEl=filmLayer?$("#filmImgB"):$("#filmImgA");
- showEl.src="fotos/"+ph[0]+".jpg";showEl.alt=ph[1];
- showEl.classList.add("show");hideEl.classList.remove("show");filmLayer=1-filmLayer;
- $("#filmCred").textContent="Foto ilustrativa de uso público: "+ph[1]+" · "+ph[2]+". No es foto del caso ni de víctimas.";}
-function filmChapter(i,speak){filmChap=Math.max(0,Math.min(FILM.length-1,i));filmElapsed=0;filmImgIdx=-1;filmStart=performance.now();
+ const swap=()=>{if(!filmOn)return;showEl.classList.add("show");hideEl.classList.remove("show");filmLayer=1-filmLayer;
+  $("#filmCred").textContent="Foto ilustrativa de uso público: "+ph[1]+" · "+ph[2]+". No es foto del caso ni de víctimas.";
+  filmPreload(filmNextKey())};
+ if(showEl.dataset.key===ph[0]&&showEl.complete){swap();return}
+ showEl.dataset.key=ph[0];showEl.alt=ph[1];showEl.decoding="async";
+ let swapped=false;const once=()=>{if(!swapped){swapped=true;swap()}};
+ showEl.onload=()=>{if(showEl.decode)showEl.decode().then(once).catch(once);else once()};
+ showEl.onerror=once;showEl.src="fotos/"+ph[0]+".jpg";
+ if(showEl.complete&&showEl.naturalWidth)once();
+ setTimeout(once,900)}
+function filmChapter(i){filmChap=Math.max(0,Math.min(FILM.length-1,i));filmElapsed=0;filmImgIdx=-1;filmEnded=false;
  const ch=FILM[filmChap];
  $("#filmChap").textContent="Capítulo "+(filmChap+1)+" de "+FILM.length+" · El expediente en 60 segundos";
  $("#filmTitle").textContent=ch.t;$("#filmText").textContent=ch.x;
- $$("#filmSegs .seg i").forEach((el,j)=>el.style.width=j<filmChap?"100%":"0%");
- filmPhoto();softTone(523,.3,.04);if(speak!==false&&!filmPaused)filmSpeak(ch.t+". "+ch.x);}
-function filmTick(){if(!filmOn||filmPaused)return;
- filmElapsed=performance.now()-filmStart;
- if(filmElapsed>=CHAP_MS){if(filmChap>=FILM.length-1){filmEnd();return}filmChapter(filmChap+1);return}
- const bar=$$("#filmSegs .seg i")[filmChap];if(bar)bar.style.width=Math.min(100,filmElapsed/CHAP_MS*100)+"%";
- filmPhoto();}
-function filmOpen(){filmOn=true;filmPaused=false;filmVoice=true;$("#filmVoice").textContent="🔊 Voz";$("#filmVoice").setAttribute("aria-pressed","true");
- $("#filmPause").textContent="⏸ Pausa";$("#film").classList.add("on");document.body.style.overflow="hidden";
- try{const el=$("#film");if(el.requestFullscreen)el.requestFullscreen().catch(()=>{})}catch(e){}
- filmChapter(0);clearInterval(filmTimer);filmTimer=setInterval(filmTick,120);}
-function filmClose(){filmOn=false;clearInterval(filmTimer);try{speechSynthesis.cancel()}catch(e){}
- $("#film").classList.remove("on");document.body.style.overflow="";
- try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
-function filmEnd(){clearInterval(filmTimer);try{speechSynthesis.cancel()}catch(e){}
- $$("#filmSegs .seg i").forEach(el=>el.style.width="100%");
+ $$("#filmSegs .seg i").forEach((el,j)=>el.style.transform="scaleX("+(j<filmChap?1:0)+")");
+ filmPreload(ch.img[0]);filmPreload(ch.img[1]);
+ filmPhoto(true);softTone(523,.3,.035);
+ if(!filmPaused)filmSpeakChapter();else{stopSpeak();filmSpeechDone=true}}
+function filmLoop(t){if(!filmOn)return;filmRaf=requestAnimationFrame(filmLoop);
+ if(filmPaused||filmEnded){filmLastT=t;return}
+ const dt=Math.min(100,Math.max(0,t-(filmLastT||t)));filmLastT=t;filmElapsed+=dt;
+ const dur=filmVoice?CHAP_MAX:CHAP_MS;
+ const bar=$$("#filmSegs .seg i")[filmChap];
+ if(bar)bar.style.transform="scaleX("+Math.min(1,filmElapsed/(filmSpeechDone?CHAP_MS:dur))+")";
+ filmPhoto();
+ if(filmElapsed>=CHAP_MS&&(filmSpeechDone||filmElapsed>=CHAP_MAX)){
+  if(filmChap>=FILM.length-1){filmEnd();return}
+  filmChapter(filmChap+1)}}
+function filmOpen(){stopSpeak();filmOn=true;filmPaused=false;filmVoice=true;filmEnded=false;
+ $("#filmVoice").textContent="🔊 Voz";$("#filmVoice").setAttribute("aria-pressed","true");
+ $("#filmPause").textContent="⏸ Pausa";$("#film").classList.add("on");
+ document.body.classList.add("film-on");document.body.style.overflow="hidden";
+ filmLastT=performance.now();filmChapter(0);
+ cancelAnimationFrame(filmRaf);filmRaf=requestAnimationFrame(filmLoop)}
+function filmClose(){filmOn=false;filmEnded=false;cancelAnimationFrame(filmRaf);stopSpeak();
+ $("#film").classList.remove("on");document.body.classList.remove("film-on");document.body.style.overflow=""}
+function filmEnd(){filmEnded=true;filmPaused=true;stopSpeak();
+ $$("#filmSegs .seg i").forEach(el=>el.style.transform="scaleX(1)");
  $("#filmChap").textContent="Fin del recorrido";
  $("#filmTitle").textContent="La verdad, documentada.";
  $("#filmText").textContent="Ya tienes el mapa completo, socio: hecho probado, acusación y teoría, siempre separados. Ahora explora el archivo a tu ritmo.";
- $("#filmPause").textContent="↻ Repetir";filmPaused=true;softTone(784,.4,.05);}
+ $("#filmPause").textContent="↻ Repetir";softTone(784,.4,.04)}
 document.addEventListener("click",e=>{if(e.target.closest("#filmBtn,[data-film]"))filmOpen()});
 $("#filmExit").onclick=filmClose;
-$("#filmNext").onclick=()=>{if(filmChap<FILM.length-1){filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap+1)}};
+$("#filmTest").onclick=()=>{const was=filmVoice;filmVoice=true;
+ speakES("Hola, socio. Soy la voz del Archivo Epstein. Te voy a contar lo que sí se probó, con calma y sin humo.",()=>{if(was&&filmOn&&!filmPaused&&!filmEnded)filmSpeakChapter()})};
+$("#filmNext").onclick=()=>{if(filmChap<FILM.length-1){filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap+1)}else filmEnd()};
 $("#filmPrev").onclick=()=>{filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap-1)};
-$("#filmVoice").onclick=()=>{filmVoice=!filmVoice;$("#filmVoice").textContent=filmVoice?"🔊 Voz":"🔇 Voz";$("#filmVoice").setAttribute("aria-pressed",filmVoice?"true":"false");if(!filmVoice){try{speechSynthesis.cancel()}catch(e){}}else if(!filmPaused)filmSpeak(FILM[filmChap].t+". "+FILM[filmChap].x)};
+$("#filmVoice").onclick=()=>{filmVoice=!filmVoice;$("#filmVoice").textContent=filmVoice?"🔊 Voz":"🔇 Voz";$("#filmVoice").setAttribute("aria-pressed",filmVoice?"true":"false");
+ if(!filmVoice){stopSpeak();filmSpeechDone=true}else if(!filmPaused&&!filmEnded)filmSpeakChapter()};
 $("#filmPause").onclick=()=>{
- if($("#filmPause").textContent.includes("Repetir")){filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(0);clearInterval(filmTimer);filmTimer=setInterval(filmTick,120);return}
+ if(filmEnded){filmPaused=false;filmEnded=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(0);return}
  filmPaused=!filmPaused;
- if(filmPaused){filmElapsed=performance.now()-filmStart;try{speechSynthesis.cancel()}catch(e){}$("#filmPause").textContent="▶️ Seguir"}
- else{filmStart=performance.now()-filmElapsed;$("#filmPause").textContent="⏸ Pausa";filmSpeak(FILM[filmChap].t+". "+FILM[filmChap].x)}};
+ if(filmPaused){stopSpeak();$("#filmPause").textContent="▶️ Seguir"}
+ else{$("#filmPause").textContent="⏸ Pausa";filmLastT=performance.now();filmSpeakChapter()}};
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&filmOn&&!filmPaused&&!filmEnded)$("#filmPause").click()});
 document.addEventListener("keydown",e=>{
  if($("#lightbox").classList.contains("on")){if(e.key==="Escape")lbClose();if(e.key==="ArrowRight")lbShow(lbIdx+1);if(e.key==="ArrowLeft")lbShow(lbIdx-1)}
  if(filmOn&&e.key==="Escape")filmClose();});

@@ -1,4 +1,4 @@
-# Créditos de fotos — Archivo Epstein: Verdad Documentada v2.0 ÉPICA
+# Créditos de fotos — Archivo Epstein: Verdad Documentada v2.1 FLUIDA
 
 Todas las fotos son **ilustrativas** (lugares y temas del expediente) y de
 **uso público verificado una por una**: dominio público, CC0, CC BY,

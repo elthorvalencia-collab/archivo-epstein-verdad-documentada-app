@@ -15,7 +15,7 @@ import android.webkit.WebViewClient;
 import java.util.Locale;
 
 /**
- * Archivo Epstein: Verdad Documentada v1.6 — © 2026 Héctor Valencia.
+ * Archivo Epstein: Verdad Documentada v2.1 FLUIDA — © 2026 Héctor Valencia.
  * WebView con la app en assets (index.html + hv-intro.js v22.4):
  * funciona sin internet. Los enlaces a fuentes oficiales salen al
  * navegador del teléfono. Voz: speechSynthesis del WebView y, si el
@@ -31,7 +31,19 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void speak(String text) {
             if (tts != null && ttsReady && text != null) {
-                tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "archivo-sin-humo");
+                tts.setSpeechRate(0.97f);
+                tts.setPitch(1.02f);
+                tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "archivo-epstein");
+            }
+        }
+        @JavascriptInterface
+        public void speakQueued(String text) {
+            // Frases cortas en cola: pausas de respiración, sin solapar voces.
+            if (tts != null && ttsReady && text != null) {
+                tts.setSpeechRate(0.97f);
+                tts.setPitch(1.02f);
+                tts.speak(text, TextToSpeech.QUEUE_ADD, null,
+                        "archivo-epstein-" + System.nanoTime());
             }
         }
         @JavascriptInterface
@@ -75,12 +87,19 @@ public class MainActivity extends Activity {
             if (status == TextToSpeech.SUCCESS) {
                 int r = tts.setLanguage(new Locale("es", "MX"));
                 if (r == TextToSpeech.LANG_MISSING_DATA || r == TextToSpeech.LANG_NOT_SUPPORTED) {
-                    tts.setLanguage(new Locale("es", "ES"));
+                    // Respaldo latino antes que castellano de España.
+                    r = tts.setLanguage(new Locale("es", "US"));
+                    if (r == TextToSpeech.LANG_MISSING_DATA || r == TextToSpeech.LANG_NOT_SUPPORTED) {
+                        tts.setLanguage(new Locale("es", "ES"));
+                    }
                 }
+                tts.setSpeechRate(0.97f);
+                tts.setPitch(1.02f);
                 ttsReady = true;
             }
         });
         web = new WebView(this);
+        web.setLayerType(android.view.View.LAYER_TYPE_HARDWARE, null);
         WebSettings settings = web.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -117,6 +136,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onPause() {
+        if (tts != null) tts.stop();
         if (web != null) web.onPause();
         super.onPause();
     }
