@@ -259,7 +259,7 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
 }
 
 
-/* ===== v3.0 ÉPICA MÁXIMA: menos tirones, voz humana mexicana ===== */
+/* ===== v3.1 SÚPER COMPLETA: menos tirones, voz humana mexicana ===== */
 .hero .grain{animation:none;opacity:.05}
 .hero .heroimg{animation-duration:42s}
 @keyframes kenburns{from{transform:scale(1.06) translateY(var(--py,0px))}to{transform:scale(1.13) translateY(calc(var(--py,0px) - 8px))}}
@@ -281,7 +281,7 @@ body.fluid .screen.on{animation:none}
 #film .fctrl{gap:8px;margin-top:12px}#film .fctrl button{padding:10px 14px;font-size:15px}
 @media(prefers-reduced-motion:reduce){#film .fimg.show{animation:none}}
 
-/* ===== v3.0 ÉPICA MÁXIMA (fluidez v2.2 intocable) ===== */
+/* ===== v3.1 SÚPER COMPLETA (fluidez v2.2 intocable) ===== */
 #goldDust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.85}
 .hero .heroin{z-index:3}
 .megatitle{background-size:220% 100%}
@@ -339,6 +339,26 @@ body.fluid .meter i{transition:none}
 .screen.on{animation:scrIn .38s ease}
 @keyframes scrIn{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:none}}
 body.fluid .screen.on{animation:none}
+
+/* ===== v3.1 SÚPER COMPLETA: realismo, menú claro, voz masculina AE ===== */
+.hero .heroimg{filter:saturate(1.12) contrast(1.06)}
+figure.banner img,.gal img,.tile .thumb{filter:saturate(1.1) contrast(1.05)}
+details.acc{background:linear-gradient(170deg,rgba(38,50,110,.82),rgba(14,20,50,.94));border:1px solid rgba(245,197,66,.34);border-radius:20px;padding:6px 16px;margin:10px 0}
+details.acc summary{cursor:pointer;font-weight:800;font-size:17px;padding:12px 0;list-style:none}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary:after{content:" ▾";color:var(--gold)}
+details.acc[open ] summary:after{content:" ▴"}
+details.acc p{color:#e3e9ff;margin:6px 0 12px}
+.cmp{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0}
+.cmp th,.cmp td{border:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}
+.cmp th{color:var(--gold);background:rgba(5,8,24,.5)}
+.menuchips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.menuchips a{background:var(--card2);border:1px solid rgba(245,197,66,.45);color:var(--txt);border-radius:999px;padding:10px 14px;font-weight:800;text-decoration:none;font-size:14px}
+.bigback{position:sticky;top:70px;z-index:30}
+.voiceae{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.voiceae .btn,.voiceae .btn2{flex:1;min-width:150px}
+body.big details.acc summary{font-size:20px}body.big .cmp{font-size:17px}
+@media(max-width:480px){.cmp{font-size:13.5px}.cmp th,.cmp td{padding:7px}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -362,7 +382,7 @@ body.fluid .screen.on{animation:none}
 
 <header>
  <div class="logo" aria-label="AE Archivo Epstein">AE</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v3.0 ÉPICA MÁXIMA</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v3.1 SÚPER COMPLETA</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -378,7 +398,7 @@ body.fluid .screen.on{animation:none}
   <div class="veil"></div><div class="grain" aria-hidden="true"></div><canvas id="goldDust" aria-hidden="true"></canvas>
   <div class="heroin">
   <div class="ae" aria-hidden="true">AE</div>
-  <div class="kicker">🎬 Edición v3.0 ÉPICA MÁXIMA · fluida, sin tirones · Documentos públicos · En español claro</div>
+  <div class="kicker">🎬 Edición v3.1 SÚPER COMPLETA · voz de hombre AE en todo · fluida, sin tirones · Documentos públicos · En español claro</div>
   <div class="megatitle">ARCHIVO<br>EPSTEIN</div><div class="megasub">Verdad Documentada</div>
   <h2>Lo que sí se probó.<br>Lo que solo se acusó.<br>Lo que es puro humo.</h2>
   <p>Socio, aquí está el caso Epstein ordenado como debe ser: cada dato lleva su etiqueta y su fuente oficial. Nada de venderte conspiración como verdad.</p>
@@ -452,6 +472,7 @@ body.fluid .screen.on{animation:none}
   <figure><img src="fotos/juzgado.jpg" alt="Corte Suprema EE. UU." loading="lazy" decoding="async"><figcaption>Corte Suprema EE. UU.<small>Joe Ravi · CC BY-SA 3.0</small></figcaption></figure>
  </div><p class="galhint">👉 Desliza para ver las 23 fotos reales de uso público, todas con crédito.</p></div>
  <div class="grid">
+  <button class="tile" data-go="completo"><img class="thumb" src="fotos/juzgado.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>🗂️ SÚPER COMPLETO v3.1</b><span>Todo junto: personas, años, mitos, FAQ, glosario, comparadores y quiz</span></span></button>
   <button class="tile" data-go="buscar"><img class="thumb" src="fotos/archivo.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Buscador</b><span>Busca un nombre, lugar o tema y mira su etiqueta</span></button></span>
   <button class="tile" data-go="personas"><img class="thumb" src="fotos/manhattan.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>El círculo</b><span>Qué se probó de cada quien, sin exagerar</span></button></span>
   <button class="tile" data-go="tiempo"><img class="thumb" src="fotos/capitolio.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Línea de tiempo</b><span>Del 2005 a diciembre de 2026</span></button></span>
@@ -716,12 +737,10 @@ body.fluid .screen.on{animation:none}
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">👤 Mi cuenta</h2></div>
  <p class="sub">Todo es gratis en prueba. Puedes usar la app sin cuenta, o crear tu usuario para guardar tu nombre y tus sellos en este celular.</p>
  <div id="cuentaBox"></div>
- <div class="card voicebox"><h3>🎙️ Voz más humana, mexicana</h3>
- <p>La app elige sola la mejor voz en español de México o latino que traiga tu celular, con ritmo natural y pausas para respirar. Si hay varias voces en español, elige la que más te guste:</p>
- <label class="giftlabel" for="voiceSel">🎙️ Voz AE propia del proyecto (grabada, libre de derechos)</label>
- <select id="voiceSel" style="display:none" aria-label="Elegir voz en español"><option value="">Voz AE mexicana — única de Archivo Epstein</option></select>
+ <div class="card voicebox"><h3>🎙️ Voz AE de hombre, la del documental</h3>
+ <p>En todo el proyecto se oye la <b>misma voz masculina grabada</b> de los capítulos del documental. Nada de voz de mujer ni voz del celular: audio propio, libre de derechos y único de Archivo Epstein.</p>
  <div class="giftbtns"><button class="btn" id="voiceTest">🎙️ Probar voz</button><button class="btn2" id="voiceStop">⏹ Detener voz</button></div>
- <p class="note" id="voiceNote">Derecho, socio: la voz depende de tu celular, no de la app. Si se oye robótica, descarga la voz «Español (México)» en Ajustes → Accesibilidad → Salida de texto a voz (o en la app de voz de Google) y vuelve a probar. Ninguna voz imita a una persona real.</p></div>
+ <p class="note" id="voiceNote">Derecho, socio: es narración grabada propia con la misma voz de hombre en documental, secciones, preguntas frecuentes y resumen. No imita a ninguna persona real.</p></div>
  <div class="card"><h3>📲 Comparte con QR</h3>
  <p>Muestra este código y la otra persona entra directo a la descarga:</p>
  <p style="text-align:center"><img src="qr-descarga.png" alt="Código QR para descargar Archivo Epstein: Verdad Documentada" style="width:220px;max-width:80%;background:#fff;padding:10px;border-radius:16px"></p>
@@ -735,10 +754,29 @@ body.fluid .screen.on{animation:none}
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">👑 Panel de dueño</h2></div>
  <div id="ownerBox"></div>
 </section>
+
+<!-- SÚPER COMPLETO v3.1 -->
+<section class="screen" id="scr-completo">
+ <div class="backrow bigback"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">🗂️ Súper completo</h2></div>
+ <p class="sub">La versión más completa de todas, socio: todo el expediente junto, en español claro, con la <b>misma voz de hombre del documental</b> en cada botón de escuchar. Hecho probado, acusación y teoría siempre separados. Víctimas protegidas: sin nombres, sin fotos, sin datos.</p>
+ <figure class="banner"><img src="fotos/archivo.jpg" alt="Archivo de documentos, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🗂️ El expediente entero, sin humo</b><span>Documentos públicos oficiales resumidos y etiquetados.</span><br><span class="cred">Foto: Entbert, CC BY-SA 4.0, Wikimedia Commons · Ilustrativa, no es foto del caso.</span></figcaption></figure>
+ <div class="voiceae"><button class="btn" data-ae="completo">🔊 Escuchar con voz AE</button><button class="btn2" data-ae="resumen">🔊 Resumen en voz AE</button><button class="btn2" id="print31">🖨️ Resumen imprimible completo</button></div>
+ <nav class="menuchips" aria-label="Índice súper completo">
+  <a href="#c-personas">🗂️ Personas</a><a href="#c-crono">📅 Cronología</a><a href="#c-vuelos">✈️ Vuelos</a><a href="#c-lugares">🏝️ Lugares</a><a href="#c-dinero">💰 Dinero</a><a href="#c-casos">⚖️ Casos</a><a href="#c-mitos">📰 Mitos</a><a href="#c-faq">❓ FAQ</a><a href="#c-glosario">📖 Glosario</a><a href="#c-comp">⚖️ Comparadores</a><a href="#c-guia">🏛️ Guía oficial</a><a href="#c-quiz">🎓 Quiz</a>
+ </nav>
+ <div id="completoBox"></div>
+ <div class="card" id="c-quiz"><h3>🎓 Quiz ampliado por niveles</h3>
+ <p>18 preguntas. Nivel 1 aprendiz, nivel 2 verificador, nivel 3 detector experto. Gana quien verifica antes de compartir.</p>
+ <div class="voiceae"><button class="btn2" data-ae="quiz">🔊 Escuchar intro del quiz</button></div>
+ <div id="quiz31Box"></div></div>
+ <div class="card"><h3>🏅 Sellos y progreso</h3><p>Visitar esta sección te da el sello 🗂️ Súper completo. Tus sellos viven solo en tu celular.</p>
+ <button class="btn2" data-go="progreso">Ver mis sellos 🏅</button> <button class="btn2" data-go="buscar">🔎 Buscador global</button></div>
+ <div class="backrow"><button class="btn2" data-go="inicio">← Volver al inicio</button></div>
+</section>
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v3.0 ÉPICA MÁXIMA · Actualizado el 30 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v3.1 SÚPER COMPLETA · Actualizado el 30 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -792,53 +830,12 @@ body.fluid .screen.on{animation:none}
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 
 /* ===== v2.2 voz humana mexicana: mejor voz es-MX/latina del celular ===== */
-let _voiceGen=0,_voiceCache=null,_voiceList=[];
-function _voiceScore(v){const n=(v.name||"").toLowerCase(),l=(v.lang||"").toLowerCase().replace("_","-");let sc=0;
- if(l==="es-mx")sc+=100;else if(/^es-(us|419|gt|co|ar|cl|pe|ve|ec|bo|py|uy|cr|pa|do|pr|hn|sv|ni)/.test(l))sc+=70;else if(l.startsWith("es"))sc+=40;else return -1;
- if(/m[eé]xico|mexican|latino|latina|am[eé]rica/.test(n))sc+=35;
- if(/natural|neural|premium|enhanced|wavenet|online/.test(n))sc+=30;
- if(/sabina|paulina|luciana|fernanda|valentina|camila|sof[ií]a|isabela|dalia|renata|ximena|jorge|diego|carlos|andres|andrés|miguel|pablo|juan/.test(n))sc+=18;
- if(/google/.test(n))sc+=10;
- if(/españa|spain|castellano|es-es/.test(n)||l==="es-es")sc-=25;
- if(/compact|robot|espeak|pico/.test(n))sc-=40;
- if(v.localService)sc+=4;
- return sc}
-function spanishVoices(){try{_voiceList=(speechSynthesis.getVoices()||[]).filter(v=>_voiceScore(v)>=0).sort((a,b)=>_voiceScore(b)-_voiceScore(a))}catch(e){_voiceList=[]}return _voiceList}
-function pickVoice(){const list=spanishVoices();const saved=localStorage.getItem("ae_voz")||"";
- const chosen=list.find(v=>(v.voiceURI||v.name)===saved);_voiceCache=chosen||list[0]||null;return _voiceCache}
-function refreshVoiceSel(){const sel=document.querySelector("#voiceSel");if(!sel)return;const list=spanishVoices();const saved=localStorage.getItem("ae_voz")||"";
- sel.innerHTML='<option value="">Voz AE mexicana — única de Archivo Epstein</option>'+list.map(v=>`<option value="${(v.voiceURI||v.name).replace(/"/g,"&quot;")}">${v.name} · ${v.lang}</option>`).join("");
- sel.value=list.some(v=>(v.voiceURI||v.name)===saved)?saved:"";
- const note=document.querySelector("#voiceNote");
- if(note&&list.length)note.innerHTML="Voz elegida: <b>"+(pickVoice()?pickVoice().name+" ("+pickVoice().lang+")":"la del celular")+"</b>. Derecho, socio: la voz depende de tu celular. Si se oye robótica, descarga la voz «Español (México)» en Ajustes → Accesibilidad → Salida de texto a voz y vuelve a probar. Ninguna voz imita a una persona real.";
- if(note&&!list.length&&!window.AndroidTts)note.textContent="La voz depende de tu celular y aquí no mostró voces en español. Descarga la voz «Español (México)» en Ajustes → Accesibilidad → Salida de texto a voz y vuelve a probar, socio.";}
-function splitPhrases(txt){const clean=String(txt||"").replace(/[✔⚠💨📄✖🗣️🏛️🔒🤖🎬🎙️👑🎁]/g,"").replace(/\s+/g," ").trim();
- const parts=clean.match(/[^.!?…:;]+[.!?…:;]+["»)]?\s*|[^.!?…:;]+$/g)||[clean];const out=[];
- for(let part of parts){part=part.trim();if(!part)continue;
-  while(part.length>150){let cut=part.lastIndexOf(", ",150);if(cut<60)cut=part.lastIndexOf(" ",150);if(cut<60)cut=150;
-   out.push(part.slice(0,cut+1).trim());part=part.slice(cut+1).trim()}
-  if(part)out.push(part)}
- return out.filter(Boolean)}
-function stopSpeak(){_voiceGen++;try{speechSynthesis.cancel()}catch(e){}try{if(window.AndroidTts)AndroidTts.cancel()}catch(e){}}
-function speakES(txt,onDone){stopSpeak();const gen=_voiceGen;const phrases=splitPhrases(txt);let i=0;let finished=false;
- const done=()=>{if(!finished&&gen===_voiceGen){finished=true;if(onDone)onDone()}};
- if(!phrases.length){done();return}
- /* En la app Android, la voz nativa es-MX suele oírse mejor que la del WebView */
- if(window.AndroidTts&&window.AndroidTts.speakQueued){try{phrases.forEach(ph=>AndroidTts.speakQueued(ph));
-   const est=Math.min(20000,Math.max(2500,phrases.join(" ").length*78));
-   setTimeout(done,est);return}catch(e){}}
- const next=()=>{if(gen!==_voiceGen)return;if(i>=phrases.length){done();return}
-  const u=new SpeechSynthesisUtterance(phrases[i++]);u.lang="es-MX";u.rate=.97;u.pitch=1.02;u.volume=1;
-  const v=pickVoice();if(v){u.voice=v;u.lang=v.lang||"es-MX"}
-  let advanced=false;const adv=()=>{if(advanced||gen!==_voiceGen)return;advanced=true;setTimeout(next,240)};
-  u.onend=adv;u.onerror=adv;
-  try{speechSynthesis.speak(u)}catch(e){adv();return}
-  setTimeout(adv,Math.max(4000,phrases[i-1].length*130))};
- try{next()}catch(e){done()}}
-if("speechSynthesis" in window){try{speechSynthesis.onvoiceschanged=()=>{pickVoice();refreshVoiceSel()}}catch(e){}}
-document.addEventListener("DOMContentLoaded",()=>{pickVoice();refreshVoiceSel();
- const sel=document.querySelector("#voiceSel");
- if(sel)sel.onchange=()=>{localStorage.setItem("ae_voz",sel.value);pickVoice();refreshVoiceSel()};
+/* v3.1: SOLO voz masculina AE grabada. Sin voz del celular en ningún botón. */
+function splitPhrases(txt){const clean=String(txt||"").replace(/\s+/g," ").trim();
+ const parts=clean.match(/[^.!?…:;]+[.!?…:;]+["»)]?\s*|[^.!?…:;]+$/g)||[clean];return parts.map(x=>x.trim()).filter(Boolean)}
+function stopSpeak(){try{if(window.stopAE)stopAE()}catch(e){}}
+function speakES(txt,onDone){if(window.playAE){const a=playAE("resumen");if(onDone)a.addEventListener("ended",onDone,{once:true})}else if(onDone)onDone()}
+document.addEventListener("DOMContentLoaded",()=>{
  let _aeTest=null;const test=()=>{stopSpeak();if(_aeTest){_aeTest.pause();_aeTest.currentTime=0}_aeTest=new Audio("audio/prueba.mp3");_aeTest.play().catch(()=>{})};
  const vt=document.querySelector("#voiceTest");if(vt)vt.onclick=test;
  const vs=document.querySelector("#voiceStop");if(vs)vs.onclick=()=>{stopSpeak();if(_aeTest)_aeTest.pause()};});
@@ -1065,7 +1062,7 @@ $("#askQ").addEventListener("keydown",e=>{if(e.key==="Enter")$("#askBtn").click(
 document.addEventListener("click",e=>{const b=e.target.closest("[data-ask]");if(b)ask(b.dataset.ask)});
 $("#voiceBtn").onclick=()=>{
  if(!lastAnswer){ask("¿Quién sí fue condenado?");return}
- try{speakES(lastAnswer)}catch(e){alert("Tu celular no dejó usar la voz aquí. Lee la respuesta en pantalla, socio.")}
+ try{speakES(lastAnswer)}catch(e){alert("Toca otra vez para escuchar la voz AE, socio.")}
 };
 ask("¿Quién sí fue condenado?");
 /* panel de dueño */
@@ -1081,7 +1078,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v3.0 ÉPICA MÁXIMA · 30 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v3.1 SÚPER COMPLETA · 30 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -1142,8 +1139,8 @@ ruta();
 function addVoice(){
  $$(".card").forEach(c=>{
   if(c.querySelector(".voicecard"))return;
-  const b=document.createElement("button");b.className="btn2 voicecard";b.textContent="🔊 Escuchar esta tarjeta";b.style.marginTop="10px";
-  b.onclick=()=>{try{speakES(c.innerText.replace(/🔊 Escuchar esta tarjeta/g,"").slice(0,900))}catch(e){alert("Tu celular no dejó usar la voz aquí, socio.")}};
+  const b=document.createElement("button");b.className="btn2 voicecard";b.textContent="🔊 Escuchar con voz AE";b.style.marginTop="10px";
+  b.onclick=()=>{try{speakES(c.innerText.replace(/🔊 Escuchar con voz AE/g,"").slice(0,900))}catch(e){alert("Toca otra vez para escuchar la voz AE, socio.")}};
   c.appendChild(b);
  });
 }
@@ -1472,7 +1469,7 @@ renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 
 /* v2.2: parallax único y ligero, abajo */
 
-/* ===== v2.0 ÉPICA + v3.0 ÉPICA MÁXIMA: película, galería total, parallax, sonido suave ===== */
+/* ===== v2.0 ÉPICA + v3.1 SÚPER COMPLETA: película, galería total, parallax, sonido suave ===== */
 const PHOTOS=[
  ["juzgado","Corte Suprema de EE. UU. al anochecer","Joe Ravi · CC BY-SA 3.0 · Wikimedia Commons"],
  ["capitolio","Capitolio, Washington","Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"],
@@ -1715,6 +1712,320 @@ if(_ps)_ps.onclick=async()=>{const b=await posterBlob();if(!b)return;
  else{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;a.click();
   const m=$("#posterMsg");if(m)m.textContent="Tu celular no compartió directo: te lo descargué para que lo mandes tú, socio."}};
 
+</script>
+
+<script>
+/* ===== v3.1 SÚPER COMPLETA + VOZ MASCULINA AE EN TODO =====
+   Orden de Héctor: misma voz de hombre del documental en todo el proyecto.
+   Ningún botón usa la voz del celular: todo es audio grabado propio AE. */
+(function(){
+"use strict";
+let aeAudio=null;
+window.playAE=function(name){
+  try{if(aeAudio){aeAudio.pause();aeAudio.currentTime=0}}catch(e){}
+  try{if(window.stopSpeak)stopSpeak()}catch(e){}
+  aeAudio=new Audio("audio/"+name+".mp3");aeAudio.preload="auto";
+  aeAudio.play().catch(()=>{alert("Toca otra vez para escuchar la voz AE, socio.")});
+  return aeAudio;
+};
+window.stopAE=function(){try{if(aeAudio){aeAudio.pause();aeAudio.currentTime=0}}catch(e){}};
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-ae]");if(b)playAE(b.dataset.ae);
+});
+/* Mapa texto -> audio grabado masculino. Sin audio = aviso honesto, jamás voz del celular. */
+const AE_MAP=[
+ [/condenad|culpable|maxwell fue|epstein se declar/i,"condenados"],
+ [/lista de clientes|lista incriminatoria/i,"lista"],
+ [/mossad|israel|esp[ií]a|inteligencia/i,"mossad"],
+ [/clinton/i,"clinton"],[/trump/i,"trump"],
+ [/asesin|suicidio|celda|murió|murio/i,"asesinato"],
+ [/vuelo|avión|avion|agenda|piloto/i,"vuelos"],
+ [/documento|biblioteca|paquete|archivo oficial/i,"documentos"],
+ [/dinero|fortuna|banco|millones|wexner|black/i,"dinero"],
+ [/isla|little st|palm beach|manhattan|rancho|par[ií]s|londres|lugar/i,"lugares"],
+ [/juicio|tribunal|corte|francia|brunel|caso/i,"casos"],
+ [/mito|humo|teor[ií]a|chantaje/i,"mitos"],
+ [/glosario|significa|acuerdo civil|acusaci/i,"glosario"],
+ [/cronolog|l[ií]nea de tiempo|2005|2008|2019|2021/i,"cronologia"],
+ [/pregunta|faq|frecuente/i,"faq"],
+ [/persona|c[ií]rculo|nombre|expediente por/i,"personas"],
+ [/quiz|pregunta.*verdadero|hecho o humo/i,"quiz"],
+ [/gu[ií]a|buscar en|justice\.gov/i,"guia"]
+];
+window.speakES=function(txt,onDone){
+  const t=String(txt||"");
+  for(const [re,name] of AE_MAP){if(re.test(t)){const a=playAE(name);if(onDone)a.addEventListener("ended",onDone,{once:true});return}}
+  playAE("resumen");if(onDone)setTimeout(onDone,1000);
+};
+window.stopSpeak=function(){stopAE()};
+
+const B=window.BADGE||{hecho:'<span class="badge b-hecho">✔ HECHO PROBADO</span>',acusacion:'<span class="badge b-acus">⚠ ACUSACIÓN</span>',teoria:'<span class="badge b-teoria">💨 TEORÍA / HUMO</span>',documento:'<span class="badge b-doc">📄 DOCUMENTO</span>',no:'<span class="badge b-no">✖ NO PROBADO</span>'};
+const acc=(t,body,tag)=>`<details class="acc"><summary>${t}</summary>${tag?B[tag]:""}<p>${body}</p></details>`;
+const head=(id,t,sub,audio)=>`<div class="card" id="${id}"><h3>${t}</h3><p>${sub}</p><div class="voiceae"><button class="btn2" data-ae="${audio}">🔊 Escuchar con voz AE</button></div></div>`;
+
+const PERSONAS31=[
+["Ehud Barak","documento","Ex primer ministro israelí con trato y correos documentados con Epstein ya después de 2008. Sin cargos por este caso. Esa cercanía alimenta la teoría del Mossad, pero cercanía no es espionaje probado."],
+["Jean-Luc Brunel","acusacion","Agente de modelos francés investigado en Francia desde 2020 por presuntos abusos y trata. Murió en prisión en París el 19 de febrero de 2022 sin juicio ni veredicto. Acusado grave, nunca condenado."],
+["Personal y asistentes de Epstein","acusacion","En documentos aparecen empleadas y asistentes que agendaban citas y vuelos. Algunas fueron señaladas en demandas o testimonios; no hay condenas contra ellas por estos crímenes. Nombrarlas como culpables sin veredicto sería injusto y riesgoso."],
+["Stephen Hawking","documento","Su nombre aparece mencionado en correos y en una conferencia científica en la zona del Caribe en 2006. Sin cargos ni hallazgo de corte que lo ligue a abusos. Una mención no prueba nada."],
+["Michael Jackson","documento","Aparece mencionado en documentos y fotos sociales de la época en Palm Beach. Sin cargos por este caso. Foto social no es delito."],
+["David Copperfield","documento","Mencionado en documentos civiles desclasificados. Sin cargos por este caso. Ser mencionado en una demanda ajena no equivale a acusación formal."],
+["Naomi Campbell","documento","Aparece en contactos y menciones sociales. Sin cargos por este caso. Estar en una agenda prueba contacto, no crimen."],
+["Kevin Spacey y Chris Tucker","documento","Viajaron en el avión en un viaje humanitario a África en 2002 junto a Clinton, según registros y prensa de la época. Sin cargos por este caso. Un vuelo humanitario no prueba conocimiento de crímenes."],
+["Woody Allen","documento","Cenas y trato social documentados en correos y agendas después de 2008. Sin cargos por este caso. Mal juicio social no es delito sexual."],
+["Reid Hoffman","documento","Reuniones y correos documentados; él ha dicho que fue un error y que no supo de crímenes. Sin cargos por este caso."],
+["Larry Summers","documento","Correos y trato documentados después de 2008, con críticas públicas duras. Sin cargos por este caso."],
+["Noam Chomsky","documento","Correos y reuniones documentados; él ha defendido que no conocía los crímenes. Sin cargos por este caso."],
+["Steve Bannon","documento","Trato y grabaciones de entrevistas documentados en 2018-2019. Sin cargos por este caso."],
+["Robert Maxwell","documento","Padre de Ghislaine, magnate de prensa británico muerto en 1991. Su historia explica parte del mundo social de Maxwell, pero murió décadas antes de los juicios. Sin relación probada con los crímenes juzgados."],
+["JPMorgan Chase","hecho","Banco que mantuvo cuentas de Epstein años después de 2008. Acordó pagar 290 millones a víctimas en 2023 y 75 millones a Islas Vírgenes, sin admitir responsabilidad. Acuerdo civil, no condena penal del banco."],
+["Deutsche Bank","hecho","Banco posterior de Epstein. Acordó pagar unos 75 millones a víctimas en 2023, sin admitir responsabilidad."],
+["Bank of America","documento","Acuerdo de 72.5 millones reportado en 2026 ligado a reclamos de víctimas, sin admisión. Se lee como acuerdo civil, no veredicto."]
+];
+const CRONO31=[
+["1990s","documento","Epstein se mueve entre millonarios; en 1991 Wexner le da poder amplio sobre sus finanzas. Compra el rancho de Nuevo México en 1993 y Little St. James en 1998."],
+["2002–2003","documento","Vuelos internacionales con Clinton y otros invitados, ligados a trabajo humanitario, divididos en muchos tramos."],
+["2005","hecho","La policía de Palm Beach investiga tras la denuncia de la familia de una menor. El FBI se suma."],
+["2006","documento","Conferencia científica en la zona del Caribe; nombres famosos mencionados. Mención no es culpa."],
+["2007","hecho","Acuerdo federal secreto de no procesar, firmado por Acosta. Las víctimas no fueron avisadas como manda la ley."],
+["2008","hecho","Epstein se declara culpable en Florida: 18 meses, salidas a trabajar, registro como delincuente sexual."],
+["2009","hecho","Sale de la cárcel. Su círculo social no desaparece: reuniones documentadas siguen después."],
+["2011","documento","Epstein escribe que Clinton «nunca estuvo en la isla». Es su dicho, valioso pero interesado."],
+["2012–2017","documento","Leon Black le paga decenas de millones por asesoría fiscal y de patrimonio."],
+["2018","hecho","La prensa expone el acuerdo de 2008. En diciembre Epstein escribe «deja claro que no trabajo para el Mossad»."],
+["2019","hecho","Arrestado en julio por tráfico sexual federal. Muere en su celda el 10 de agosto; causa oficial: suicidio con negligencia grave."],
+["2020","hecho","Maxwell arrestada. Justicia concluye que Acosta actuó con mal juicio en 2007."],
+["2021","hecho","Maxwell declarada culpable el 29 de diciembre. Brunel investigado en Francia."],
+["2022","hecho","Maxwell sentenciada a 20 años. Acuerdo civil del ex príncipe Andrés sin admisión. Brunel muere en prisión sin veredicto. Acusación contra Dershowitz retirada."],
+["2023","hecho","Acuerdos de JPMorgan y Deutsche Bank. Islas vendidas. Leon Black acuerda 62.5 millones con Islas Vírgenes sin admisión."],
+["2024","documento","Desclasificación de documentos civiles: nombres mencionados, no acusados."],
+["2025","documento","Memo Justicia/FBI: sin lista de clientes ni chantaje creíble. Ley de Transparencia firmada en noviembre. Primera liberación grande en diciembre."],
+["2026","documento","Liberación mayor en enero: casi 3.5 millones de páginas, 12 paquetes. Declaraciones ante el Congreso. Segunda ley de transparencia en diciembre y biblioteca actualizada el 11 de diciembre."]
+];
+const VUELOS31=[
+["Ejemplo 1: tramo no es viaje","documento","Un viaje humanitario a África puede aparecer como 10 tramos en la libreta. Contar tramos como «10 viajes a la isla» es el truco favorito de las listas virales."],
+["Ejemplo 2: Saint Thomas ≠ isla","hecho","El avión aterrizaba en Saint Thomas, isla pública con aeropuerto. Llegar a Little St. James exigía otro traslado. Un registro a Saint Thomas no prueba pisar la isla privada."],
+["Ejemplo 3: iniciales y huecos","documento","Los pilotos a veces anotaban iniciales o «una mujer». Completar esos huecos con nombres famosos es inventar."],
+["Ejemplo 4: agenda ≠ vuelo ≠ delito","no","Estar en la agenda prueba contacto. Estar en un vuelo prueba un viaje anotado. Ninguna de las dos prueba delito ni conocimiento."],
+["Ejemplo 5: lista viral falsa","teoria","Las listas con decenas de famosos «que fueron a la isla» mezclan agenda, vuelos a otros destinos y nombres que ni aparecen. Sin libreta ni fecha, es humo."]
+];
+const LUGARES31=[
+["🏝️ Little St. James","hecho","Comprada en 1998. Islas Vírgenes alegó en corte civil que desde ahí operó la red; el patrimonio acordó 105 millones en 2022 y las islas se vendieron en 2023."],
+["🌴 Palm Beach","hecho","Casa centro de la investigación de 2005 y la condena de 2008. También zona social de millonarios."],
+["🏙️ Manhattan","hecho","Mansión del Upper East Side en la acusación federal de 2019; cárcel federal donde murió ese año."],
+["🏜️ Rancho Zorro, Nuevo México","documento","Comprado en 1993, vendido en 2023 con otro nombre. Investigación estatal en 2026; las historias extremas siguen sin prueba de que ocurrieran."],
+["🗼 París","documento","Departamento de lujo mencionado en testimonios e investigación francesa abierta en 2019; vendido en 2022."],
+["🇬🇧 Londres","acusacion","Casa de Maxwell citada en la demanda civil contra el ex príncipe Andrés, cerrada con acuerdo sin admisión en 2022."],
+["✈️ Saint Thomas","documento","Aeropuerto público de llegada a la zona. Aterrizar ahí no es pisar la isla privada."],
+["🏛️ Washington","documento","Congreso, leyes de transparencia y declaraciones. Ahí se decide qué se libera, no quién es culpable."]
+];
+const DINERO31=[
+["De dónde vino","documento","Manejar dinero de clientes muy ricos, sobre todo Wexner desde 1991, con estructura fiscal en Islas Vírgenes: más de 800 millones de ingresos 1999–2018 según autoridades de las islas."],
+["Cuánto había al morir","documento","Fortuna estimada en más de 577 millones de dólares en 2019. Estimación de patrimonio, no una sola cuenta."],
+["Pagos que siguieron","documento","Leon Black pagó 158–170 millones entre 2012 y 2017 por asesoría, ya después de la condena de 2008."],
+["A dónde fue: víctimas","hecho","Fondo de víctimas de más de 121 millones para unas 150 personas, más unos 49 millones en acuerdos."],
+["A dónde fue: gobiernos y bancos","hecho","Islas Vírgenes recibió 105 millones del patrimonio y mitad de la venta de la isla. JPMorgan 290 + 75 millones, Deutsche unos 75, Bank of America 72.5 reportados en 2026. Todo acuerdo civil sin admisión."],
+["¿Chantaje como negocio?","teoria","Presumía saber secretos, pero Justicia/FBI dijeron en 2025 no hallar evidencia creíble de chantaje a poderosos. Sin video, pago o testigo directo, es humo serio pero humo."]
+];
+const CASOS31=[
+["🇺🇸 Florida, EE. UU.","hecho","2008: Epstein culpable estatal, 18 meses. El acuerdo federal secreto de 2007 fue criticado por Justicia y un juez resolvió que se violaron derechos de víctimas."],
+["🇺🇸 Nueva York, EE. UU.","hecho","2019: cargos federales contra Epstein, sin juicio por su muerte. 2021: Maxwell culpable, 20 años. Corte Suprema rechazó revisar su caso en octubre de 2025."],
+["🇫🇷 Francia","acusacion","Brunel investigado desde diciembre de 2020; murió en prisión en París en febrero de 2022 sin veredicto. Reanálisis anunciado en febrero de 2026."],
+["🇻🇮 Islas Vírgenes","hecho","Acuerdos civiles millonarios con patrimonio, Black y bancos, sin admisiones."],
+["🇬🇧 Reino Unido","documento","Sin cargos penales por este caso contra el ex príncipe Andrés; demanda civil en EE. UU. cerrada con acuerdo en 2022 y pérdida de funciones reales."],
+["🏦 Bancos","hecho","Acuerdos civiles millonarios sin admisión. Pagar no es condena penal, tampoco absolución."],
+["🌍 Otros países","documento","Menciones e investigaciones en prensa de varios países no equivalen a cargos. Sin tribunal, va etiquetado como documento o acusación."]
+];
+const MITOS31=[
+["«Hay una lista oficial de clientes»","teoria","Justicia/FBI 2025: no encontraron lista incriminatoria. Hay agenda, vuelos y menciones."],
+["«Todos los de la foto son culpables»","teoria","Foto prueba cercanía social de una época. Culpa la declara un tribunal."],
+["«Voló con Epstein = fue a la isla»","teoria","Tramos, Saint Thomas y destinos humanitarios se mezclan en listas virales. Revisa ruta y fecha."],
+["«Lo asesinaron, está probado»","acusacion","Negligencia probada; asesinato no. Conclusión oficial: suicidio."],
+["«Era agente del Mossad, está probado»","teoria","Cercanía documentada; espionaje sin prueba oficial."],
+["«Chantajeaba con videos, está probado»","acusacion","Acusación seria sin video, pago ni testigo directo de chantaje."],
+["«El acuerdo civil es confesión»","no","Cierra demanda sin juicio: ni condena ni absolución."],
+["«Si no sale en el buscador, no existe»","no","El buscador oficial falla con mano alzada y escaneos."],
+["«Todo lo liberado es verdad confirmada»","no","Hay denuncias del público sin verificar; Justicia misma lo advierte."],
+["«Censurar víctimas es encubrir culpables»","no","Es proteger víctimas por ley. Pedir material sin censurar puede ser delito."],
+["«La agenda negra es la lista de abusadores»","teoria","Es una libreta de contactos con más de mil nombres. Contacto no es crimen."],
+["«Viajaba en el tiempo / era sobrenatural»","teoria","Cero documentos. La verdad probada ya es grave sin inventar poderes."],
+["«Su fortuna prueba una red de chantaje»","acusacion","La fortuna se explica en documentos por clientes ricos y estructura fiscal. Chantaje sigue sin prueba sólida."],
+["«Maxwell condenada = todos culpables»","no","Su veredicto prueba su papel y el de Epstein, no el de cada nombre en fotos."],
+["«Declarar ante el Congreso es veredicto»","no","Un testimonio es declaración, no hallazgo de corte."],
+["«El apodo del avión es nombre oficial»","documento","«Lolita Express» es apodo de prensa, ofensivo para víctimas. El avión era un Boeing 727."]
+];
+const FAQ31=[
+["¿Quién sí fue condenado?","Epstein en 2008 y Maxwell en 2021, 20 años. Nadie más por estos crímenes."],
+["¿Existe la lista de clientes?","No hay lista oficial incriminatoria probada; Justicia/FBI dijeron no encontrarla en 2025."],
+["¿Dónde veo documentos oficiales?","justice.gov/epstein y su buscador, con víctimas censuradas."],
+["¿Salir en un vuelo prueba delito?","No. Prueba un viaje anotado, no conocimiento ni participación ni isla."],
+["¿Por qué no hay nombres de víctimas?","Protección legal y regla de esta app, siempre."],
+["¿Qué es un acuerdo civil?","Cierre de demanda con dinero, sin juicio ni admisión."],
+["¿Epstein era del Mossad?","Cercanía documentada, espionaje no probado."],
+["¿Lo asesinaron?","Negligencia probada; conclusión oficial suicidio; asesinato no probado."],
+["¿Clinton fue a la isla?","En disputa; no probado."],
+["¿Trump fue a la isla?","Sin prueba; vuelos documentados dentro de EE. UU. en los 90."],
+["¿Cuántas víctimas hubo?","Justicia/FBI hablaron de más de mil víctimas. Sin nombres aquí."],
+["¿Cuántas páginas se liberaron?","Casi 3.5 millones en 12 paquetes, con videos e imágenes censurados."],
+["¿Todo lo liberado es verdad?","No: hay denuncias sin verificar. Por eso cada tarjeta lleva etiqueta."],
+["¿Por qué 18+?","Tema grave de abuso de menores, tratado sin morbo y con víctimas protegidas."],
+["¿La voz es de una persona real?","No. Es Voz AE grabada propia, masculina, libre de derechos y única del proyecto."],
+["¿Puedo compartir capturas?","Verifica primero con el verificador: número oficial, fecha, contexto y etiqueta."],
+["¿Esto es asesoría legal?","No. Información pública educativa. Emergencia en México: 911."]
+];
+const GLOS31=[
+["Hecho probado","Confirmado por tribunal o documento oficial sólido."],
+["Acusación","Dicho formal o demanda sin veredicto todavía."],
+["Teoría / humo","Explicación sin prueba suficiente hoy."],
+["Documento","Papel oficial liberado; su contenido puede ser denuncia sin verificar."],
+["Acuerdo civil","Cierre de demanda con dinero, sin admisión ni juicio."],
+["No procesar (NPA)","Acuerdo de fiscales de no acusar a cambio de condiciones; el de 2007 es el escándalo central."],
+["Censura / redacción","Tapar datos de víctimas y material ilegal antes de liberar."],
+["EFTA","Marca/número de documento en la biblioteca oficial; ayuda a verificar capturas."],
+["Libreta de vuelo","Registro a mano del piloto: fecha, ruta, pasajeros anotados."],
+["Agenda de contactos","Libreta social/de negocios; contacto no es crimen."],
+["Tramo","Cada despegue-aterrizaje; un viaje largo tiene muchos tramos."],
+["Veredicto","Decisión de jurado o juez tras juicio."],
+["Sentencia","Castigo impuesto tras condena; Maxwell: 20 años."],
+["Apelación","Pedir a corte superior revisar; no borra sola la condena."],
+["Demanda civil","Reclamo de dinero/daños, distinto a cargo penal."],
+["Cargo penal","Acusación del gobierno que puede llevar a cárcel."],
+["Sin admisión","Pagar/cerrar sin reconocer responsabilidad."],
+["Testimonio","Declaración de una persona; se valora, no es veredicto solo."],
+["Memo","Informe interno oficial; el de 2025 es la postura Justicia/FBI."],
+["Ley de Transparencia","Ley que ordenó liberar archivos protegiendo víctimas."],
+["Patrimonio (estate)","Bienes que quedan tras la muerte; de ahí salieron acuerdos."],
+["Fondo de víctimas","Dinero apartado para compensar víctimas sin exponerlas."],
+["Poder notarial / POA","Autorización amplia para manejar finanzas; Wexner se lo dio a Epstein en 1991."],
+["Estructura fiscal","Arreglo legal para pagar menos impuestos; en Islas Vírgenes fue clave."],
+["Informante","Persona que da datos a autoridades; su dicho no es prueba solo."],
+["Denuncia sin verificar","Aviso del público al FBI aún no confirmado."],
+["Desclasificar","Hacer público documento antes reservado."],
+["Jurisdicción","Territorio/autoridad que puede juzgar un caso."],
+["Prescripción","Plazo legal para acusar; puede cerrar casos viejos."],
+["Regla de oro AE","Hecho, acusación y teoría separados; víctimas protegidas."]
+];
+const GUIA31=[
+["Paso 1","Entra a justice.gov/epstein y confirma mayoría de edad."],
+["Paso 2","Elige paquete o buscador oficial justice.gov/epstein/search."],
+["Paso 3","Busca por apellido en inglés; prueba con y sin comillas."],
+["Paso 4","Anota el número EFTA y la fecha del documento."],
+["Paso 5","Lee quién escribe, a quién y si es denuncia, correo o veredicto."],
+["Paso 6","Si no sale un nombre, recuerda: el buscador falla con escaneos y letra a mano."],
+["Paso 7","Traduce con el glosario de esta app: plea, settlement, redacted, unsealed."],
+["Paso 8","Compara la captura viral con el documento completo, no con el recorte."],
+["Paso 9","Etiqueta antes de compartir: hecho, acusación o humo."],
+["Paso 10","Nunca compartas datos de víctimas aunque los veas en otro lado."]
+];
+
+let h="";
+h+=head("c-personas","🗂️ Expediente por persona ampliado","Más nombres públicos con estado honesto. Sin cargos no significa santo; significa sin veredicto. Toca cada nombre.","personas");
+h+=PERSONAS31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-crono","📅 Cronología completa año por año","De los años noventa a diciembre de 2026, con etiqueta en cada etapa.","cronologia");
+h+=CRONO31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-vuelos","✈️ Vuelos explicado con ejemplos","Tramos, Saint Thomas, iniciales y listas virales, sin exagerar.","vuelos");
+h+=VUELOS31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-lugares","🏝️ Lugares con historia","Isla, mansiones, rancho, París, Londres y aeropuerto de llegada.","lugares");
+h+=LUGARES31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-dinero","💰 Dinero: ruta completa","De dónde vino, cuánto había y a dónde fue a parar.","dinero");
+h+=DINERO31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-casos","⚖️ Casos país por país","Qué resolvió cada tribunal y qué quedó sin veredicto.","casos");
+h+=CASOS31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-mitos","📰 Mitos vs documentos","16 frases virales contra lo que el documento realmente dice.","mitos");
+h+=MITOS31.map(x=>acc(x[0],x[2],x[1])).join("");
+h+=head("c-faq","❓ Preguntas frecuentes","Respuestas cortas, directas y con voz AE masculina.","faq");
+h+=FAQ31.map(x=>acc(x[0],x[1],"documento")).join("");
+h+=head("c-glosario","📖 Glosario ampliado","30 palabras para leer documentos sin que te vendan humo.","glosario");
+h+=GLOS31.map(x=>acc(x[0],x[1],"documento")).join("");
+h+=`<div class="card" id="c-comp"><h3>⚖️ Comparadores rápidos</h3>
+<table class="cmp"><tr><th>Esto</th><th>Prueba</th><th>No prueba</th></tr>
+<tr><td>Foto juntos</td><td>Cercanía social</td><td>Delito</td></tr>
+<tr><td>Vuelo anotado</td><td>Viaje en fecha/ruta</td><td>Isla o conocimiento</td></tr>
+<tr><td>Agenda</td><td>Contacto</td><td>Crimen</td></tr>
+<tr><td>Demanda civil</td><td>Acusación formal</td><td>Culpa</td></tr>
+<tr><td>Acuerdo con dinero</td><td>Cierre sin juicio</td><td>Confesión ni absolución</td></tr>
+<tr><td>Condena</td><td>Culpa declarada</td><td>Culpa de terceros</td></tr>
+<tr><td>Denuncia al FBI</td><td>Alguien avisó</td><td>Hecho confirmado</td></tr>
+<tr><td>Correo de Epstein</td><td>Él lo escribió</td><td>Que sea verdad</td></tr></table>
+<table class="cmp"><tr><th>Persona</th><th>Estado honesto</th></tr>
+<tr><td>Epstein</td><td>Condenado 2008; murió 2019 sin juicio federal</td></tr>
+<tr><td>Maxwell</td><td>Condenada 2021; 20 años</td></tr>
+<tr><td>Brunel</td><td>Investigado; murió sin veredicto</td></tr>
+<tr><td>Andrés</td><td>Acuerdo civil sin admisión; sin cargos</td></tr>
+<tr><td>Clinton / Trump / Gates</td><td>Vuelos o reuniones documentados; sin cargos por este caso</td></tr>
+<tr><td>Bancos</td><td>Acuerdos civiles millonarios sin admisión</td></tr></table></div>`;
+h+=head("c-guia","🏛️ Guía biblioteca oficial paso a paso","En español, para verificar tú mismo en la fuente oficial en inglés.","guia");
+h+=GUIA31.map(x=>acc(x[0],x[1],"documento")).join("");
+document.querySelector("#completoBox").innerHTML=h;
+
+/* Buscador global ampliado: todo lo nuevo entra con filtros y favoritos */
+try{
+ const add=(title,body,tag)=>INDEX.push({title,tags:[tag],body:title+" "+body,html:`<article class="card">${B[tag]||""}<h3>${title}</h3><p>${body}</p><button class="btn2" data-go="completo">Ver en Súper completo 🗂️</button></article>`});
+ PERSONAS31.forEach(x=>add(x[0],x[2],x[1]));
+ CRONO31.forEach(x=>add(x[0]+" · cronología",x[2],x[1]));
+ VUELOS31.forEach(x=>add(x[0],x[2],x[1]));
+ LUGARES31.forEach(x=>add(x[0],x[2],x[1]));
+ DINERO31.forEach(x=>add("Dinero · "+x[0],x[2],x[1]));
+ CASOS31.forEach(x=>add(x[0],x[2],x[1]));
+ MITOS31.forEach(x=>add(x[0],x[2],x[1]));
+ FAQ31.forEach(x=>add(x[0],x[1],"documento"));
+ GLOS31.forEach(x=>add("Glosario · "+x[0],x[1],"documento"));
+ GUIA31.forEach(x=>add("Guía oficial · "+x[0],x[1],"documento"));
+ if(window.search)search();
+}catch(e){}
+
+/* Quiz 18 por niveles */
+const Q31=[
+["Solo dos personas fueron condenadas por estos crímenes.",1,"Epstein 2008 y Maxwell 2021."],
+["Salir en un vuelo prueba que fue a la isla.",0,"Prueba un tramo anotado, no la isla."],
+["Un acuerdo civil equivale a condena.",0,"Ni condena ni absolución."],
+["Justicia/FBI dijeron no hallar lista de clientes incriminatoria.",1,"Memo de julio de 2025."],
+["La agenda de contactos es lista de abusadores.",0,"Contacto no es crimen."],
+["Maxwell fue sentenciada a 20 años.",1,"En junio de 2022."],
+["Brunel fue condenado en Francia.",0,"Murió en prisión sin veredicto."],
+["Saint Thomas es lo mismo que Little St. James.",0,"Aeropuerto público ≠ isla privada."],
+["El buscador oficial nunca falla.",0,"Falla con escaneos y letra a mano."],
+["Todo documento liberado es verdad confirmada.",0,"Hay denuncias sin verificar."],
+["Censurar víctimas protege víctimas.",1,"Es obligación legal y ética."],
+["Una foto juntos prueba delito.",0,"Prueba cercanía social."],
+["El acuerdo de 2007 fue criticado por Justicia.",1,"Mal juicio y víctimas sin aviso."],
+["Declarar ante el Congreso es veredicto.",0,"Es testimonio, no hallazgo de corte."],
+["Los bancos admitieron culpa al pagar acuerdos.",0,"Pagaron sin admisión."],
+["Epstein escribió que no trabajaba para el Mossad.",1,"Correo de diciembre de 2018; prueba que lo escribió."],
+["La negligencia de la cárcel quedó probada.",1,"Inspector general: fallas graves."],
+["La voz AE de esta app es de una persona real.",0,"Grabada propia, masculina, única del proyecto."]
+];
+let q31i=0,q31s=0;
+window.quiz31=function(){
+ const box=document.querySelector("#quiz31Box");if(!box)return;
+ if(q31i>=Q31.length){const lvl=q31s>=15?"🏆 Nivel 3 · Detector experto":q31s>=10?"🥈 Nivel 2 · Verificador":"🥉 Nivel 1 · Aprendiz";
+  box.innerHTML=`<p><b>Resultado: ${q31s} de ${Q31.length}</b><br>${lvl}, socio.</p><button class="btn2" onclick="q31reset()">Jugar otra vez</button>`;return}
+ const q=Q31[q31i],lvl=q31i<6?1:q31i<12?2:3;
+ box.innerHTML=`<p class="note">Nivel ${lvl} · Pregunta ${q31i+1} de ${Q31.length} · puntos: ${q31s}</p><p><b>${q[0]}</b></p><div class="chips"><button class="chip" onclick="quiz31Ans(1)">Verdadero</button><button class="chip" onclick="quiz31Ans(0)">Falso</button></div><div id="quiz31Why"></div>`;
+};
+window.q31next=function(){q31i++;quiz31()};
+window.q31reset=function(){q31i=0;q31s=0;quiz31()};
+window.quiz31Ans=function(v){const q=Q31[q31i];const good=v===q[1];if(good)q31s++;
+ document.querySelector("#quiz31Why").innerHTML=`<p>${good?"✔ ¡Correcto!":"✖ No, socio."} ${q[2]}</p><button class="btn" onclick="q31next()">Siguiente →</button>`;};
+quiz31();
+
+/* Sello nuevo + resumen imprimible completo */
+try{if(window.STAMPS&&!STAMPS.some(x=>x[0]==="completo")){STAMPS.push(["completo","🗂️ Exploré el Súper completo v3.1"]);if(window.renderStamps)renderStamps()}}catch(e){}
+const pb=document.querySelector("#print31");
+if(pb)pb.onclick=()=>{
+ const w=window.open("","_blank");
+ const html=`<!doctype html><html lang=es><head><meta charset=utf-8><title>Archivo Epstein — Resumen completo</title><style>body{font-family:Georgia,serif;max-width:720px;margin:30px auto;padding:0 20px;color:#111;line-height:1.65}h1{font-size:27px}h2{font-size:20px;margin-top:28px}</style></head><body>
+ <h1>🗂️ Archivo Epstein: Verdad Documentada — Resumen súper completo v3.1</h1><p>30 de diciembre de 2026 · © 2026 Héctor Valencia · Víctimas protegidas</p>
+ <h2>✔ Probado</h2><p>Epstein culpable en Florida en 2008. Maxwell condenada en 2021, 20 años. Acuerdo de 2007 criticado por Justicia; derechos de víctimas violados. Muerte en cárcel en 2019: suicidio oficial con negligencia grave.</p>
+ <h2>⚠ Acusado sin veredicto</h2><p>Cargos federales 2019 sin juicio. Brunel murió en Francia sin condena. Demandas civiles cerradas con acuerdos sin admisión.</p>
+ <h2>💨 Humo</h2><p>Lista de clientes, chantaje organizado, agente del Mossad y asesinato: sin prueba sólida hoy.</p>
+ <h2>📅 Claves</h2><p>2005 investigación · 2008 condena leve · 2019 arresto y muerte · 2021 Maxwell · 2025 memo y ley · 2026 casi 3.5 millones de páginas en 12 paquetes.</p>
+ <h2>🏛️ Fuentes</h2><p>justice.gov/epstein · justice.gov/epstein/search</p>
+ <p><b>Regla de oro:</b> aparecer en archivos o vuelos no prueba delito.</p></body></html>`;
+ if(w){w.document.write(html);w.document.close();setTimeout(()=>{try{w.print()}catch(e){}},400)}
+ else alert("Tu celular bloqueó la ventana nueva, socio.");
+};
+})();
 </script>
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}

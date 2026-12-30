@@ -1,4 +1,4 @@
-# Archivo Epstein: Verdad Documentada — Epstein en Español v3.0 ÉPICA MÁXIMA
+# Archivo Epstein: Verdad Documentada — Epstein en Español v3.1 SÚPER COMPLETA
 
 Archivo en español de los documentos públicos oficiales del caso
 Jeffrey Epstein (Justicia de EE. UU., tribunales y Congreso), con la
@@ -9,7 +9,7 @@ o menores. Solo mayores de edad.
 - App: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/
 - Descarga: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/archivo-epstein-verdad-documentada-app/app/
-- APK Android v3.0: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v3.0/archivo-epstein-verdad-documentada.apk
+- APK Android v3.0: https://github.com/elthorvalencia-collab/archivo-epstein-verdad-documentada-app/releases/download/v3.1/archivo-epstein-verdad-documentada.apk
 
 Incluye buscador, círculo de élites con qué se probó de cada quien,
 línea de tiempo, vuelos, mapa de lugares, documentos resumidos,
@@ -41,5 +41,10 @@ v2.2 VOZ PROPIA (2026-12-30): corrección de tirones reportada por Héctor: pel�
 ## Voz AE propia v2.2
 Narración grabada única del proyecto, guion original © 2026 Héctor Valencia, libre de derechos de terceros, sin imitar a ninguna persona real. Archivos audio/cap1.mp3 a cap6.mp3 y prueba.mp3.
 
-## v3.0 ÉPICA MÁXIMA (2026-12-30)
+## v3.1 SÚPER COMPLETA (2026-12-30)
 Portada monumental con partículas doradas ligeras (pausa fuera de pantalla, en película y en modo fluido), título con luz dorada que recorre, documental con tarjeta cinematográfica de capítulo, subtítulos grandes frase a frase sincronizados con la Voz AE grabada, ambiente sonoro propio generado opcional (apagado por defecto) y créditos finales en pantalla. Sala del expediente: mapa con pines que laten, línea de tiempo deslizable, tarjetas del círculo que voltean probado/no probado y detector de humo con medidor animado. Póster AE descargable/compartible generado en canvas con QR y © 2026 Héctor Valencia. Fluidez de la v2.2 intacta.
+
+## v3.1 SÚPER COMPLETA (2026-12-30)
+- Sección Súper completo: personas ampliadas, cronología 1990s–2026, vuelos con ejemplos, lugares, dinero, casos, 16 mitos, FAQ, glosario de 30, comparadores, guía oficial, buscador ampliado, quiz de 18 por niveles, sello nuevo, resumen imprimible completo.
+- Misma voz masculina AE grabada del documental en todo el proyecto; ningún botón usa la voz del celular.
+- APK v3.1 versionCode 31, misma llave, instala encima.
