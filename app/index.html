@@ -259,7 +259,7 @@ body.contrast .megatitle{background:none;color:#fff;-webkit-text-fill-color:#fff
 }
 
 
-/* ===== v2.2 VOZ PROPIA: menos tirones, voz humana mexicana ===== */
+/* ===== v3.0 ÉPICA MÁXIMA: menos tirones, voz humana mexicana ===== */
 .hero .grain{animation:none;opacity:.05}
 .hero .heroimg{animation-duration:42s}
 @keyframes kenburns{from{transform:scale(1.06) translateY(var(--py,0px))}to{transform:scale(1.13) translateY(calc(var(--py,0px) - 8px))}}
@@ -280,6 +280,65 @@ body.fluid .screen.on{animation:none}
 .voicebox select{margin-bottom:8px}
 #film .fctrl{gap:8px;margin-top:12px}#film .fctrl button{padding:10px 14px;font-size:15px}
 @media(prefers-reduced-motion:reduce){#film .fimg.show{animation:none}}
+
+/* ===== v3.0 ÉPICA MÁXIMA (fluidez v2.2 intocable) ===== */
+#goldDust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.85}
+.hero .heroin{z-index:3}
+.megatitle{background-size:220% 100%}
+@keyframes goldsweep{0%{background-position:110% 0}55%{background-position:-30% 0}100%{background-position:-30% 0}}
+.megatitle{animation:goldsweep 7s ease-in-out infinite}
+.hero .ae{box-shadow:0 0 0 6px rgba(245,197,66,.12),0 0 34px rgba(245,197,66,.45),inset 0 0 18px rgba(245,197,66,.35)}
+.hero .ae{margin-left:16px}
+@media(max-width:430px){header>div:nth-child(2){min-width:0;flex:1}header small{letter-spacing:0}header{padding:8px 10px;gap:7px}header h1{font-size:12px}.iconbtn{min-width:34px;height:38px;font-size:15px;padding:0 6px}.logo{width:42px;height:42px;flex-basis:42px}header small{font-size:9.5px}}
+.filmbtn{box-shadow:0 10px 34px rgba(245,197,66,.35)}
+body.fluid #goldDust,body.film-on #goldDust{display:none}
+body.fluid .megatitle{animation:none}
+@media(prefers-reduced-motion:reduce){#goldDust{display:none}.megatitle{animation:none}}
+/* documental v3.0 */
+#filmCard{position:absolute;inset:0;z-index:6;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at center,rgba(5,8,24,.88),rgba(5,8,24,.97));opacity:0;pointer-events:none;transition:opacity .45s ease}
+#filmCard.show{opacity:1}
+#filmCard .fc-in{transform:translateY(10px);transition:transform .45s ease}
+#filmCard.show .fc-in{transform:none}
+#filmCard .fc-k{letter-spacing:.35em;color:#ffe9ad;font-weight:900;font-size:13px}
+#filmCard .fc-t{font-family:Georgia,serif;font-size:clamp(38px,11vw,64px);line-height:1.05;color:#fff;text-shadow:0 4px 30px #000;margin:10px 0}
+#filmCard .fc-line{width:120px;height:3px;margin:14px auto;background:linear-gradient(90deg,transparent,#f5c542,transparent)}
+#filmSub{margin:12px auto 2px;max-width:640px;background:rgba(0,0,0,.62);border:1px solid rgba(245,197,66,.35);border-radius:14px;padding:12px 16px;font-size:clamp(19px,5.4vw,27px);font-weight:800;line-height:1.35;color:#fff;text-shadow:0 2px 8px #000;min-height:1.35em}
+body.big #filmSub{font-size:clamp(23px,6.4vw,32px)}
+#film .fbottom{max-height:100svh;overflow-y:auto}
+#filmCredits{display:none;margin:14px auto 4px;max-width:620px;background:rgba(5,8,24,.72);border:1px solid rgba(245,197,66,.5);border-radius:16px;padding:16px 18px;color:#e8ecff;font-size:15px;line-height:1.65;text-align:center}
+#filmCredits.on{display:block}
+#filmCredits b{color:#ffe9ad}
+body.fluid #filmCard,body.fluid #filmCard .fc-in{transition:none}
+/* sala del expediente */
+.sala{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.sala button{background:linear-gradient(160deg,#1d2752,#111936);color:#fff;border:1px solid rgba(245,197,66,.55);border-radius:16px;padding:16px 10px;font:inherit;font-weight:900;cursor:pointer}
+.sala button span{display:block;font-weight:600;color:#b9c2e8;font-size:13px;margin-top:4px}
+.pin .pulse{fill:none;stroke:rgba(245,197,66,.85);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pinpulse 2.4s ease-out infinite}
+@keyframes pinpulse{0%{transform:scale(.45);opacity:.95}70%{opacity:.25}100%{transform:scale(2.5);opacity:0}}
+body.fluid .pin .pulse{display:none}
+@media(prefers-reduced-motion:reduce){.pin .pulse{display:none}}
+.tlstrip{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.tlstrip .tlcard{flex:0 0 72%;max-width:300px;scroll-snap-align:start;background:linear-gradient(165deg,#1d2752,#101736);border:1px solid rgba(245,197,66,.45);border-radius:18px;padding:16px}
+.tlstrip .tlcard .yr{font-family:Georgia,serif;font-size:26px;color:#ffe9ad;font-weight:900}
+.tlstrip .tlcard b{display:block;margin:6px 0;color:#fff}
+.tlstrip .tlcard p{margin:0;color:#cfd8f5;font-size:14.5px;line-height:1.5}
+/* tarjetas que voltean */
+.flipcard{perspective:1200px;background:none;border:none;padding:0;box-shadow:none;overflow:visible}
+.flipinner{display:grid;transition:transform .65s cubic-bezier(.2,.7,.25,1);transform-style:preserve-3d}
+.flipcard.flipped .flipinner{transform:rotateY(180deg)}
+.flipcard .face{transition:visibility 0s linear .32s;grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:linear-gradient(165deg,#1a2350,#121a3d);border:1px solid rgba(245,197,66,.4);border-radius:20px;padding:20px;position:relative}
+.flipcard .face.back{transform:rotateY(180deg);visibility:hidden}
+.flipcard.flipped .face.front{visibility:hidden}
+.flipcard.flipped .face.back{visibility:visible}
+.flipbtn{margin-top:12px;background:rgba(245,197,66,.14);color:#ffe9ad;border:1px solid rgba(245,197,66,.65);border-radius:999px;padding:10px 16px;font:inherit;font-weight:900;cursor:pointer}
+body.fluid .flipinner{transition:none}
+@media(prefers-reduced-motion:reduce){.flipinner{transition:none}}
+.meter i{transition:width 1.1s cubic-bezier(.2,.8,.25,1)}
+body.fluid .meter i{transition:none}
+.posteracts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.screen.on{animation:scrIn .38s ease}
+@keyframes scrIn{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:none}}
+body.fluid .screen.on{animation:none}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -303,7 +362,7 @@ body.fluid .screen.on{animation:none}
 
 <header>
  <div class="logo" aria-label="AE Archivo Epstein">AE</div>
- <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v2.2 VOZ PROPIA</small></div>
+ <div><h1>ARCHIVO EPSTEIN<br>VERDAD DOCUMENTADA</h1><small>Epstein en Español · v3.0 ÉPICA MÁXIMA</small></div>
  <div class="hbtn">
   <button class="iconbtn" id="fontBtn" title="Letra grande" aria-label="Letra grande">A+</button>
   <button class="iconbtn" id="contrastBtn" title="Contraste" aria-label="Contraste">◐</button>
@@ -316,10 +375,10 @@ body.fluid .screen.on{animation:none}
 <section class="screen on" id="scr-inicio">
  <div class="hero">
   <img class="heroimg" id="heroImg" src="fotos/juzgado.jpg" alt="Columnas de un juzgado al anochecer, foto real" fetchpriority="high">
-  <div class="veil"></div><div class="grain" aria-hidden="true"></div>
+  <div class="veil"></div><div class="grain" aria-hidden="true"></div><canvas id="goldDust" aria-hidden="true"></canvas>
   <div class="heroin">
   <div class="ae" aria-hidden="true">AE</div>
-  <div class="kicker">🎬 Edición épica v2.2 fluida · Documentos públicos · En español claro</div>
+  <div class="kicker">🎬 Edición v3.0 ÉPICA MÁXIMA · fluida, sin tirones · Documentos públicos · En español claro</div>
   <div class="megatitle">ARCHIVO<br>EPSTEIN</div><div class="megasub">Verdad Documentada</div>
   <h2>Lo que sí se probó.<br>Lo que solo se acusó.<br>Lo que es puro humo.</h2>
   <p>Socio, aquí está el caso Epstein ordenado como debe ser: cada dato lleva su etiqueta y su fuente oficial. Nada de venderte conspiración como verdad.</p>
@@ -335,7 +394,19 @@ body.fluid .screen.on{animation:none}
  <div class="rule"><b>⚖️ La regla de oro de esta app:</b> aparecer en un archivo, una foto, una agenda o un vuelo <b>no prueba un delito</b>. Solo una corte puede declarar culpable a alguien. Aquí lo vas a ver separado siempre:
   <div style="margin-top:8px"><span class="badge b-hecho">✔ HECHO PROBADO</span><span class="badge b-acus">⚠ ACUSACIÓN</span><span class="badge b-teoria">💨 TEORÍA / HUMO</span><span class="badge b-doc">📄 DOCUMENTO</span></div>
  </div>
- <div class="card filmcta"><h3>🎬 El expediente, como película</h3><p>Seis capítulos en 60 segundos con las 23 fotos de uso público y voz en español: el círculo, los vuelos, los lugares, el dinero, los casos y la verdad documentada. Toca cualquier foto de la app para verla en pantalla completa.</p><button class="filmbtn" data-film="1">▶️ Ver la película de 60 segundos</button></div>
+ <div class="card filmcta"><h3>🎬 El expediente, como película</h3><p>Documental de seis capítulos con las 23 fotos de uso público, voz AE grabada propia y subtítulos grandes frase a frase: el círculo, los vuelos, los lugares, el dinero, los casos y la verdad documentada. Toca cualquier foto de la app para verla en pantalla completa.</p><button class="filmbtn" data-film="1">▶️ Ver la película de 60 segundos</button></div>
+ <div class="card"><h3>🏛️ Sala del expediente</h3>
+ <p>Entra como a una sala de museo, socio: mapa con pines que laten, línea de tiempo deslizable, tarjetas del círculo que voltean entre lo probado y lo no probado, y el detector de humo con medidor animado.</p>
+ <div class="sala">
+  <button data-go="lugares">🗺️ Mapa vivo<span>Pines dorados que laten</span></button>
+  <button data-go="tiempo">🕰️ Tiempo deslizable<span>Desliza año por año</span></button>
+  <button data-go="personas">👥 Círculo que voltea<span>Probado ⇄ no probado</span></button>
+  <button id="salaSmoke">🚨 Detector de humo<span>Medidor de prueba animado</span></button>
+ </div></div>
+ <div class="card"><h3>🖼️ Póster AE para compartir</h3>
+ <p>Genera tu póster oficial de Archivo Epstein con sello AE, código QR y © 2026 Héctor Valencia. Descárgalo o compártelo por WhatsApp y redes.</p>
+ <div class="posteracts"><button class="btn" id="posterBtn">⬇️ Descargar póster AE</button><button class="btn2" id="posterShare">📲 Compartir póster</button></div>
+ <p class="note" id="posterMsg"></p></div>
  <div class="card"><h3>📸 El expediente en foto real · 23 imágenes de uso público</h3>
  <p class="note">Toca una foto para verla en pantalla completa y deslizar. Imágenes ilustrativas de uso público verificado (dominio público, CC0, CC BY/BY-SA y Pexels), cada una con su crédito. Ninguna es foto de víctimas ni de personas del caso.</p>
  <div class="gal" aria-label="Galería deslizable de lugares del expediente">
@@ -397,7 +468,7 @@ body.fluid .screen.on{animation:none}
   <button class="tile" data-go="cuenta"><img class="thumb" src="fotos/mansion.jpg" alt="" loading="lazy" decoding="async"><span class="tin"><b>Mi cuenta</b><span>Invitado, PIN, WhatsApp, Facebook y código de regalo 🎁</span></button></span>
   <button class="tile" id="shareTile"><span class="e">📲</span><b>Compartir resumen</b><span>Copia un resumen honesto para WhatsApp o Facebook</span></button>
  </div>
- <div class="card">
+ <div class="card" id="smokeCard">
   <h3>🚨 Detector de humo rápido</h3>
   <p>Toca una frase viral y te digo qué tan probada está:</p>
   <div class="chips" id="smokeChips"></div>
@@ -430,7 +501,7 @@ body.fluid .screen.on{animation:none}
  <div class="backrow"><button class="btn2" data-go="inicio">← Volver</button><h2 class="sec">👥 El círculo de élites</h2></div>
  <figure class="banner"><img src="fotos/manhattan.jpg" alt="🌆 Manhattan, Nueva York, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🌆 Manhattan, Nueva York</b><span>El círculo se movía entre Nueva York y Palm Beach.</span><br><span class="cred">Foto: Jakub Hałun, CC BY 4.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
 
- <p class="sub">De cada quien: qué probó una corte, qué solo se acusó y qué respondió esa persona. Sin víctimas nombradas, como debe ser.</p>
+ <p class="sub">De cada quien: qué probó una corte, qué solo se acusó y qué respondió esa persona. Toca «Voltear tarjeta» para ver el otro lado. Sin víctimas nombradas, como debe ser.</p>
  <div id="people"></div>
 </section>
 
@@ -440,7 +511,7 @@ body.fluid .screen.on{animation:none}
  <figure class="banner"><img src="fotos/paris.jpg" alt="🗼 París de noche, foto real ilustrativa" loading="lazy" decoding="async"><figcaption><b>🗼 París de noche</b><span>Una de las ciudades del expediente, en la línea de tiempo.</span><br><span class="cred">Foto: Getfunky Paris, CC BY 2.0, Wikimedia Commons · Imagen ilustrativa, no es foto del caso.</span></figcaption></figure>
 
  <p class="sub">Solo fechas verificadas en tribunales y documentos oficiales.</p>
- <div class="tl" id="timeline"></div>
+ <div class="tlstrip" id="tlStrip" aria-label="Línea de tiempo deslizable"></div><div class="tl" id="timeline"></div>
 </section>
 
 <!-- VUELOS -->
@@ -667,7 +738,7 @@ body.fluid .screen.on{animation:none}
 </main>
 
 <footer>
- <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v2.2 VOZ PROPIA · Actualizado el 30 de diciembre de 2026<br>
+ <p><b>Archivo Epstein: Verdad Documentada — Epstein en Español</b> · v3.0 ÉPICA MÁXIMA · Actualizado el 30 de diciembre de 2026<br>
  © 2026 Héctor Valencia · Ideas que cobran vida<br>
  <span class="note">Información pública con fines educativos. No es asesoría legal. Si tú o alguien cercano necesita ayuda por abuso, en México llama al 911 en emergencia.</span></p>
 </footer>
@@ -678,9 +749,16 @@ body.fluid .screen.on{animation:none}
  <img class="fimg" id="filmImgA" alt=""><img class="fimg" id="filmImgB" alt="">
  <div class="fveil"></div>
  <div class="ftop"><div class="segs" id="filmSegs"></div><div class="fchap" id="filmChap"></div></div>
+ <div id="filmCard" aria-hidden="true"><div class="fc-in"><div class="fc-k" id="filmCardK">CAPÍTULO 1 DE 6</div><div class="fc-t" id="filmCardT"></div><div class="fc-line"></div><div class="fc-k">ARCHIVO EPSTEIN · AE</div></div></div>
  <div class="fbottom">
   <h2 class="ftitle" id="filmTitle"></h2>
   <p class="ftext" id="filmText"></p>
+  <div id="filmSub" aria-live="polite"></div>
+  <div id="filmCredits"><b>🎬 Créditos del documental AE</b><br>
+  Narración: Voz AE propia grabada, libre de derechos y única de este proyecto · Guion © 2026 Héctor Valencia<br>
+  Fotos ilustrativas de uso público verificado, cada una con su crédito en pantalla (dominio público, CC0, CC BY/BY-SA y Pexels). Ninguna es foto del caso ni de víctimas.<br>
+  Fuentes: documentos públicos oficiales de Justicia EE. UU., tribunales y Congreso.<br>
+  <b>Archivo Epstein: Verdad Documentada · © 2026 Héctor Valencia</b></div>
   <div class="fcred" id="filmCred"></div>
   <div class="fctrl">
    <button id="filmPrev">⏮ Capítulo</button>
@@ -688,6 +766,7 @@ body.fluid .screen.on{animation:none}
    <button id="filmNext">Capítulo ⏭</button>
    <button id="filmVoice" aria-pressed="true">🔊 Voz</button>
    <button id="filmTest">🎙️ Probar voz</button>
+   <button id="filmAmb" aria-pressed="false">🎼 Ambiente</button>
    <button id="filmExit">✕ Salir</button>
   </div>
  </div>
@@ -890,24 +969,32 @@ function renderFavs(){const f=favs();$("#favList").innerHTML=f.length?f.map(x=>`
 /* personas */
 function personCard(p){
  const fav=favs().some(x=>x.id===p.id);
- return `<article class="card" id="p-${p.id}">
+ return `<article class="card flipcard" id="p-${p.id}"><div class="flipinner">
+ <div class="face front">
  <button class="fav" aria-label="Guardar" onclick="toggleFav('${p.id}','${p.name.replace(/'/g,"")}')">${fav?"⭐":"☆"}</button>
  ${p.tags.map(t=>BADGE[t]).join("")}
  <h3>${p.name}</h3><p class="note">${p.role}</p>
  <p><b style="color:var(--gold)">Estado:</b> ${p.status}</p>
+ <dl class="kv"><dt>✔ Probado</dt><dd>${p.probado}</dd></dl>
+ <button class="flipbtn" type="button">🔄 Voltear tarjeta · ver lo NO probado</button></div>
+ <div class="face back">
+ ${p.tags.map(t=>BADGE[t]).join("")}
+ <h3>${p.name} · el otro lado</h3>
  <dl class="kv">
- <dt>✔ Probado</dt><dd>${p.probado}</dd>
  <dt>✖ No probado</dt><dd>${p.nopro}</dd>
  <dt>🗣️ Su respuesta</dt><dd>${p.resp}</dd>
- </dl></article>`;
+ </dl>
+ <button class="flipbtn" type="button">🔄 Volver a lo probado</button></div>
+ </div></article>`;
 }
 function renderPeople(){$("#people").innerHTML=PEOPLE.map(personCard).join("")}
 /* tiempo, vuelos, docs */
 $("#timeline").innerHTML=TIMELINE.map(e=>`<div class="ev"><span class="yr">${e.y}</span> ${BADGE[e.t]}<br><b>${e.h}</b><p>${e.p}</p></div>`).join("");
+$("#tlStrip").innerHTML=TIMELINE.map(e=>`<div class="tlcard"><span class="yr">${e.y}</span> ${BADGE[e.t]}<b>${e.h}</b><p>${e.p}</p></div>`).join("");
 $("#flights").innerHTML=FLIGHTS.map(f=>`<article class="card">${BADGE[f.t]}<h3>${f.h}</h3><p>${f.p}</p></article>`).join("");
 $("#docs").innerHTML=DOCS.map(d=>`<article class="card">${BADGE[d.t]}<h3>${d.h}</h3><p>${d.p}</p></article>`).join("");
 /* lugares */
-$("#pins").innerHTML=PLACES.map(p=>`<g class="pin" data-place="${p.id}" tabindex="0" role="button" aria-label="${p.name}"><circle cx="${p.x}" cy="${p.y}" r="9"/><text x="${p.x+13}" y="${p.y+4}">${p.name.split(",")[0]}</text></g>`).join("");
+$("#pins").innerHTML=PLACES.map(p=>`<g class="pin" data-place="${p.id}" tabindex="0" role="button" aria-label="${p.name}"><circle class="pulse" cx="${p.x}" cy="${p.y}" r="10"/><circle cx="${p.x}" cy="${p.y}" r="9"/><text x="${p.x+13}" y="${p.y+4}">${p.name.split(",")[0]}</text></g>`).join("");
 function placeCard(p){return `<article class="card">${BADGE[p.t]}<h3>📍 ${p.name}</h3><p class="note">${p.zone}</p><p>${p.p}</p></article>`}
 $("#places").innerHTML=PLACES.map(placeCard).join("");
 $("#placeDetail").innerHTML=placeCard(PLACES[0]);
@@ -918,8 +1005,12 @@ $("#sources").innerHTML=SOURCES.map(s=>`<li><a href="${s[1]}" target="_blank" re
 $("#smokeChips").innerHTML=THEORIES.map((t,i)=>`<button class="chip" data-smoke="${i}">${t.q}</button>`).join("");
 function smoke(i){const t=THEORIES[i];const col=t.pct>=60?"var(--green)":t.pct>=30?"var(--amber)":"#7c3aed";
  $("#smokeOut").innerHTML=`<p><span class="badge b-teoria">${t.verdict}</span></p>
- <p class="note">Nivel de prueba hoy: <b>${t.pct}%</b></p>
- <div class="meter"><i style="width:${Math.max(t.pct,2)}%;background:${col}"></i></div><p>${t.a}</p>`}
+ <p class="note">Nivel de prueba hoy: <b id="smokePct">0%</b></p>
+ <div class="meter"><i id="smokeBar" style="width:0%;background:${col}"></i></div><p>${t.a}</p>`;
+ requestAnimationFrame(()=>{const bar=$("#smokeBar");if(bar)bar.style.width=Math.max(t.pct,2)+"%";
+  const el=$("#smokePct"),t0=performance.now();
+  const step=now=>{const k=reducedMotion()?1:Math.min(1,(now-t0)/900);if(el)el.textContent=Math.round(t.pct*k)+"%";if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step)})}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-smoke]");if(b)smoke(+b.dataset.smoke)});
 smoke(0);
 /* buscador */
@@ -990,7 +1081,7 @@ function renderOwner(unlocked){
  <h3>Bienvenido, Héctor Valencia 👑</h3>
  <p>Como dueño tienes acceso gratis a todos los beneficios de esta app: buscador completo, círculo, línea de tiempo, vuelos, mapa, documentos, asistente y guardados. Sin cargos ocultos y sin ningún cobro sin tu aprobación.</p>
  <dl class="kv">
- <dt>Versión</dt><dd>v2.2 VOZ PROPIA · 30 de diciembre de 2026</dd>
+ <dt>Versión</dt><dd>v3.0 ÉPICA MÁXIMA · 30 de diciembre de 2026</dd>
  <dt>Estado</dt><dd>Gratis en prueba · publicada</dd>
  <dt>Planes futuros</dt><dd>Gratis / Vecino $29 / Familia $49 / Negocio-Escuela $149 al mes (solo si tú lo apruebas y con pago seguro; tú nunca te pagas a ti mismo)</dd>
  <dt>Reglas</dt><dd>Solo documentos públicos oficiales · víctimas protegidas · hecho / acusación / teoría separados</dd>
@@ -1381,7 +1472,7 @@ renderCuenta();heartbeat();setInterval(heartbeat,120000);handleFbReturn();
 
 /* v2.2: parallax único y ligero, abajo */
 
-/* ===== v2.0 ÉPICA + v2.2 VOZ PROPIA: película, galería total, parallax, sonido suave ===== */
+/* ===== v2.0 ÉPICA + v3.0 ÉPICA MÁXIMA: película, galería total, parallax, sonido suave ===== */
 const PHOTOS=[
  ["juzgado","Corte Suprema de EE. UU. al anochecer","Joe Ravi · CC BY-SA 3.0 · Wikimedia Commons"],
  ["capitolio","Capitolio, Washington","Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"],
@@ -1460,7 +1551,28 @@ const FILM=[
  {t:"Los casos",img:["corte","carcel","fbi","justicia"],x:"Solo dos condenas: Epstein en Florida en 2008 y Ghislaine Maxwell en 2021. Lo demás se separa con cuidado: acusación no es condena."},
  {t:"La verdad documentada",img:["capitolio","juzgado","santafe"],x:"Tres millones y medio de páginas oficiales. Aquí cada dato lleva su etiqueta: hecho probado, acusación o teoría. Sin humo, socio."}];
 const FILM_DUR=[12.97,11.55,11.05,10.43,13.18,11.30];
-let filmOn=false,filmPaused=false,filmVoice=true,filmChap=0,filmElapsed=0,filmRaf=0,filmLayer=0,filmImgIdx=-1,filmLastT=0,filmEnded=false,filmToken=0;
+let filmOn=false,filmPaused=false,filmVoice=true,filmChap=0,filmElapsed=0,filmRaf=0,filmLayer=0,filmImgIdx=-1,filmLastT=0,filmEnded=false,filmToken=0,filmSubIdx=-1,filmCardT=0;
+const FILM_SUBS=FILM.map(ch=>splitPhrases(ch.x));
+function filmSubtitle(){const subs=FILM_SUBS[filmChap];if(!subs.length)return;
+ const dur=filmDur(),t=filmElapsed/1000,total=subs.reduce((a,x)=>a+x.length,0);
+ let acc=0,idx=subs.length-1;
+ for(let i=0;i<subs.length;i++){acc+=subs[i].length/total*dur;if(t<acc){idx=i;break}}
+ if(idx!==filmSubIdx){filmSubIdx=idx;$("#filmSub").textContent=subs[idx]}}
+/* ambiente sonoro propio generado, libre de derechos, apagado por defecto */
+let ambOn=false,ambNodes=null;
+function ambStart(){if(!ambOn||ambNodes)return;try{
+ audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==="suspended")audioCtx.resume();
+ const g=audioCtx.createGain();g.gain.setValueAtTime(.0001,audioCtx.currentTime);
+ g.gain.exponentialRampToValueAtTime(.016,audioCtx.currentTime+1.6);
+ const o1=audioCtx.createOscillator(),o2=audioCtx.createOscillator(),lfo=audioCtx.createOscillator(),lg=audioCtx.createGain();
+ o1.type="sine";o1.frequency.value=110;o2.type="triangle";o2.frequency.value=164.81;
+ lfo.frequency.value=.07;lg.gain.value=.006;lfo.connect(lg).connect(g.gain);
+ o1.connect(g);o2.connect(g);g.connect(audioCtx.destination);
+ o1.start();o2.start();lfo.start();ambNodes={g,o1,o2,lfo}}catch(e){}}
+function ambStop(){if(!ambNodes)return;try{const n=ambNodes;ambNodes=null;
+ n.g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.5);
+ setTimeout(()=>{try{n.o1.stop();n.o2.stop();n.lfo.stop()}catch(e){}},600)}catch(e){ambNodes=null}}
 $("#filmSegs").innerHTML=FILM.map(()=>'<div class="seg"><i></i></div>').join("");
 function filmAudioEl(){return $("#filmAudio")}
 function filmPreload(key){if(!key)return;const im=new Image();im.decoding="async";im.src="fotos/"+key+".jpg";if(im.decode)im.decode().catch(()=>{})}
@@ -1488,13 +1600,19 @@ function filmChapter(i){filmChap=Math.max(0,Math.min(FILM.length-1,i));filmElaps
  const ch=FILM[filmChap],a=filmAudioEl(),n=$("#nextAudio");
  $("#filmChap").textContent="Capítulo "+(filmChap+1)+" de "+FILM.length+" · Voz AE propia";
  $("#filmTitle").textContent=ch.t;$("#filmText").textContent=ch.x;
+ filmSubIdx=-1;$("#filmSub").textContent=FILM_SUBS[filmChap][0]||"";
+  $("#filmCredits").classList.remove("on");$("#filmTitle").style.display="";$("#filmText").style.display="";
+ $("#filmCardK").textContent="CAPÍTULO "+(filmChap+1)+" DE "+FILM.length;
+ $("#filmCardT").textContent=ch.t;
+ const fc=$("#filmCard");fc.classList.add("show");clearTimeout(filmCardT);
+ filmCardT=setTimeout(()=>fc.classList.remove("show"),1900);
  $$("#filmSegs .seg i").forEach((el,j)=>el.style.transform="scaleX("+(j<filmChap?1:0)+")");
  filmPreload(ch.img[0]);filmPreload(ch.img[1]);
  if(a){a.pause();a.src="audio/cap"+(filmChap+1)+".mp3";a.currentTime=0;a.load();
   a.onended=()=>{if(!filmOn||filmPaused)return;if(filmChap>=FILM.length-1)filmEnd();else filmChapter(filmChap+1)}}
  if(n&&filmChap+1<FILM.length){n.src="audio/cap"+(filmChap+2)+".mp3";n.load()}
  filmPhoto(true);
- if(!filmPaused)filmPlayAudio()}
+ if(!filmPaused){filmPlayAudio();ambStart()}}
 function filmLoop(t){if(!filmOn)return;filmRaf=requestAnimationFrame(filmLoop);
  if(filmPaused||filmEnded){filmLastT=t;return}
  const dt=Math.min(100,Math.max(0,t-(filmLastT||t)));filmLastT=t;
@@ -1502,6 +1620,7 @@ function filmLoop(t){if(!filmOn)return;filmRaf=requestAnimationFrame(filmLoop);
  if(filmVoice&&a&&!a.paused)filmElapsed=a.currentTime*1000;else if(!filmVoice)filmElapsed+=dt;
  const dur=filmDur(),bar=$$("#filmSegs .seg i")[filmChap];
  if(bar)bar.style.transform="scaleX("+Math.min(1,(filmElapsed/1000)/dur)+")";
+ filmSubtitle();
  filmPhoto();
  if(!filmVoice&&filmElapsed/1000>=dur){if(filmChap>=FILM.length-1)filmEnd();else filmChapter(filmChap+1)}}
 function filmOpen(){stopSpeak();filmOn=true;filmPaused=false;filmVoice=true;filmEnded=false;
@@ -1511,9 +1630,9 @@ function filmOpen(){stopSpeak();filmOn=true;filmPaused=false;filmVoice=true;film
  filmLastT=performance.now();filmChapter(0);
  cancelAnimationFrame(filmRaf);filmRaf=requestAnimationFrame(filmLoop)}
 function filmStopAudio(){const a=filmAudioEl();if(a){a.pause()}const n=$("#nextAudio");if(n)n.pause()}
-function filmClose(){filmOn=false;filmEnded=false;cancelAnimationFrame(filmRaf);filmStopAudio();stopSpeak();
+function filmClose(){filmOn=false;filmEnded=false;cancelAnimationFrame(filmRaf);filmStopAudio();ambStop();stopSpeak();$("#filmCard").classList.remove("show");
  $("#film").classList.remove("on");document.body.classList.remove("film-on");document.body.style.overflow=""}
-function filmEnd(){filmEnded=true;filmPaused=true;filmStopAudio();stopSpeak();
+function filmEnd(){filmEnded=true;filmPaused=true;filmStopAudio();ambStop();stopSpeak();$("#filmCard").classList.remove("show"); $("#filmCredits").classList.add("on");$("#filmTitle").style.display="none";$("#filmText").style.display="none";$("#filmSub").textContent="Fin del documental AE. Hecho probado, acusación y teoría, siempre separados.";
  $$("#filmSegs .seg i").forEach(el=>el.style.transform="scaleX(1)");
  $("#filmChap").textContent="Fin del recorrido";
  $("#filmTitle").textContent="La verdad, documentada.";
@@ -1522,6 +1641,9 @@ function filmEnd(){filmEnded=true;filmPaused=true;filmStopAudio();stopSpeak();
 document.addEventListener("click",e=>{if(e.target.closest("#filmBtn,[data-film]"))filmOpen()});
 $("#filmExit").onclick=filmClose;
 $("#filmTest").onclick=()=>{const a=new Audio("audio/prueba.mp3");a.play().catch(()=>{})};
+$("#filmAmb").onclick=()=>{ambOn=!ambOn;$("#filmAmb").textContent=ambOn?"🎼 Ambiente ✔":"🎼 Ambiente";
+ $("#filmAmb").setAttribute("aria-pressed",ambOn?"true":"false");
+ if(ambOn&&filmOn&&!filmPaused&&!filmEnded)ambStart();else ambStop()};
 $("#filmNext").onclick=()=>{if(filmChap<FILM.length-1){filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap+1)}else filmEnd()};
 $("#filmPrev").onclick=()=>{filmPaused=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(filmChap-1)};
 $("#filmVoice").onclick=()=>{filmVoice=!filmVoice;$("#filmVoice").textContent=filmVoice?"🔊 Voz":"🔇 Voz";$("#filmVoice").setAttribute("aria-pressed",filmVoice?"true":"false");
@@ -1529,12 +1651,69 @@ $("#filmVoice").onclick=()=>{filmVoice=!filmVoice;$("#filmVoice").textContent=fi
 $("#filmPause").onclick=()=>{
  if(filmEnded){filmPaused=false;filmEnded=false;$("#filmPause").textContent="⏸ Pausa";filmChapter(0);return}
  filmPaused=!filmPaused;
- if(filmPaused){filmStopAudio();$("#filmPause").textContent="▶️ Seguir"}
- else{$("#filmPause").textContent="⏸ Pausa";filmLastT=performance.now();filmPlayAudio()}};
+ if(filmPaused){filmStopAudio();ambStop();$("#filmPause").textContent="▶️ Seguir"}
+ else{$("#filmPause").textContent="⏸ Pausa";filmLastT=performance.now();filmPlayAudio();ambStart()}};
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&filmOn&&!filmPaused&&!filmEnded)$("#filmPause").click()});
 document.addEventListener("keydown",e=>{
  if($("#lightbox").classList.contains("on")){if(e.key==="Escape")lbClose();if(e.key==="ArrowRight")lbShow(lbIdx+1);if(e.key==="ArrowLeft")lbShow(lbIdx-1)}
  if(filmOn&&e.key==="Escape")filmClose();});
+
+/* ===== v3.0: partículas doradas ligeras, sala, póster AE ===== */
+(function(){const cv=$("#goldDust");if(!cv||reducedMotion())return;
+ const ctx=cv.getContext("2d");let W=0,H=0,parts=[],raf=0,visible=true;
+ function size(){const r=cv.parentElement.getBoundingClientRect();W=cv.width=Math.max(1,Math.round(r.width));H=cv.height=Math.max(1,Math.round(r.height))}
+ function seed(){parts=Array.from({length:34},()=>({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.1,s:.12+Math.random()*.35,ph:Math.random()*6.28}))}
+ function frame(t){raf=0;if(!visible||document.hidden||document.body.classList.contains("fluid")||document.body.classList.contains("film-on"))return;
+  ctx.clearRect(0,0,W,H);
+  for(const p of parts){p.y-=p.s;p.x+=Math.sin(t/1600+p.ph)*.18;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
+   const a=.25+.55*Math.abs(Math.sin(t/900+p.ph));
+   ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fillStyle="rgba(245,197,66,"+a.toFixed(2)+")";ctx.fill()}
+  raf=requestAnimationFrame(frame)}
+ function kick(){if(!raf&&visible)raf=requestAnimationFrame(frame)}
+ size();seed();kick();
+ addEventListener("resize",()=>{size();seed();kick()},{passive:true});
+ if("IntersectionObserver" in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)kick()}).observe(cv);
+ document.addEventListener("visibilitychange",kick);
+ new MutationObserver(kick).observe(document.body,{attributes:true,attributeFilter:["class"]});})();
+document.addEventListener("click",e=>{
+ const fb=e.target.closest(".flipbtn");if(fb){const c=fb.closest(".flipcard");if(c)c.classList.toggle("flipped");softTone(520,.14,.03);return}
+ if(e.target.closest("#salaSmoke")){const el=$("#smokeCard");if(el)el.scrollIntoView({behavior:reducedMotion()?"auto":"smooth",block:"center"})}});
+function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src})}
+async function makePoster(){const W=1080,H=1350,cv=document.createElement("canvas");cv.width=W;cv.height=H;
+ const x=cv.getContext("2d");x.fillStyle="#0b1020";x.fillRect(0,0,W,H);
+ try{const im=await loadImg("fotos/juzgado.jpg");const sc=Math.max(W/im.width,760/im.height);
+  x.drawImage(im,(W-im.width*sc)/2,0,im.width*sc,im.height*sc)}catch(e){}
+ const gr=x.createLinearGradient(0,300,0,H);gr.addColorStop(0,"rgba(11,16,32,0)");gr.addColorStop(.45,"rgba(11,16,32,.88)");gr.addColorStop(1,"#0b1020");
+ x.fillStyle=gr;x.fillRect(0,0,W,H);
+ x.strokeStyle="#f5c542";x.lineWidth=6;x.strokeRect(28,28,W-56,H-56);
+ x.beginPath();x.arc(W/2,300,96,0,6.283);x.fillStyle="rgba(11,16,32,.82)";x.fill();
+ x.lineWidth=5;x.strokeStyle="#f5c542";x.stroke();
+ x.setLineDash([10,9]);x.beginPath();x.arc(W/2,300,116,0,6.283);x.stroke();x.setLineDash([]);
+ x.fillStyle="#ffe9ad";x.font="900 84px Georgia,serif";x.textAlign="center";x.fillText("AE",W/2,332);
+ x.fillStyle="#fff";x.font="900 104px Georgia,serif";x.fillText("ARCHIVO",W/2,560);x.fillText("EPSTEIN",W/2,672);
+ x.fillStyle="#f5c542";x.font="italic 700 54px Georgia,serif";x.fillText("Verdad Documentada",W/2,752);
+ x.fillStyle="#e8ecff";x.font="700 37px system-ui,sans-serif";
+ x.fillText("Lo que sí se probó. Lo que solo se acusó.",W/2,838);
+ x.fillText("Lo que es puro humo.",W/2,890);
+ x.font="800 34px system-ui,sans-serif";x.fillStyle="#ffe9ad";
+ x.fillText("≈3.5 M páginas oficiales · 12 paquetes · 0 víctimas expuestas",W/2,962);
+ x.fillStyle="#b9c2e8";x.font="600 30px system-ui,sans-serif";
+ x.fillText("Documental con Voz AE propia · En español claro · Solo 18+",W/2,1018);
+ try{const qr=await loadImg("qr-descarga.png");x.fillStyle="#fff";x.fillRect(W/2-105,1052,210,210);x.drawImage(qr,W/2-95,1062,190,190)}catch(e){}
+ x.fillStyle="#fff";x.font="800 32px system-ui,sans-serif";
+ x.fillText("© 2026 Héctor Valencia",W/2,1312);
+ return new Promise(res=>cv.toBlob(res,"image/png"))}
+async function posterBlob(){const m=$("#posterMsg");if(m)m.textContent="Generando tu póster AE, socio…";
+ const b=await makePoster();if(m)m.textContent="Póster AE listo. © 2026 Héctor Valencia.";return b}
+const _pb=$("#posterBtn"),_ps=$("#posterShare");
+if(_pb)_pb.onclick=async()=>{const b=await posterBlob();if(!b)return;
+ const a=document.createElement("a");a.href=URL.createObjectURL(b);
+ a.download="poster-archivo-epstein-ae.png";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+if(_ps)_ps.onclick=async()=>{const b=await posterBlob();if(!b)return;
+ const f=new File([b],"poster-archivo-epstein-ae.png",{type:"image/png"});
+ if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:"Archivo Epstein: Verdad Documentada",text:"Archivo Epstein: Verdad Documentada — hecho probado, acusación y teoría, siempre separados. © 2026 Héctor Valencia"})}catch(e){}}
+ else{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;a.click();
+  const m=$("#posterMsg");if(m)m.textContent="Tu celular no compartió directo: te lo descargué para que lo mandes tú, socio."}};
 
 </script>
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>

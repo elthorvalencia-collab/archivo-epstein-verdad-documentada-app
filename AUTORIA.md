@@ -30,3 +30,6 @@ v2.1 FLUIDA (2026-12-30): fluidez de película/audio y voz mexicana sobre v2.0 �
 
 ## Voz AE propia v2.2
 Narración grabada única del proyecto, guion original © 2026 Héctor Valencia, libre de derechos de terceros, sin imitar a ninguna persona real. Archivos audio/cap1.mp3 a cap6.mp3 y prueba.mp3.
+
+## v3.0 ÉPICA MÁXIMA
+Diseño, documental con subtítulos, ambiente sonoro generado, sala del expediente y póster AE: obra original de Héctor Valencia y Muse. © 2026 Héctor Valencia.
