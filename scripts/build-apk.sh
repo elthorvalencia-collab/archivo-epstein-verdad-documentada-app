@@ -23,6 +23,7 @@ for item in index.html hv-intro.js qr-descarga.png LICENSE AUTORIA.md CREDITOS-F
   cp "$ROOT/$item" "$WORK/assets/"
 done
 cp -r "$ROOT/fotos" "$WORK/assets/"
+cp -r "$ROOT/audio" "$WORK/assets/"
 
 "$BUILD_TOOLS/aapt2" compile --dir "$ROOT/android/app/src/main/res" -o "$WORK/compiled/res.zip"
 "$BUILD_TOOLS/aapt2" link \

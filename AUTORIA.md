@@ -26,3 +26,7 @@ v1.9 completa y profesional (2026-12-29, sigue en v2.1): 14 fotos nuevas de uso 
 v2.0 ÉPICA (2026-12-29): diseño de cine original (portada monumental, película de 60 segundos, galería total) sobre las 23 fotos de uso público con crédito; funciones de v1.9 intactas. © 2026 Héctor Valencia.
 
 v2.1 FLUIDA (2026-12-30): fluidez de película/audio y voz mexicana sobre v2.0 ÉPICA. © 2026 Héctor Valencia.
+
+
+## Voz AE propia v2.2
+Narración grabada única del proyecto, guion original © 2026 Héctor Valencia, libre de derechos de terceros, sin imitar a ninguna persona real. Archivos audio/cap1.mp3 a cap6.mp3 y prueba.mp3.

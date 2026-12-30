@@ -1,5 +1,5 @@
-/* Archivo Epstein: Verdad Documentada · service worker v2.1 FLUIDA · © 2026 Héctor Valencia */
-const CACHE = "archivo-epstein-verdad-documentada-v2.1";
+/* Archivo Epstein: Verdad Documentada · service worker v2.2 VOZ PROPIA · © 2026 Héctor Valencia */
+const CACHE = "archivo-epstein-verdad-documentada-v2.2";
 const ASSETS = ["./", "index.html", "hv-intro.js", "app/", "app/index.html",
   "descarga.html", "privacidad.html", "terminos.html", "eliminacion-datos.html",
   "manifest.webmanifest", "icon-192.png", "icon-512.png", "version.json", "qr-descarga.png", "fotos/juzgado.jpg", "fotos/capitolio.jpg", "CREDITOS-FOTOS.md"];
